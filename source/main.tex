@@ -1,0 +1,1701 @@
+\documentclass[11pt,letterpaper]{article}
+\input{preamble}
+\input{macros}
+
+\title{Determinant weighting of a Liouville quantum disk}
+\author{Minjae Park\thanks{Department of Mathematics and Statistics, Auburn University, USA.}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+  Following Polyakov, we weight Liouville fields on the unit disk by powers of regularized Dirichlet Laplacian determinants.
+  We divide each Liouville field by its background charge to obtain the corresponding Weyl field.
+  By taking a limit after weighting, we can pass between the infinite measures on the Weyl field for any two matter central charges less than \( 25 \).
+  This includes the subcritical, critical, and supercritical regimes.
+
+  We also introduce Liouville fields on the disk with possibly different bulk and boundary background charges.
+  We show that the resulting measure on the Weyl field can be obtained by uniformly embedding quantum disks and integrating over their perimeters if and only if the boundary is subcritical or critical.
+\end{abstract}
+
+\vspace{2em}
+\begin{figure}[!ht]
+  \centering
+  \begin{tabular}{@{}c@{\hspace{.022\linewidth}}c@{\hspace{.022\linewidth}}c@{}}
+    \raisebox{-.5\height}{\includegraphics[width=.220\linewidth]{figures/polyakov-disk-minus2.png}} &
+    \raisebox{-.5\height}{\includegraphics[width=.277\linewidth]{figures/polyakov-disk-1.png}}      &
+    \raisebox{-.5\height}{\includegraphics[width=.457\linewidth]{figures/polyakov-disk-3.png}}                          \\[3pt]
+    \( \cM = -2 \)                                                                                        & \( \cM = 1 \) & \( \cM = 3 \)
+  \end{tabular}
+  \caption{A discrete analogue of Polyakov's determinant weight for matter central charge \( \cM \).
+  We used Markov chain Monte Carlo to sample triangulations \( T \) of the disk with \( 10{,}000 \) faces and \( 144 \) boundary edges, giving \( T \) weight \( (\det\Delta_T)^{-\cM/2} \).
+  Here \( \Delta_T \) is the Dirichlet graph Laplacian on the interior vertices.
+  The weight on the left counts spanning trees after all boundary vertices are identified.
+  The weights in the middle and on the right are proportional to the partition functions of one and three independent zero-boundary discrete Gaussian free fields, respectively.
+  A three-dimensional force-directed layout gives the edges roughly equal Euclidean lengths.
+  We use a rainbow color scheme to indicate graph distance from the boundary, ranging from red on the boundary to purple at the farthest vertices.
+  See Section~\ref{sec:sampling} for a related open question.}
+  \label{fig:weighted-triangulations}
+\end{figure}
+
+\tableofcontents
+
+\section{Introduction}\label{sec:disk-weyl-change}
+
+In Polyakov's formulation of two-dimensional quantum gravity~\cite{Polyakov}, one considers a random disk together with some random fields on it.
+Integrating out the fields amounts to weighting the disk by a power of the determinant of its Laplacian.
+In this paper, we study Liouville quantum disks from this viewpoint.
+
+On a disk we can split the Liouville field into the harmonic extension of its boundary values and the fluctuations about this extension.
+We approximate each by a finite sum and find that the determinant factors accordingly.
+Taking a different power for each factor allows us to vary two background charges, one for the bulk and one for the boundary.
+In the limit, the weighted measures converge to the measure with the new charges.
+
+Both background charges can take any positive value.
+To obtain a quantum disk of fixed perimeter, however, we need the boundary background charge to be at least two.
+We also determine how fixing the perimeter and sampling three boundary points affect the determinant weight.
+
+We first recall Polyakov's path integral in Section~\ref{sec:path-integral} and its discrete counterpart for random planar maps in Section~\ref{sec:planar-maps-intro}.
+We state our main results in Section~\ref{sec:critical-input}.
+
+\subsection{From Polyakov's path integral to Liouville quantum surfaces}\label{sec:path-integral}
+
+Consider a particle of mass \( m>0 \) going from \( x \) to \( y \) in \( \R^d \).
+Let \( T \) denote the duration of the path.
+We can write its path integral formally, up to a constant, as~\cite[Chapter 9]{PolyakovGaugeStrings}
+\begin{equation*}
+  \int_0^\infty e^{-m^2T/2}\left(\int_{X(0) = x, \, X(T) = y}\exp\biggl\{-\frac12\int_0^T|\dot X(s)|^2\, \dd s\biggr\}\mathcal D X\right)\dd T,
+\end{equation*}
+where \( \mathcal D X \) denotes a formal ``measure'' on paths of duration \( T \).
+For fixed \( T \), the inner integral is the heat kernel \( p_T(x, y) \).
+Under the path measure normalized by \( p_T(x, y) \), the fluctuation of \( X \) about the straight line from \( x \) to \( y \) is a Brownian bridge from \( 0 \) to \( 0 \) of duration \( T \).
+
+There is an analogous picture for a bosonic string~\cite{Polyakov}.
+Fix a closed curve in \( \R^d \).
+In the path integral for a string one integrates over disks bounded by this curve, with weight \( e^{-\operatorname{area}} \).
+The disk represents the \emph{worldsheet} swept out by the string.
+
+Write \( X = (X^1, \ldots, X^d):\disk \to \R^d \) for a parametrization of the disk, where \( \disk = \{z \in \mathbb C : |z| < 1\} \).
+For a smooth immersion \( X \) we can express the area as half the Dirichlet integral of \( X \) in the induced metric.
+As we vary \( X \), this metric also varies.
+Polyakov used the Dirichlet integral in a separate metric \( g \) on \( \disk \) and integrated over both \( X \) and \( g \).
+
+For fixed \( g \), the analogue of the straight line from \( x \) to \( y \) is the harmonic extension of the boundary values of \( X \). Both minimize the Dirichlet energy.
+Up to a constant factor, the fluctuations about the harmonic extension are \( d \) independent zero-boundary \emph{Gaussian free fields} (GFFs), the two-dimensional analogues of Brownian bridges~\cite{SheffieldGFF}.
+
+Keeping only these fluctuations, again denoted by \( X \), we get a formal path integral
+\begin{equation*}
+  \int_{\operatorname{Met}(\disk)/\operatorname{Diff}^+(\disk)}\! e^{-\Lambda A_g(\disk)} \Biggl(\int_{X|_{\partial \disk} = 0} \exp\!\biggl\{-\frac1{4\pi}\sum_{j = 1}^d\int_{\disk}|\nabla_g X^j|^2\, \dd A_g\biggr\} \mathcal D_g X\Biggr)\mathcal Dg,
+\end{equation*}
+where \( \dd A_g \) is the area element of \( g \) and \( \mathcal D_g X \) is the formal volume element induced by the \( L^2(\disk,\dd A_g) \) inner product.
+The outer integral is over metrics modulo orientation-preserving changes of coordinates.
+The factor \( e^{-\Lambda A_g(\disk)} \) corresponds to \( e^{-m^2T/2} \) for the particle, with area in place of time.
+We take the cosmological constant \( \Lambda \) to be zero from now on.
+
+The formal ``measure'' \( \mathcal Dg \) alone describes \emph{pure gravity}.
+The inner integral is the \emph{matter partition function} \( Z_{\rm matter}(g) \) for \( d \) independent free scalar fields.
+To compute it, expand each \( X^j \) in an orthonormal eigenbasis of the positive Dirichlet Laplacian \( \Delta_g = -\operatorname{div}_g\nabla_g \) in \( L^2(\disk, \dd A_g) \).
+For an eigenvalue \( \lambda \), the integral over the corresponding coefficient is \( \int_\R e^{-\lambda x^2/(4\pi)}\,\dd x = 2\pi/\sqrt{\lambda} \).
+Taking the product over all eigenvalues for each of the \( d \) fields and using zeta regularization gives, up to a constant independent of \( g \)~\cite[Section~5.2]{DubedatPartition},
+\begin{equation}\label{eq:scalar-partition}
+  Z_{\rm matter}(g) = \detD{g}^{-\frac{d}{2}}.
+\end{equation}
+
+Fix a reference metric \( g_{\mathrm{ref}} \) and let \( g = e^{2\sigma}g_{\mathrm{ref}} \).
+Under this \emph{Weyl change}~\cite{Weyl1918}, the length element is multiplied by \( e^\sigma \) and
+\begin{equation*}
+ |\nabla_g u|^2\, \dd A_g
+ = e^{-2\sigma}|\nabla_{g_{\mathrm{ref}}}u|^2\, e^{2\sigma}\dd A_{g_{\mathrm{ref}}}
+ = |\nabla_{g_{\mathrm{ref}}}u|^2\, \dd A_{g_{\mathrm{ref}}}.
+\end{equation*}
+The Dirichlet energy stays the same, but we used the \( L^2(\disk,\dd A_g) \) norm to choose the eigenbasis in~\eqref{eq:scalar-partition}.
+For instance, if \( \sigma \) is constant, the squared \( L^2 \) norm of a fixed function is multiplied by \( e^{2\sigma} \), so each eigenvalue is multiplied by \( e^{-2\sigma} \).
+The resulting change in \( \log Z_{\rm matter} \) is called the \emph{Weyl anomaly} and is given on a disk by the Polyakov--Alvarez formula~\cite{Polyakov,AlvarezBoundary,APPS}.
+
+By~\eqref{eq:scalar-partition}, the Weyl anomaly for \( d \) free scalars is \( d \) times that for one.
+For general conformal matter we call this factor the \emph{matter central charge} \( \cM \), or simply \( \charge \).
+We consider \( \charge < 25 \), with \( \charge = 0 \) for pure gravity.
+Adding \( d \) independent free scalars changes the charge from \( \charge_0 \) to \( \charge_1 = \charge_0+d \) and the matter partition function from \( Z_0 \) to \( Z_1 \), where
+\begin{equation*}
+ \frac{Z_1(g)}{Z_0(g)}
+ = \detD{g}^{-\frac{d}2} = \detD{g}^{\frac{\charge_0 - \charge_1}2}
+\end{equation*}
+up to a multiplicative constant independent of \( g \).
+In the last expression there is no longer any need for \( \charge_1-\charge_0 \) to be a positive integer. This suggests weighting by the same determinant power for any \( \charge_0,\charge_1<25 \).
+
+We still have to integrate over metrics modulo changes of coordinates.
+On the disk we can choose coordinates in which \( g=e^{2\sigma}g_{\mathrm{ref}} \).
+In this \emph{conformal gauge}, the Liouville field \( \Phi \) describes the random conformal factor.
+The ansatz of David, Distler, and Kawai (DDK)~\cite{DavidGauge,DistlerKawai} assigns \( \Phi \) central charge \( \cL = 1 + 6Q^2 \), where \( Q \) is its \emph{background charge}.
+The Jacobian of the change of variables contributes \( -26 \), which is the central charge of the so-called \emph{ghosts}.
+The choice of \( g_{\mathrm{ref}} \) should not affect the answer, so we ask that the three Weyl anomalies cancel. This gives
+\begin{equation}\label{eq:charges}
+  \cM + \cL - 26 = 0, \qquad Q = Q(\cM) = \sqrt{\frac{25 - \cM}{6}}.
+\end{equation}
+Thus \( Q>0 \) for every \( \cM<25 \).
+
+Consider first the \emph{subcritical} case \( \cM<1 \), so \( Q>2 \).
+In the DDK ansatz, the area measure of \emph{Liouville quantum gravity} (LQG) is formally \( e^{\gamma\Phi(z)}\,\dd z \).
+To determine \( \gamma \), we require that the area be independent of the choice of coordinates.
+Since \( \Phi \) fluctuates locally like a GFF, we use the circle average \( \Phi_\eps(z) \) of radius \( \eps \) and regularize the measure as \( \eps^{\gamma^2/2}e^{\gamma\Phi_\eps(z)}\,\dd z \).
+The \( \eps \)-circle average of \( \Phi(r\,\cdot) \) at \( z \) is \( \Phi_{r\eps}(rz) \). To compare areas under \( z\mapsto rz \), we must therefore account both for the Jacobian \( r^2 \) and for the ratio \( (r\eps)^{\gamma^2/2}/\eps^{\gamma^2/2} \).
+On the other hand, adding \( Q\log r \) to \( \Phi(rz) \) multiplies area by \( r^{\gamma Q} \).
+Equating the two powers of \( r \) gives
+\begin{equation}\label{eq:area-charge}
+  Q = \frac2\gamma + \frac\gamma2.
+\end{equation}
+We take the smaller root \( \gamma\in(0,2) \).
+
+For a conformal bijection \( \psi:\widetilde\Omega\to\Omega \) we use the same rule at each \( z \) with \( r=|\psi'(z)| \), namely
+\begin{equation}\label{eq:charts}
+  \widetilde\Phi = \Phi \circ \psi + Q\log|\psi'|.
+\end{equation}
+Duplantier and Sheffield~\cite{DSKPZ} showed that for \( 0<\gamma<2 \) this preserves quantum area and boundary length, defined with exponents \( \gamma \) and \( \gamma/2 \), respectively.
+See~\cite{DKRVSphere,HRVDisk} for rigorous constructions of the Liouville path integral on the sphere and the disk.
+
+At \( \cM=1 \) we have \( Q=2 \), the minimum of \( 2/\gamma+\gamma/2 \) over \( \gamma>0 \). The two roots meet at \( \gamma=2 \), and in this \emph{critical} case the normalizations of area and boundary length both change~\cite{AHPSDisk}.
+In the \emph{supercritical} regime \( 1<\cM<25 \), we have \( 0<Q<2 \), so the roots \( \gamma=Q\pm i\sqrt{4-Q^2} \) are no longer real.
+This is the \( \cM=1 \) barrier~\cite{GervaisRousselStrong,DavidBarrier}.\footnote{A possible connection with supercritical LQG comes from stochastic inflation.
+In the normalization of Cotler, Ivo, and Maldacena~\cite{CIMInflation}, the expected volume of the reheating surface diverges for \( Q < 2 \); see also~\cite{EternalInflation}.}
+
+The coordinate change~\eqref{eq:charts} only involves \( Q \), so it still makes sense in the supercritical regime.
+For any \( Q>0 \), two pairs \( (\Omega,\Phi) \) and \( (\widetilde\Omega,\widetilde\Phi) \) represent the same \emph{quantum surface} if they are related by~\eqref{eq:charts}~\cite{DMS,AGSupercritical}.
+The same \( Q \) appears in the scaling of distances in Liouville first passage percolation, whose limiting metric can take the value \( \infty \) when \( Q<2 \)~\cite{DGTightness,DGSupercritical,PfefferMetrics}.
+
+\subsection{Random planar maps and Liouville quantum gravity}\label{sec:planar-maps-intro}
+
+When \( \cM=0 \), the weight \( (\det\Delta_T)^{-\cM/2} \) used in Figure~\ref{fig:weighted-triangulations} is one.
+Thus the discrete analogue of pure gravity at fixed size and perimeter is a uniform triangulation of the disk.
+Equations~\eqref{eq:charges} and~\eqref{eq:area-charge} then predict \( Q=5/\sqrt6 \) and \( \gamma=\sqrt{8/3} \).
+
+Uniform \( p \)-angulations of the sphere have the same scaling limit, the \emph{Brownian map}, for every fixed \( p\ge3 \)~\cite{LeGallUniform,MiermontQuadrangulations,AddarioBerryAlbenque}.
+For uniform quadrangulations of a disk with \( n \) inner faces and perimeter asymptotically proportional to \( \sqrt n \), the analogous limit is the \emph{Brownian disk}~\cite{BettinelliMiermontDisk}.
+Miller and Sheffield~\cite{MSBrownian,MSBrownianIII} identified the Brownian map and disk with the quantum sphere and disk for \( \gamma = \sqrt{8/3} \), respectively.
+
+The determinant weight in Figure~\ref{fig:weighted-triangulations} is positive for every real \( \cM \).
+To pass from \( \charge_0 \) to \( \charge_1 \) at fixed size and perimeter, we simply multiply the weight of each triangulation \( T \) by \( (\det\Delta_T)^{(\charge_0-\charge_1)/2} \) and normalize.
+Whether these determinant-weighted triangulations converge to LQG is open for general \( \cM<25 \)~\cite[Question~7.1]{APPS}.
+
+For a planar map decorated by matter of central charge \( \cM<25 \),~\eqref{eq:charges} predicts the background charge \( Q \).
+When \( \cM\le1 \),~\eqref{eq:area-charge} also gives the LQG parameter \( \gamma\in(0,2] \).
+Table~\ref{tab:map-limits} lists several models, along with the observables known to converge. For a survey see~\cite{SheffieldRandomSurface}.
+
+\begin{table}[!htb]
+  \centering
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \renewcommand{\arraystretch}{1.23}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcc ll@{}}
+    \hline
+    Model & \( \cM \) & \( \gamma \) & What converges & Reference \\
+    \hline
+    Mated-CRT maps & \( (-\infty, 1) \) & \( (0, 2) \) & Area, path & \cite{MatedCRTTutte,MatedCRTSmith} \\
+    Active trees with bending & \( (-\infty, -2) \) & \( (0, \sqrt2) \) & Encoding walk & \cite{ActiveTreesBending} \\
+    Schnyder woods & \( -25/2 \) & \( 1 \) & Encoding walks & \cite{SchnyderWoods} \\
+    Bipolar orientations & \( -7 \) & \( \sqrt{4/3} \) & Encoding walk & \cite{BipolarOrientations} \\
+    Tree-weighted disks & \( -2 \) & \( \sqrt2 \) & Area, boundary length & \cite{HoldenTreeTutte,HoldenYuTreeMaps} \\
+    FK on infinite maps & \( (-2, 1) \) & \( (\sqrt2, 2) \) & Encoding walk & \cite{SheffieldInventory} \\
+    FK on the sphere & \( (-2, 1) \) & \( (\sqrt2, 2) \) & Component perimeters, areas & \cite{GwynneSunFiniteFK} \\
+    Uniform \( p \)-angulations & \( 0 \) & \( \sqrt{8/3} \) & Metric & \cite{LeGallUniform,MiermontQuadrangulations,AddarioBerryAlbenque} \\
+    Uniform triangulations & \( 0 \) & \( \sqrt{8/3} \) & Metric, area, length & \cite{HoldenSunCardy} \\
+    Critical Ising model & \( 1/2 \) & \( \sqrt3 \) & Spin-interface length & \cite{TurunenIsingInterface} \\
+    Critical FK, \( q = 4 \) & \( 1 \) & \( 2 \) & Encoding walk & \cite{FKFour} \\
+    Weighted six-vertex & \( (1, 25) \) & no real \( \gamma \) & Loop perimeters & \cite{EGPSixVertex} \\
+    \hline
+  \end{tabular*}
+  \caption{Random planar maps and their LQG parameters.
+  FK denotes the Fortuin--Kasteleyn model, with cluster weight \( 0 < q < 4 \) when \( -2 < \cM < 1 \).
+  On the sphere we consider the complementary components of the FK loops.
+  For \( \cM < 1 \) the limiting encoding walks describe decorated quantum surfaces via~\cite{DMS,MatingTreesSurvey}.
+  For mated-CRT maps, the results use the Tutte embedding in the disk and the Smith embedding on the sphere. The result for uniform triangulations of a polygon uses the Cardy embedding.
+  The last row is from forthcoming work.}
+  \label{tab:map-limits}
+\end{table}
+
+Much less is known in the supercritical regime \( 1<\cM<25 \).
+Here there is no nontrivial locally finite area measure determined locally by the field and compatible with~\eqref{eq:charts}~\cite[Theorem~1.5]{BGSSupercritical}.
+The curvature-weighted six-vertex model gives a test of the predicted \( Q \).
+In forthcoming work with Elvey Price and Gwynne~\cite{EGPSixVertex}, we show that the rescaled inner perimeters of nested loops converge jointly to the corresponding lengths of the \( \mathrm{CLE}_4 \) loops on the supercritical disk of Ang and Gwynne~\cite[Section~2.5.4]{AGSupercritical}.
+Convergence of the decorated surface itself is open.
+
+Table~\ref{tab:map-limits} suggests that LQG is a canonical scaling limit of random planar maps even for \( 0<Q<2 \), where the usual quantum area measure is unavailable.
+We therefore study the Liouville field itself for every \( Q>0 \).
+
+\subsection{Main results}\label{sec:critical-input}
+
+To compare Liouville fields with different background charges, we first rescale them so that they transform in the same way.
+Under a conformal change of coordinates \( \psi \), the length element \( e^\sigma |dz| \) becomes \( e^{\sigma \circ \psi + \log|\psi'|}|dz| \).
+Dividing~\eqref{eq:charts} by \( Q \), we see that \( \Phi/Q \) transforms as \( \sigma \) does.
+
+\begin{definition}[Weyl field]\label{def:weyl}
+  For a Liouville field \( \Phi \) with background charge \( Q > 0 \), we call \( W = \Phi/Q \) its \emph{Weyl field}.\footnote{Polyakov uses the logarithm of the metric factor, i.e., \( 2\sigma \).
+  We follow the convention of~\cite[Definition~6.6]{APPS}.}
+  In the coordinates given by a conformal map \( \psi \) the Weyl field is
+  \begin{equation}\label{eq:weyl-charts}
+    W^\psi = W \circ \psi + \log|\psi'|.
+  \end{equation}
+\end{definition}
+
+For a harmonic function \( h \) on \( \disk \), write \( \centered{h}=h-h(0) \). By the mean value property, \( \centered{h} \) has average zero on every circle centered at the origin.
+
+As in Definition~\ref{def:gaussian-reference} and Proposition~\ref{prop:free-boundary-split}, write a free-boundary GFF on \( \disk \) with zero boundary average as \( \centered{\varphi}=G + \centered{H} \).
+Here \( G \) is a zero-boundary GFF and \( \centered{H} \) is an independent Gaussian harmonic function with \( \centered{H}(0) = 0 \).
+Write \( \P_G \) and \( \P_{\centered{H}} \) for their respective laws.
+
+\begin{definition}[Liouville field on the disk]\label{def:field-measure}
+  Fix a \emph{bulk background charge} \( Q > 0 \) and a \emph{boundary background charge} \( Q^\partial > 0 \).
+  Under the infinite measure
+  \begin{equation*}
+    \P_G(\dd G)\,\P_{\centered{H}}(\dd \centered{H})\,e^{-(Q^\partial)^2\weylconst}\,\dd \weylconst, \qquad \weylconst \in \R,
+  \end{equation*}
+  define the Liouville field \( \Phi \) and its Weyl field \( W = \Phi/Q \) by
+  \begin{equation}\label{eq:unrestricted}
+    \Phi = G + \frac{Q}{Q^\partial}\centered{H} + Q\weylconst, \qquad
+    W = \frac{G}{Q} + \frac{\centered{H}}{Q^\partial} + \weylconst.
+  \end{equation}
+  Write \( \mathcal L_{Q, Q^\partial} \) for the law of \( W \) under this measure.
+
+  We call \( \weylconst \) the \emph{additive constant} of \( W \) and \( \centered{W} = W - \weylconst \) the \emph{centered Weyl field}.
+  Write \( \centered{\mathcal L}_{Q, Q^\partial} \) for the probability law of \( G/Q + \centered{H}/Q^\partial \) under \( \P_G \otimes \P_{\centered{H}} \).
+  Under the infinite measure above, the joint law of the centered field and the additive constant is
+  \begin{equation*}
+     \Law(\centered{W},\weylconst)
+     = \centered{\mathcal L}_{Q, Q^\partial} \otimes \left[e^{-(Q^\partial)^2\weylconst}\,\dd \weylconst\right].
+  \end{equation*}
+\end{definition}
+
+More generally, we write \( W=\dirpart+\harm \) when the Weyl field is the sum of a multiple \( \dirpart \) of a zero-boundary GFF and a harmonic function \( \harm \). We put
+\begin{equation*}
+   \weylconst = \harm(0),\qquad \centered{\harm} = \harm - \weylconst,\qquad \centered{W} = \dirpart + \centered{\harm}.
+\end{equation*}
+Lemma~\ref{lem:projection-recovery} shows how to recover \( \harm \) from \( W \).
+
+\begin{remark*}
+  The corresponding additive constant of \( \Phi \) is \( c = Q\weylconst \).
+  For \( Q^\partial = Q \) we have
+  \begin{equation*}
+     \Phi = G + \centered{H} + c, \qquad e^{-Q^2\weylconst}\,\dd \weylconst = \frac1Q e^{-Qc}\,\dd c.
+  \end{equation*}
+  Here \( \dd c \) is Lebesgue measure on the additive constant, as in the disk path integral~\cite[Section~3.1]{HRVDisk}.
+  The measure \( e^{-Qc}\,\dd c \) also appears in the conformal welding of quantum disks~\cite[Definition~2.4]{AHSIntegrability}.
+  Thus the law of \( \Phi \) is \( 1/Q \) times the Liouville field measure without insertions and with the bulk and boundary cosmological constants set to zero.\footnote{In the notation of Ang and Gwynne~\cite[Remark~3.1 and Definition~A.1]{AGSupercritical}, \( (W \mapsto QW)_*\mathcal L_{Q,Q} = Q^{-1}\mathrm{LF}_{\disk}(\cL) \), where \( \cL = 1 + 6Q^2 \).
+  See Lemma~\ref{lem:half-plane-normalization} for the normalization.}
+\end{remark*}
+
+We now give a continuum analogue of the determinant weight in Section~\ref{sec:planar-maps-intro}.
+For a smooth approximation \( \sigma \) of \( W \), let \( \reldet(\sigma) \) be the ratio of the Dirichlet Laplacian determinants for \( e^{2\sigma}|dz|^2 \) and \( |dz|^2 \), defined by zeta regularization in Section~\ref{sec:projections}.
+
+In~\eqref{eq:unrestricted} we have \( \dirpart = G/Q \) and \( \centered{\harm} = \centered{H}/Q^\partial \).
+We approximate \( W \) by \( \dirpart_N + \harm_M + \weylconst \) as follows.
+Fix a Dirichlet orthonormal basis \( (e_j)_{j\ge1} \) of \( H_0^1(\disk) \) in \( C_c^\infty(\disk) \). Denote the dual of \( H_0^1(\disk) \) by \( \Hminusone(\disk) \).
+Let \( \dirpart_N \) be the projection of \( \dirpart \) onto the first \( N \) basis functions. For \( \harm_M \) take the terms of degrees \( 1,\dots,M \) in the harmonic expansion of \( \harm \) about zero (Definition~\ref{def:dirichlet-projection}).
+
+For \( i = 0, 1 \) fix \( Q_i, Q_i^\partial > 0 \).
+Write \( \mathcal L_i = \mathcal L_{Q_i, Q_i^\partial} \) and \( \centered{\mathcal L}_i = \centered{\mathcal L}_{Q_i, Q_i^\partial} \). Set
+\begin{equation}\label{eq:two-weights}
+  p = 3(Q_1^2 - Q_0^2), \qquad p_\partial = 3\big((Q_1^\partial)^2 - (Q_0^\partial)^2\big).
+\end{equation}
+
+\begin{theorem}[Determinant weighting of Liouville fields]\label{thm:unrestricted}
+  For \( N, M\ge0 \) put
+  \begin{equation}\label{eq:tilt}
+    \dd\mathcal L^{(N, M)}_{0\to1}(W)
+    =\left(\frac{Q_1}{Q_0}\right)^N
+     \left(\frac{Q_1^\partial}{Q_0^\partial}\right)^{2M}
+     \reldet(\dirpart_N)^p\,\reldet(\harm_M + \weylconst)^{p_\partial}\,\dd\mathcal L_0(W).
+  \end{equation}
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+    \item The triple \( (\dirpart_N,\harm_M,\weylconst) \) has the same law under \( \mathcal L^{(N,M)}_{0\to1} \) and \( \mathcal L_1 \).
+    Under \( \mathcal L^{(N,M)}_{0\to1} \), the joint law of \( (\centered{W},\weylconst) \) is
+    \begin{equation*}
+      \centered{\mathcal L}^{(N,M)}_{0\to1}
+      \otimes \left[e^{-(Q_1^\partial)^2\weylconst}\,\dd\weylconst\right].
+    \end{equation*}
+    \item As \( N,M\to\infty \) at arbitrary relative rates, the probability measures \( \centered{\mathcal L}^{(N,M)}_{0\to1} \) in part~\textup{(i)} converge weakly to \( \centered{\mathcal L}_1 \) on \( \Hminusone(\disk) \).
+    \item In the same limit, for the full field we have
+    \begin{equation*}
+      \int F\,\dd\mathcal L^{(N,M)}_{0\to1} \longrightarrow \int F\,\dd\mathcal L_1
+    \end{equation*}
+    for every bounded continuous \( F:\Hminusone(\disk)\to\R \) with bounded support.
+  \end{enumerate}
+\end{theorem}
+
+In view of part~\textup{(i)}, part~\textup{(ii)} also gives weak convergence for the full field if we restrict \( \weylconst \) to an interval bounded below.
+The passage to the limit is necessary.
+Unless both background charges stay the same, \( \mathcal L_0 \) and \( \mathcal L_1 \) are mutually singular (Remark~\ref{rem:standard-disks-and-matter}).
+
+\begin{remark}
+The Polyakov--Alvarez formula in the form~\eqref{eq:cutoff-det} gives
+\begin{equation}\label{eq:factorization}
+  \reldet(\dirpart_N + \harm_M + \weylconst)
+    = \reldet(\dirpart_N)\,\reldet(\harm_M)\,e^{-\weylconst/3}.
+\end{equation}
+The last factor, raised to \( p_\partial \), changes the density of \( \weylconst \) from \( e^{-(Q_0^\partial)^2\weylconst} \) to \( e^{-(Q_1^\partial)^2\weylconst} \).
+
+For \( Q_i^\partial=Q_i \), \( i=0,1 \), the matter central charges are \( \charge_i=25-6Q_i^2 \) by~\eqref{eq:charges}. Thus both exponents in~\eqref{eq:two-weights} equal \( (\charge_0-\charge_1)/2 \).
+For \( M=N \), combining~\eqref{eq:tilt} and~\eqref{eq:factorization} gives precisely the weight predicted by Polyakov,
+\begin{equation}\label{eq:diag}
+  \frac{\dd\mathcal L^{(N,N)}_{0\to1}}{\dd\mathcal L_0}(W)
+    = \left(\frac{Q_1}{Q_0}\right)^{3N}
+      \reldet(\dirpart_N + \harm_N + \weylconst)^{\frac{\charge_0 - \charge_1}2}.
+\end{equation}
+The exponent \( 3N \) counts \( N \) Dirichlet coefficients and \( 2N \) harmonic coefficients, two for each frequency.
+In~\cite[Theorem~6.9]{APPS} we conditioned on the number of squares in a random subdivision. In contrast, here we fix the projections in advance.
+\end{remark}
+
+Unless otherwise specified, we consider quantum disks without marked points.\footnote{In the usual constructions of~\cites[Definition~4.21]{DMS}[Definitions~2.3 and~2.7]{AGSupercritical}, the disk comes with two marked boundary points.}
+Let \( \mathcal G = \operatorname{Aut}(\disk) \) and fix a Haar measure \( \mathfrak m \) on \( \mathcal G \).
+Following~\cite{AHSIntegrability}, the \emph{uniform embedding} of a quantum disk represented by \( W \) is the image of \( \mathfrak m \) under \( \psi\mapsto W^\psi \).
+Replacing \( W \) by \( W^\alpha \) amounts to replacing \( \psi \) by \( \alpha\circ\psi \), which preserves Haar measure.
+We extend this definition to measures on disks by integration.
+
+For all \( Q,Q^\partial>0 \), Proposition~\ref{prop:invariance} shows that the measure \( \mathcal L_{Q,Q^\partial} \) is invariant under the coordinate change~\eqref{eq:weyl-charts}.
+We next ask when it is the uniform embedding of a measure on quantum disks.
+
+By analogy with~\eqref{eq:charges}, we also parametrize the boundary background charge by \( \cM^\partial := 25 - 6(Q^\partial)^2 \).
+As in~\eqref{eq:area-charge}, the equation
+\begin{equation}\label{eq:beta}
+   Q^\partial = \baseQ_\beta, \qquad \baseQ_\beta := \frac2\beta + \frac\beta2
+\end{equation}
+has a solution \( \beta\in(0,2] \) precisely when \( Q^\partial\ge 2 \), in which case it is unique.
+
+Starting from an ordinary \( \beta \)-quantum disk of perimeter \( L \), we obtain a \emph{\( (Q,\beta) \)-quantum disk} by changing the bulk background charge to \( Q \) while preserving the boundary length measure (Definition~\ref{def:base-disk}).
+
+\begin{theorem}[From Liouville fields to quantum disks]\label{thm:uniform}
+  For \( Q, Q^\partial > 0 \) the following are equivalent.
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+    \item \( Q^\partial \ge 2 \), or equivalently \( \cM^\partial \le 1 \). That is, the boundary charge is subcritical or critical.
+    \item \( \mathcal L_{Q, Q^\partial} \) is the uniform embedding of a \( \sigma \)-finite measure on quantum disks.
+    \item There is a measure on pairs \( (W,\xi) \), \( \xi \in \partial\disk \), with first marginal \( \mathcal L_{Q, Q^\partial} \), invariant under
+    \begin{equation*}
+       (W,\xi) \longmapsto (W^\psi,\psi^{-1}(\xi)), \qquad \psi \in \mathcal G .
+    \end{equation*}
+  \end{enumerate}
+  When \( Q^\partial \ge 2 \), one obtains the measure in \textup{(ii)}, up to a constant, by integrating the law of the \( (Q,\beta) \)-quantum disk of perimeter \( L \) against \( L^{-2-4/\beta^2}\,\dd L \).
+\end{theorem}
+
+For \( Q = Q^\partial > 2 \) the uniform embedding formula is due to Ang, Holden, and Sun~\cite[Theorem~1.2]{AHSIntegrability}.
+We take a limit in their formula to obtain the critical case. The result was anticipated in~\cite[Remark~A.2]{AGSupercritical}.
+
+There is no restriction on the bulk background charge other than \( Q>0 \).
+In fact, the supercritical disks of Ang and Gwynne~\cite{AGSupercritical} have \( Q<2 \) and a critical boundary, i.e., \( Q^\partial=2 \).
+We refer to these and the usual subcritical and critical disks as \emph{standard quantum disks}.
+By Definition~\ref{def:base-disk} and Proposition~\ref{prop:standard-family}, their charges satisfy
+\begin{equation}\label{eq:standard-curve}
+  Q^\partial = \max\{Q, 2\}.
+\end{equation}
+For two standard quantum disks, the relation~\eqref{eq:standard-curve} simplifies the weight in~\eqref{eq:tilt}. If \( Q_0,Q_1\ge 2 \) and \( M=N \), we get~\eqref{eq:diag}.
+If \( Q_0,Q_1\le 2 \), the boundary background charge stays at two, so \( p_\partial=0 \) and the only determinant factor is \( \reldet(\dirpart_N)^p \).
+
+At unit perimeter, the boundary length measure is a probability measure. Sample three points independently from it.
+Starting with the first point sampled, send the three points in counterclockwise order to \( 1 \), \( e^{2\pi i/3} \), and \( e^{4\pi i/3} \), respectively.
+This gives the \emph{three-point chart} of Definition~\ref{def:three-point-chart}.
+
+For \( i=0,1 \), let \( (W_i,\nu^{(i)}) \) be the Weyl field and boundary length measure of a \( (Q_i,\beta_i) \)-quantum disk in this three-point chart, with \( Q_i>0 \), \( \beta_i\in(0,2] \), and \( Q_i^\partial=\baseQ_{\beta_i} \).
+Write \( \dirpart_N,\harm_M \) for the projections of \( W_0 \) in Theorem~\ref{thm:unrestricted}, with \( N\ge1 \) and \( M\ge0 \). In particular the constant term is left out of \( \harm_M \).
+Recall that \( p=3(Q_1^2-Q_0^2) \) and \( p_\partial=3((Q_1^\partial)^2-(Q_0^\partial)^2) \).
+We use the \( \Hminusone(\disk) \) topology for fields and the weak topology for boundary measures.
+
+\pagebreak[3]
+\begin{theorem}[Determinant weighting of \( (Q,\beta) \)-quantum disks]\label{thm:fixed-perimeter}
+  Weight the law of \( (W_0,\nu^{(0)}) \) as follows and normalize to total mass one.
+  \begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+    \item If \( Q_0^\partial=Q_1^\partial \), use the weight \( \reldet(\dirpart_N)^p \).
+    The law of \( \nu^{(0)} \) is unchanged for every \( N \), and \( (W_0,\nu^{(0)}) \) converges in law to \( (W_1,\nu^{(1)}) \) as \( N\to\infty \).
+    \item If \( Q_0^\partial\ne Q_1^\partial \), use the weight in~\eqref{eq:mode-weight}. This is \( \reldet(\dirpart_N)^p\,\reldet(\harm_M)^{p_\partial} \) times a correction for the marks and another for the perimeter, both functions of \( \harm_M \) alone.
+    Then \( \centered{W}_0 \) converges in law to \( \centered{W}_1 \) as \( N,M\to\infty \) at arbitrary relative rates.
+  \end{enumerate}
+\end{theorem}
+
+In part~\textup{(ii)} we can also approximate the additive constant and the boundary length measure of the target disk by functions of the harmonic projection \( \harm_M \).
+The resulting field and length measure converge jointly in law to \( (W_1,\nu^{(1)}) \) by Corollary~\ref{cor:cross-disk}.
+
+The proofs of Theorems~\ref{thm:unrestricted}, \ref{thm:uniform} and~\ref{thm:fixed-perimeter} are in Sections~\ref{sec:projections}, \ref{sec:uniform} and~\ref{sec:two-charges}, respectively.
+Section~\ref{sec:discussions} concludes with open questions.
+The appendices cover boundary length measures, the uniform embedding formula, and technical estimates required to prove the main results.
+
+\section{Determinant weighting of Liouville fields}\label{sec:unrestricted}
+
+\subsection{The Gaussian fields on the disk}\label{sec:chart-projections}
+
+We use the normalization
+\begin{equation*}
+  (f, g)_\nabla = \frac{1}{2\pi}\int_\disk \nabla f \cdot \nabla g\,\dd x, \qquad
+  \direnergy(f) = (f, f)_\nabla .
+\end{equation*}
+Write \( H_0^1(\disk) \) for the completion of \( C_c^\infty(\disk) \) in the Dirichlet norm \( \| \cdot \|_\nabla \) and \( \Hminusone(\disk) \) for its dual.
+We write \( F_n\to F \) in \( \Hminusone_{\mathrm{loc}}(\disk) \) if \( \chi F_n\to\chi F \) in \( \Hminusone(\disk) \) for every \( \chi\in C_c^\infty(\disk) \).
+We give the space \( \mathcal M(\partial\disk) \) of finite nonnegative Borel measures on the circle the topology of weak convergence.
+
+\begin{definition}[GFF on the disk]\label{def:gaussian-reference}
+  Let \( (\xi_j)_{j \ge 1} \) be independent standard normal random variables.
+  For an orthonormal basis \( (e_j)_{j \ge 1} \) of \( H_0^1(\disk) \), the random distribution \( \sum_{j \ge 1}\xi_j e_j \) is a \emph{zero-boundary GFF}.
+
+  Using an orthonormal basis of the functions of finite Dirichlet energy modulo constants gives a \emph{free-boundary GFF} (or \emph{Neumann GFF}) \( \varphi \) modulo constants.
+  We write \( \centered{\varphi} \) for the representative with zero average on \( \partial\disk \) with respect to \( \dd\theta/(2\pi) \).
+\end{definition}
+
+Both laws are independent of the orthonormal basis.
+For the zero-boundary GFF the covariance is \( 2\pi\Delta^{-1} \), where \( \Delta \) is the positive Dirichlet Laplacian.
+The Green function thus has singularity \( -\log|z - w| \). For more background on the GFF, see~\cite{SheffieldGFF,WernerPowellGFF}.
+
+\begin{proposition}\label{prop:free-boundary-split}
+  Let \( \centered{\varphi} \) be a free-boundary GFF on \( \disk \) with zero boundary average.
+  Then \( \centered{\varphi} = G + \centered{H} \), where \( G \) is a zero-boundary GFF and \( \centered{H} \) is an independent centered Gaussian harmonic function with \( \centered{H}(0) = 0 \) and covariance
+  \begin{equation}\label{eq:kernel}
+    \mathcal K(z, w) := \Cov(\centered{H}(z), \centered{H}(w)) = -2\log|1 - z\overline w|, \qquad z, w \in \disk.
+  \end{equation}
+\end{proposition}
+
+\begin{proof}
+  By integration by parts the orthogonal complement of \( H_0^1(\disk) \) consists of harmonic functions modulo constants.
+  An orthonormal basis for this complement is given by~\cite[Section~4.1.4]{DMS}
+  \begin{equation*}
+    \sqrt{2/n}\, \Re z^n, \quad \sqrt{2/n}\, \Im z^n, \qquad n \ge 1.
+  \end{equation*}
+  Taking independent standard normal coefficients in this basis gives \( \centered{H} \), independently of \( G \).
+  The series converges locally uniformly almost surely and has covariance \( 2\Re\sum_{n\ge1}(z\overline w)^n/n = \mathcal K(z, w) \).
+\end{proof}
+
+For a harmonic function \( h \) of finite Dirichlet energy, the same expansion gives
+\[
+  (\mathcal K(\cdot,a),\centered h)_\nabla=\centered h(a)=h(a)-h(0),\qquad a\in\disk.
+\]
+
+\begin{proposition}[Conformal invariance]\label{prop:invariance}
+  For \( Q, Q^\partial > 0 \) the measure \( \mathcal L_{Q, Q^\partial} \) is invariant under the coordinate change \( W \mapsto W^\psi \) in~\eqref{eq:weyl-charts} for every \( \psi \in \mathcal G \).
+\end{proposition}
+
+\begin{proof}
+  Set \( a = \psi^{-1}(0) \) and \( Y = \centered{H}\circ\psi - \centered{H}(\psi(0)) \). By conformal invariance of the Dirichlet inner product, \( (G\circ\psi, Y) \) has the law of \( (G, \centered{H}) \).
+  Write \( \psi(z)=e^{i\theta}(z-a)/(1-\overline a z) \). The rotation drops out of \( |\psi'(z)|=(1-|a|^2)/|1-\overline a z|^2 \), so by~\eqref{eq:kernel}
+  \begin{equation*}
+    \log|\psi'(z)|=\log(1-|a|^2)-2\log|1-\overline a z|
+      =\mathcal K(z,a)-\tfrac12\mathcal K(a,a).
+  \end{equation*}
+  Since \( Y(a)=-\centered H(\psi(0)) \), we can now write~\eqref{eq:weyl-charts} as
+  \begin{equation*}
+    W^\psi = \frac{G\circ\psi}{Q} + \frac{Y}{Q^\partial} + \mathcal K(\cdot, a) + \weylconst',
+    \qquad \weylconst' = \weylconst - \frac{Y(a)}{Q^\partial} - \frac{\mathcal K(a, a)}2 .
+  \end{equation*}
+  Changing variables from \( \weylconst \) to \( \weylconst' \) for fixed \( Y \) and using \( \mathcal K(a,a)=\Var(Y(a)) \), we get
+  \begin{equation*}
+    e^{-(Q^\partial)^2\weylconst}\,\dd\weylconst
+      = \exp\!\left\{-Q^\partial Y(a)-\tfrac12(Q^\partial)^2\Var(Y(a))\right\}
+        e^{-(Q^\partial)^2\weylconst'}\,\dd\weylconst'.
+  \end{equation*}
+  The first factor on the right has mean one by the Gaussian moment generating function.
+  By the Cameron--Martin formula~\cite[Section~3.3.3]{WernerPowellGFF}, weighting by \( e^{tY(a)-t^2\Var(Y(a))/2} \) gives \( Y \) the law of \( Y+t\mathcal K(\cdot,a) \), since \( \Cov(Y(z),Y(a))=\mathcal K(z,a) \).
+  Taking \( t=-Q^\partial \) cancels the shift in \( Y/Q^\partial+\mathcal K(\cdot,a) \), proving invariance.
+\end{proof}
+
+\subsection{Finite projections and the Laplacian determinant}\label{sec:projections}
+
+Throughout the paper, we fix a Dirichlet orthonormal basis \( (e_j)_{j\ge1} \) of \( H_0^1(\disk) \) in \( C_c^\infty(\disk) \), obtained for instance by Gram--Schmidt.\footnote{The Dirichlet eigenfunctions, suitably normalized, are a common choice in Definition~\ref{def:gaussian-reference}. However, their Laplacians are not compactly supported in \( \disk \) as required here.}
+
+\begin{definition}[Finite projections]\label{def:dirichlet-projection}
+  For any distribution \( F \) on \( \disk \) put
+  \begin{equation}\label{eq:projections}
+    x_j(F) = \frac{1}{2\pi}\langle F, \Delta e_j\rangle, \qquad
+    \Pi_N F = \sum_{j = 1}^N x_j(F)e_j .
+  \end{equation}
+  We call \( x_j(F) \) the \( j \)th \emph{Dirichlet coordinate} of \( F \).
+  Indeed, \( x_j(F) = (F, e_j)_\nabla \) if \( F \in H_0^1(\disk) \).
+
+  For a harmonic function \( h \) on \( \disk \), write its locally uniformly convergent expansion as
+  \begin{equation*}
+    h(z) = h(0) + \sum_{n = 1}^\infty \bigl(a_n\Re z^n + b_n\Im z^n\bigr).
+  \end{equation*}
+  Let \( \harmproj_M h \) be the sum over \( 1\le n\le M \). The range of \( \harmproj_M \) is the space of harmonic polynomials of degree at most \( M \) vanishing at zero,
+  \begin{equation*}
+    \mathfrak H_M = \operatorname{span}_{\R}\{\Re z^n, \Im z^n:1\le n\le M\}.
+  \end{equation*}
+\end{definition}
+
+Since \( \langle h, \Delta e_j\rangle = \langle\Delta h, e_j\rangle = 0 \) for every harmonic \( h \), we have \( \Pi_N(F + h) = \Pi_N F \), even if \( h \) has infinite Dirichlet energy.
+Also, the metric \( e^{2\Pi_N F}|dz|^2 \) agrees with the flat metric in a neighborhood of the boundary depending only on \( N \) and the basis.
+
+\begin{lemma}\label{lem:projection-recovery}
+  Suppose \( W = \dirpart + \harm \), where \( \dirpart = G/Q \) for a zero-boundary GFF \( G \) and \( \harm \) is harmonic.
+  Then \( \Pi_N W \to \dirpart \) in \( \Hminusone(\disk) \) almost surely and in mean square.
+  In particular \( W \) determines \( \harm \) measurably.
+\end{lemma}
+
+\begin{proof}
+  For the martingale \( Q\Pi_N W=\sum_{j=1}^N x_j(G)e_j \), the Hilbert--Schmidt bound~\cite[proof of Proposition~2.7]{SheffieldGFF} gives
+  \( \sup_N\E\|Q\Pi_N W\|_{\Hminusone}^2=\sum_{j\ge1}\|e_j\|_{\Hminusone}^2<\infty \).
+  The martingale convergence theorem gives convergence almost surely and in mean square. The limit is \( G \) by Definition~\ref{def:gaussian-reference}.
+
+  It remains to recover the values of the harmonic distribution \( \harm=W-\dirpart \).
+  Fix \( K\Subset U\Subset\disk \). Choose a smooth radial function \( \rho \) of integral one supported in a ball about zero of radius less than \( \operatorname{dist}(K,\partial U) \).
+  By the mean value property, for every harmonic \( h \) and \( z\in K \),
+  \begin{equation*}
+    h(z)=\langle h,\rho(\cdot-z)\rangle,\qquad
+      |h(z)|\le \|h\|_{\Hminusone(U)}\|\rho\|_\nabla.
+  \end{equation*}
+  Thus local \( \Hminusone \) convergence of harmonic functions implies uniform convergence on \( K \).
+\end{proof}
+
+For a harmonic function \( h \), its Fourier coefficients on any circle centered at zero determine \( \harmproj_M h \).
+For \( W=\dirpart+\harm \) as in Lemma~\ref{lem:projection-recovery}, put
+\begin{equation}\label{eq:two-projections}
+  \dirpart_N = \Pi_N W, \qquad \harm_M = \harmproj_M\harm, \qquad \weylconst = \harm(0).
+\end{equation}
+We take \( \Pi_0=\harmproj_0=0 \). As \( N,M\to\infty \), \( \dirpart_N + \harm_M\to \centered{W} = W - \weylconst \) almost surely in \( \Hminusone_{\mathrm{loc}}(\disk) \).
+
+Recovering \( \weylconst \) in~\eqref{eq:two-projections} also shows that \( \mathcal L_{Q,Q^\partial} \) is \( \sigma \)-finite, a fact we use in the proof of Theorem~\ref{thm:uniform}.
+Indeed, the measurable sets \( \{\weylconst\ge -n\} \) cover the field space up to a null set and each has finite mass by~\eqref{eq:unrestricted}.
+
+We now compute the determinant for these projections.
+For a smooth metric \( g \) on \( \overline{\disk} \) let \( 0 < \lambda_1(g) \le \lambda_2(g) \le \cdots \) be its Dirichlet eigenvalues, counted with multiplicity.
+Recall~\cite{RaySinger,OPS} that
+\begin{equation*}
+   \zeta_g(s) = \sum_{j \ge 1}\lambda_j(g)^{-s}\quad(\operatorname{Re}s > 1),
+   \qquad \log\detD{g} = -\zeta_g'(0),
+\end{equation*}
+where we use the meromorphic continuation of \( \zeta_g \), regular at \( 0 \).
+
+For \( \sigma \) smooth on \( \overline\disk \), write \( g_\sigma = e^{2\sigma}|dz|^2 \) and \( \reldet(\sigma) = \detD{g_\sigma}/\detD{g_0} \).
+We use the following special case of the Polyakov--Alvarez formula.
+
+\begin{inputtheorem}[{\cite[Proposition~6.8]{APPS}}]\label{input:anomaly}
+
+If \( \int_{\partial\disk}\partial_n\sigma\,|dz| = 0 \), where \( \partial_n \) denotes the outward normal derivative, then
+  \begin{equation*}
+    \log\reldet(\sigma)
+    = -\frac{1}{12\pi}\int_\disk|\nabla\sigma|^2\, \dd x
+      -\frac{1}{6\pi}\int_{\partial\disk}\sigma\,|dz|.
+  \end{equation*}
+\end{inputtheorem}
+
+Apply this formula to \( \sigma=\dirpart_N+\harm_M+\weylconst \).
+Near the circle \( \sigma=\harm_M+\weylconst \), so its circle average is \( \weylconst \).
+The integral of its normal derivative vanishes by the divergence theorem since \( \harm_M \) is harmonic.
+Since \( \dirpart_N \) and \( \harm_M \) are Dirichlet orthogonal, we get
+\begin{equation}\label{eq:cutoff-det}
+  \log\reldet(\dirpart_N + \harm_M + \weylconst)
+    = -\tfrac16\direnergy(\dirpart_N) - \tfrac16\direnergy(\harm_M) - \tfrac{\weylconst}{3}.
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:unrestricted}]
+  \textup{(i)} Consider one coordinate \( x_j(\centered W)=x_j(G)/Q \) under \( \centered{\mathcal L}_{Q,Q^\partial} \).
+  It is a standard normal divided by \( Q \).
+  Since \( \direnergy(x e_j)=x^2 \), equation~\eqref{eq:cutoff-det} gives its density in the form
+  \begin{equation*}
+    \frac{Q}{\sqrt{2\pi}} e^{-Q^2 x^2/2}
+      = \frac{Q}{\sqrt{2\pi}}\reldet(x e_j)^{3Q^2}.
+  \end{equation*}
+  The \( 2M \) coordinates of \( \harm_M \) in the basis of Proposition~\ref{prop:free-boundary-split} have the same density with \( Q^\partial \) in place of \( Q \).
+  Also, \( e^{-(Q^\partial)^2\weylconst} = \reldet(\weylconst)^{3(Q^\partial)^2} \).
+  Multiplying these densities and using~\eqref{eq:cutoff-det}, we get the joint density of \( (\dirpart_N,\harm_M,\weylconst) \),
+  \begin{equation*}
+    \frac{Q^N(Q^\partial)^{2M}}{(2\pi)^{N/2+M}}\,
+       \reldet(\dirpart_N)^{3Q^2}\,
+       \reldet(\harm_M+\weylconst)^{3(Q^\partial)^2}.
+  \end{equation*}
+  The ratio of the two densities for \( i=1 \) and \( i=0 \) is the weight in~\eqref{eq:tilt}.
+
+  By independence, the remaining coefficients still have their original laws.
+  We can therefore couple the centered fields for all \( N,M \) by setting
+  \begin{equation}\label{eq:full-coupling}
+    \centered{W}^{(N, M)} =
+    \frac{\Pi_N G}{Q_1} + \frac{G - \Pi_N G}{Q_0}
+    + \frac{\harmproj_M \centered{H}}{Q_1^\partial} + \frac{\centered{H} - \harmproj_M \centered{H}}{Q_0^\partial}.
+  \end{equation}
+  This proves the product decomposition with \( \centered{\mathcal L}^{(N,M)}_{0\to1} = \Law(\centered{W}^{(N,M)}) \).
+
+  \textup{(ii)} By Lemma~\ref{lem:projection-recovery}, the first two terms in~\eqref{eq:full-coupling} converge almost surely in \( \Hminusone(\disk) \) to \( G/Q_1 \).
+  For the harmonic part, the basis functions in Proposition~\ref{prop:free-boundary-split} are orthogonal in \( L^2(\disk) \) as well.
+  Both functions of degree \( n \) have squared norm \( \pi/[n(n+1)] \).
+  The coefficients have second moment one, so the sum of the squared norms of the terms is finite almost surely.
+  Thus the series converges in \( L^2(\disk) \) to \( \centered H \) and
+  \begin{equation*}
+    \E\|\centered H-\harmproj_M\centered H\|_{L^2(\disk)}^2 = 2\pi \sum_{n>M}\frac{1}{n(n+1)}=\frac{2\pi}{M+1}.
+  \end{equation*}
+  This proves the convergence of the centered fields since \( L^2(\disk)\hookrightarrow\Hminusone(\disk) \).
+
+  \textup{(iii)} Let \( F:\Hminusone(\disk)\to\R \) be bounded and continuous with bounded support. Fix \( \chi\in C_c^\infty(\disk) \) with integral one.
+  Put \( X_{N,M}=\langle\centered{W}^{(N,M)},\chi\rangle \). These are centered Gaussians with uniformly bounded variance, since in~\eqref{eq:full-coupling} each independent Gaussian coefficient is rescaled by one of four fixed factors.
+  On the bounded support of \( F \) we have \( |\langle w,\chi\rangle|\le\|w\|_{\Hminusone}\|\chi\|_\nabla\le A \) for some \( A<\infty \).
+  Since \( \chi \) has integral one, \( F(\centered W^{(N,M)}+\weylconst)\ne0 \) implies \( |X_{N,M}+\weylconst|\le A \), hence \( |X_{N,M}|\ge|\weylconst|-A \). The Gaussian tail bound gives, for some \( C,b>0 \) independent of \( N,M \),
+  \begin{equation*}
+     \E\big|F(\centered{W}^{(N,M)}+\weylconst)\big|\le C e^{-b\weylconst^2}.
+  \end{equation*}
+  This bound is integrable against \( e^{-(Q_1^\partial)^2\weylconst}\,\dd\weylconst \), so the result follows by dominated convergence.
+\end{proof}
+
+\begin{remark}[Mutual singularity]\label{rem:standard-disks-and-matter}
+  In~\eqref{eq:full-coupling} we changed the first \( N \) coefficients of the zero-boundary part and the first \( 2M \) of the harmonic part. No matter how large we take \( N,M \), we can still recover the original charges from the remaining coefficients. Indeed,
+  \begin{equation*}
+     \frac{\direnergy(\dirpart_n)}n \longrightarrow Q^{-2},
+     \qquad \frac{\direnergy(\harm_n)}{2n} \longrightarrow (Q^\partial)^{-2}
+     \qquad\text{as }n\to\infty
+  \end{equation*}
+  for \( \mathcal L_{Q,Q^\partial} \)-almost every \( W \) by the strong law of large numbers. Thus \( \mathcal L_0 \) and \( \mathcal L_1 \) are mutually singular if either charge changes.
+\end{remark}
+
+\section{From Liouville fields to quantum disks}\label{sec:disks}
+
+We first choose an embedding by sampling three points from the boundary length measure.
+In this chart we can vary the bulk background charge while keeping the boundary law fixed.
+We then prove that integrating over all embeddings and perimeters gives \( \mathcal L_{Q,Q^\partial} \) precisely when \( Q^\partial\ge2 \).
+
+\subsection{Quantum disks in the three-point chart}\label{sec:independent-interior}
+
+Two boundary marks leave one degree of freedom in the choice of embedding.
+For instance, every dilation of the upper half-plane fixes \( 0 \) and \( \infty \).
+A third mark fixes the embedding.
+
+\begin{definition}[Three-point chart]\label{def:three-point-chart}
+  Consider a quantum disk with field \( \Phi \) and boundary length measure \( \nu \) in \( \disk \).
+  We assume that \( \Phi \) transforms by~\eqref{eq:charts} with background charge \( Q \) and that \( \nu \) is non-atomic with total mass \( L \in (0,\infty) \).
+  Under the same coordinate change \( \psi \), the boundary length measure becomes \( (\psi^{-1})_*\nu \).
+
+  Given \( (\Phi, \nu) \), sample three points independently from \( \nu/L \).
+  Call the first one \( w_1 \) and label the other two so that \( w_1, w_2, w_3 \) are in counterclockwise order.
+  Almost surely these points are distinct.
+  Hence there is a unique conformal automorphism \( \alpha \) of \( \disk \) such that \( \alpha(w_j) = z_j \), where \( z_j = \exp\{\frac{2\pi i(j - 1)}3\} \) for \( j = 1, 2, 3 \).
+
+  The \emph{three-point chart} is given by
+  \begin{equation*}
+      \bigl(\Phi \circ \alpha^{-1} + Q\log|(\alpha^{-1})'|, \, \alpha_*\nu\bigr).
+  \end{equation*}
+  Uniqueness of the automorphism sending \( w_j \) to \( z_j \) shows that the chart depends only on the disk and the three sampled points.
+\end{definition}
+
+The two marks on a doubly marked subcritical or critical disk are distinct almost surely.
+Given the unmarked disk, they are independent samples from \( \nu/L \)~\cites[Proposition~A.8]{DMS}[Lemma~2.6]{AGSupercritical}.
+If \( \nu \) had an atom, the two marks would coincide with positive probability.
+
+Let \( (\Upsilon_\gamma,\nu_\gamma) \) be the ordinary \( \gamma \)-quantum disk of perimeter one in this chart.
+For \( \gamma<2 \), Cercl\'e~\cite{CercleDisk} obtains it from the disk path integral~\cite{HRVDisk} with zero bulk cosmological constant and three boundary insertions of weight \( \gamma \).
+The boundary cosmological factor then cancels upon normalization.
+
+In the three-point chart, the zero-boundary part of the field is still a GFF independent of \( \nu_\gamma \).
+
+\begin{proposition}\label{prop:disk-split}
+  For \( 0<\gamma\le2 \) we have almost surely
+  \begin{equation*}
+    \Upsilon_\gamma=G_\gamma+H_\gamma,\qquad G_\gamma=\lim_{N\to\infty}\Pi_N\Upsilon_\gamma \quad\text{in }\Hminusone(\disk).
+  \end{equation*}
+  Here \( H_\gamma \) is harmonic and \( G_\gamma \) is a zero-boundary GFF independent of \( (H_\gamma,\nu_\gamma) \).
+
+  For \( \gamma < 2 \), put \( K_\gamma = 1/[2(2 - \gamma)] \) and \( H_\gamma^{\mathrm{nc}} = H_\gamma - (2/\gamma)\log K_\gamma \).
+  As \( \gamma \uparrow 2 \),
+  \begin{equation*}
+    (G_\gamma, H_\gamma^{\mathrm{nc}}, \nu_\gamma)
+    \xlongrightarrow{\mathrm d} (G_2, H_2, \nu_2)
+  \end{equation*}
+  in \( \Hminusone(\disk) \times \Hminusone_{\mathrm{loc}}(\disk) \times \mathcal M(\partial\disk) \).
+\end{proposition}
+
+For \( \gamma<2 \), the three insertions and the conditioning on the perimeter affect only the harmonic part of the field.
+Appendix~\ref{app:disk-chart} proves the proposition and passes to the critical limit in this chart.
+
+By Proposition~\ref{prop:disk-split}, changing the coefficient of \( G_\beta \) in the Weyl field \( (G_\beta+H_\beta)/\baseQ_\beta \) leaves the law of \( (H_\beta,\nu_\beta) \) unchanged.
+This gives the following family of disks.
+
+\begin{definition}[\( (Q, \beta) \)-quantum disk]\label{def:base-disk}
+  Fix \( Q, L > 0 \) and \( 0 < \beta \le 2 \).
+  Let \( Q^\partial = \baseQ_\beta = \beta/2 + 2/\beta \).
+  Recall the splitting \( \Upsilon_\beta=G_\beta+H_\beta \) of Proposition~\ref{prop:disk-split}, in which \( G_\beta \) is independent of \( (H_\beta,\nu_\beta) \).
+  Following the perimeter convention of~\cite[Remark~4.7]{AHPSDisk}, put
+  \begin{equation*}
+    H_{\beta,L} = H_\beta + \frac{2\log L}{\beta}, \qquad
+    \nu_{\beta,L} = L\nu_\beta.
+  \end{equation*}
+  Keep the harmonic part of the ordinary Weyl field and replace \( G_\beta/\baseQ_\beta \) by \( G_\beta/Q \).
+  This defines the \emph{\( (Q,\beta) \)-quantum disk of perimeter \( L \)} in the three-point chart, with Weyl field and boundary length measure
+  \begin{equation}\label{eq:disk-field}
+    W_{Q,\beta,L} = \frac{G_\beta}{Q} + \frac{H_{\beta,L}}{Q^\partial}, \qquad \nu = \nu_{\beta,L}.
+  \end{equation}
+  Write \( \P_{Q,\beta,L} \) for the law of \( (W_{Q,\beta,L},\nu_{\beta,L}) \) and \( \Phi_{Q,\beta,L}=QW_{Q,\beta,L} \) for the Liouville field.
+  We omit the last subscript when \( L=1 \).
+\end{definition}
+
+\begin{remark}\label{rem:centered-perimeter}
+  Changing the perimeter in this coupling changes only the additive constant of the Weyl field. Indeed, with \( s_\beta=\beta\baseQ_\beta/2=1+\beta^2/4 \), we have
+  \begin{equation*}
+    \weylconst=\frac{H_\beta(0)}{\baseQ_\beta}+\frac{\log L}{s_\beta},
+    \qquad
+    \centered W_{Q,\beta,L}=\frac{G_\beta}{Q}+\frac{H_\beta-H_\beta(0)}{\baseQ_\beta}.
+  \end{equation*}
+  Since \( \nu_{\beta,L}/L=\nu_\beta \), we can use the same three marks and hence the same chart for every \( L>0 \).
+  Adding \( a \) to the Weyl field multiplies \( \nu_{\beta,L} \) by \( e^{s_\beta a} \).
+  For fixed \( L,\beta \), Proposition~\ref{prop:harmonic-recovery} recovers \( \weylconst \) and \( \nu_{\beta,L} \) from the centered Weyl field.
+\end{remark}
+
+When \( Q=Q^\partial \), Definition~\ref{def:base-disk} gives the ordinary \( \beta \)-quantum disk.
+For \( 0<Q<2 \) and \( \beta=2 \), we recover the Ang--Gwynne disk in~\eqref{eq:supercritical-disk}.
+
+\begin{proposition}\label{prop:standard-family}
+  Fix \( 0<Q<2 \) and \( L>0 \). Let \( \Psi \) be a zero-boundary GFF independent of the critical disk \( (\Upsilon_2,\nu_2) \) of perimeter one.
+  In the three-point chart, the \( (Q,2) \)-quantum disk of perimeter \( L \) satisfies
+  \begin{equation}\label{eq:supercritical-disk}
+    (\Phi_{Q,2,L},\nu_{2,L})\stackrel{\mathrm d}=
+    \left(\frac Q2(\Upsilon_2+\log L)+\frac{\sqrt{4-Q^2}}2\Psi,\,L\nu_2\right).
+  \end{equation}
+  Consequently, we obtain the same law by forgetting the two marks on the supercritical disk of Ang and Gwynne~\cite[Definition~2.7]{AGSupercritical} and then choosing the three-point chart.
+\end{proposition}
+
+\begin{proof}
+  We can choose the three-point chart either before or after sampling \( \Psi \) in the construction of Ang and Gwynne.
+  Indeed, they use the length measure of the critical disk to define boundary length.
+  The new chart is therefore independent of \( \Psi \), whose law is conformally invariant.
+
+  What remains is a rotation of two independent GFFs.
+  By Proposition~\ref{prop:disk-split} the zero-boundary part \( G_2 \) of \( \Upsilon_2 \) is independent of \( (H_2,\nu_2) \).
+  Thus \( (QG_2+\sqrt{4-Q^2}\,\Psi)/2 \) can replace \( G_2 \) in~\eqref{eq:disk-field} since the squares of the coefficients sum to one.
+\end{proof}
+
+\subsection{Uniform embedding and one boundary mark}\label{sec:uniform}
+
+To prove \textup{(i)} \( \Rightarrow \) \textup{(ii)} in Theorem~\ref{thm:uniform}, we express the law of a uniformly embedded disk as an integral over its perimeter.
+We give the formula for the joint law of the Weyl field and the boundary length measure, which we will use in Section~\ref{sec:recovery}.
+
+Let \( \nu_\beta^{\mathrm{GFF}} \) denote the \( \beta \)-boundary length measure of the free-boundary GFF \( \centered\varphi=G+\centered H \).
+At \( \beta=2 \) we use the normalization of~\cite[Section~4]{AHPSDisk}, so \( \nu_2^{\mathrm{GFF}} \) is the weak limit in probability of \( \nu_\beta^{\mathrm{GFF}}/[2(2-\beta)] \) as \( \beta\uparrow2 \) (Lemma~\ref{lem:critical-length}).
+For \( Q^\partial=\baseQ_\beta \) and \( W \) as in~\eqref{eq:unrestricted}, set \( \nu(W)=e^{s_\beta\weylconst}\nu_\beta^{\mathrm{GFF}} \), where \( s_\beta=\beta Q^\partial/2 \).
+By Lemmas~\ref{lem:projection-recovery} and~\ref{lem:free-length-measurable}, \( W \) determines \( (\centered H,\weylconst) \) and \( \centered H \) determines \( \nu_\beta^{\mathrm{GFF}} \).
+
+\begin{proposition}[Uniform embedding formula]\label{prop:uniform-embedding}
+  Let \( Q>0 \), \( 0<\beta\le2 \) and \( Q^\partial=\baseQ_\beta \).
+  Let \( (W_{Q,\beta,L},\nu_{\beta,L}) \) be as in Definition~\ref{def:base-disk}.
+  For a fixed Haar measure \( \mathfrak m \) on \( \mathcal G=\operatorname{Aut}(\disk) \), there is a constant \( C_\beta\in(0,\infty) \), independent of \( Q \), such that for every nonnegative Borel function \( F \) on \( \Hminusone_{\mathrm{loc}}(\disk)\times\mathcal M(\partial\disk) \),
+  \begin{equation}\label{eq:uniform-embedding}
+    \int F(W,\nu(W))\,\mathcal L_{Q,Q^\partial}(\dd W)
+     = C_\beta \int_0^\infty L^{-1-2Q^\partial/\beta}
+        \int_{\mathcal G}
+        \E\!\left[F\bigl(W_{Q,\beta,L}^\psi,(\psi^{-1})_*\nu_{\beta,L}\bigr)\right]
+        \,\dd\mathfrak m(\psi)\,\dd L .
+  \end{equation}
+\end{proposition}
+
+We give the proof in Appendix~\ref{app:embedding-proof}. We start from the case \( Q=Q^\partial>2 \) of Ang, Holden, and Sun~\cite[Theorem~1.2]{AHSIntegrability} and rescale the independent zero-boundary GFF to vary \( Q \).
+As \( \beta\uparrow2 \), keeping the three marks separated restricts the integral over \( \mathcal G \) to a compact set.
+
+We return to arbitrary \( Q,Q^\partial>0 \). We can ask for a single boundary mark as in Theorem~\ref{thm:uniform}\textup{(iii)} even when we have no candidate for the boundary length measure. See~\cite[Remark~A.2]{AGSupercritical}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:uniform}]
+  \textup{(i)} \( \Rightarrow \) \textup{(ii)}. Choose \( \beta \) by~\eqref{eq:beta}.
+  Taking \( F \) to depend only on \( W \) in~\eqref{eq:uniform-embedding} gives the uniform embedding with the claimed perimeter density since \( 1+2Q^\partial/\beta=2+4/\beta^2 \).
+
+  Let \( \mathcal D \) be any measure on disks with uniform embedding \( \mathcal L=\mathcal L_{Q,Q^\partial} \).
+  By \( \sigma \)-finiteness of \( \mathcal L \), choose \( f>0 \) with \( \int f\,\dd\mathcal L=1 \).
+  Write \( [W] \) for the disk represented by \( W \) and put \( Z(W)=\int_{\mathcal G}f(W^\psi)\,\dd\mathfrak m(\psi) \).
+  Left invariance makes \( Z \) a function of \( [W] \) since \( (W^\alpha)^\psi=W^{\alpha\circ\psi} \).
+  By the definition of uniform embedding,
+  \begin{equation*}
+    Z\,\dd\mathcal D=(W\mapsto[W])_*(f\,\dd\mathcal L).
+  \end{equation*}
+  Dividing this probability measure by \( Z>0 \) determines \( \mathcal D \) uniquely and shows that it is \( \sigma \)-finite.
+
+  \textup{(ii)} \( \Rightarrow \) \textup{(iii)}. We have \( 0<Z<\infty \) almost everywhere for \( \mathcal D \), hence also for \( \mathcal L \).
+  Given \( W \), draw \( \psi \) with density \( f(W^\psi)/Z(W) \) against \( \mathfrak m \), and put \( \xi=\psi(1) \).
+  If we replace \( W \) by \( W^\alpha \), left invariance replaces \( \psi \) by \( \alpha^{-1}\circ\psi \) and \( \xi \) by \( \alpha^{-1}(\xi) \).
+  Proposition~\ref{prop:invariance} gives~\textup{(iii)}.
+
+  \textup{(iii)} \( \Rightarrow \) \textup{(i)}.
+  Let \( \mathcal J \) have field marginal \( \mathcal L_{Q,Q^\partial} \) and be invariant under \( (W,\xi)\mapsto(W^\psi,\psi^{-1}(\xi)) \) for \( \psi\in\mathcal G \), where \( \xi\in\partial\disk \).
+  Suppose \( Q^\partial<2 \) and fix \( Q^\partial<\alpha<2 \). We will show that a random measure with full support on \( \partial\disk \) must be supported on \( \{\xi\} \).
+
+  Let \( A=\{W:\weylconst>0\} \), where \( \weylconst=\harm(0) \) is the additive constant in~\eqref{eq:unrestricted}.
+  We have \( \mathcal J(W\in A)=(Q^\partial)^{-2} \).
+  Write \( \E \) for expectation under the normalized restriction of \( \mathcal J \) to \( A \).
+  Since rotations preserve \( A \), this law is rotation invariant. Thus \( \xi \) is uniformly distributed on \( \partial\disk \). Write \( m \) for its law.
+
+  Fix \( \zeta\in\partial\disk \) and \( 0<r<1 \). Put \( s=-\log(1-r^2) \) and \( \psi(z)=(z+r\zeta)/(1+r\overline\zeta z) \).
+  Since \( \log|\psi'(0)|=-s \), the additive constant of \( W^\psi \) is \( \weylconst+\centered H(r\zeta)/Q^\partial-s \) by Lemma~\ref{lem:projection-recovery}.
+  Thus on \( A \), if \( \centered H(r\zeta)>Q^\partial s \) then \( W^\psi\in A \).
+  Applying the invariance of \( \mathcal J \) before restricting to \( A \), we obtain
+  \begin{equation}\label{eq:mark-bound}
+    \begin{aligned}
+      \E\!\left[\one_{\{\centered H(r\zeta)>Q^\partial s\}}|\xi-r\zeta|^2\right]
+       &\le (Q^\partial)^2\int\one_A(W^\psi)|\xi-r\zeta|^2\,\dd\mathcal J(W,\xi)\\
+       &=\E|\psi(\xi)-r\zeta|^2=1-r^2=e^{-s}.
+    \end{aligned}
+  \end{equation}
+  Indeed, \( |\psi(\xi)|=1 \) and the mean value property gives \( \E\psi(\xi)=\psi(0)=r\zeta \).
+
+  To concentrate on the points where \( \centered H(r\zeta) \) is close to \( \alpha s \), set
+  \begin{equation}\label{eq:chaos}
+     \nu_s^\alpha(\dd\zeta)=e^{\alpha\centered{H}(r\zeta)/2-\alpha^2s/4}\,m(\dd\zeta),\qquad
+     E_s=\{\zeta: Q^\partial s<\centered{H}(r\zeta)<2s\}.
+  \end{equation}
+  As \( r\uparrow1 \), \( \nu_s^\alpha \) converges weakly in probability to the \emph{circle Gaussian multiplicative chaos} \( \mathcal C_\alpha \) with exponent \( \alpha/2 \)~\cite[Theorem~1.3]{ChhaibiNajnudel}. Almost surely \( \mathcal C_\alpha \) has full support by Lemma~\ref{lem:boundary-chaos}.
+  Since \( \centered H \) is independent of \( \weylconst \), \( \centered H(r\zeta)\sim\mathcal N(0,2s) \) by~\eqref{eq:kernel}. Completing the square gives
+  \begin{equation*}
+     \E[\nu_s^\alpha(E_s^c)] = \P[\mathcal N(\alpha,2/s)\notin (Q^\partial,2)]\longrightarrow 0 \qquad\text{as }r\uparrow1.
+  \end{equation*}
+  On \( E_s \) the first inequality allows us to use~\eqref{eq:mark-bound} and the second bounds the density by \( e^{(\alpha-\alpha^2/4)s} \).
+  On \( E_s^c \) use \( |\xi-r\zeta|\le 2 \).
+  Thus
+  \begin{equation*}
+    \E\int |\xi-r\zeta|^2\,\dd\nu_s^\alpha(\zeta)
+      \le e^{-(1-\alpha/2)^2s}+4\E[\nu_s^\alpha(E_s^c)]\longrightarrow 0.
+  \end{equation*}
+
+  By Markov's inequality the integral converges to zero in probability.
+  We also have \( (r,\xi,\nu_s^\alpha)\to(1,\xi,\mathcal C_\alpha) \) in probability, even if \( \xi \) depends on the field.
+  Since the integrand is continuous on \( [0,1]\times(\partial\disk)^2 \), the same integral converges in probability to \( \int|\xi-\zeta|^2\,\dd\mathcal C_\alpha(\zeta) \).
+  This is almost surely positive by full support, a contradiction.
+\end{proof}
+
+\section{Determinant weighting of quantum disks}\label{sec:interior}
+
+We now fix the perimeter \( L \) and work in the three-point chart.
+If we change only \( Q \), the determinant weight in Theorem~\ref{thm:unrestricted} preserves the boundary length measure.
+If we also change \( \beta \), we have to account for how we sampled the three points and fixed \( L \).
+
+\subsection{Changing the bulk charge}
+
+Fix \( Q_0, Q_1, L > 0 \) and \( 0 < \beta \le 2 \).
+In Definition~\ref{def:base-disk} use the same \( G_\beta, H_\beta, \nu_\beta \) for both disks, so
+\begin{equation*}
+  W_i = \harm + G_\beta/Q_i, \qquad \harm = H_{\beta,L}/\baseQ_\beta, \qquad \nu = \nu_{\beta,L}.
+\end{equation*}
+Write \( \P_i = \P_{Q_i,\beta,L} = \Law(W_i, \nu) \).
+
+\begin{proposition}\label{prop:disk-weyl-change}
+  For \( p = 3(Q_1^2 - Q_0^2) \) the measure
+  \begin{equation}\label{eq:disk-definition}
+     \dd\P_{0 \to 1}^{(N)}(W, \nu)
+       = \left(\frac{Q_1}{Q_0}\right)^N\reldet(\Pi_N W)^p\, \dd\P_0(W, \nu)
+  \end{equation}
+  is the probability law of \( (W^{(N)}, \nu) \), where
+  \begin{equation}\label{eq:cutoff-coupling}
+      W^{(N)} = \harm + \frac{\Pi_N G_\beta}{Q_1} + \frac{G_\beta - \Pi_N G_\beta}{Q_0}.
+  \end{equation}
+  In particular \( \P_{0 \to 1}^{(N)} \) converges weakly to \( \P_1 \) in \( \Hminusone(\disk) \times \mathcal M(\partial\disk) \).
+\end{proposition}
+
+\begin{proof}
+  Given \( (\harm,\nu) \), the coefficients of \( G_\beta \) are independent standard normals by Proposition~\ref{prop:disk-split}.
+  Thus \( x_j(W_0)=x_j(G_\beta)/Q_0 \), since \( x_j(\harm)=0 \). By~\eqref{eq:cutoff-det} the density in~\eqref{eq:disk-definition} is the Gaussian density ratio for changing the variance of the first \( N \) coordinates from \( Q_0^{-2} \) to \( Q_1^{-2} \). The rest keep their law, giving~\eqref{eq:cutoff-coupling}.
+  Now \( W^{(N)}-W_1=(Q_0^{-1}-Q_1^{-1})(G_\beta-\Pi_N G_\beta) \) tends to zero almost surely by Lemma~\ref{lem:projection-recovery}.
+  Here \( \harm\in L^2(\disk) \) almost surely by Lemma~\ref{lem:disk-tail} below.
+\end{proof}
+
+We next show that the boundary length measure determines \( \beta \).
+Since \( \nu_{\beta,L}=L\nu_\beta \), we may take \( L=1 \).
+
+\begin{definition}[Dimension of a measure]\label{def:measure-dimension}
+  For a probability measure \( \nu \) on \( \partial\disk \) let
+  \begin{equation*}
+    d(\nu) = \inf\{\dim_{\mathrm H} E : E \subset \partial\disk \text{ is Borel and } \nu(E) = 1\}
+  \end{equation*}
+  be its \emph{upper Hausdorff dimension} in the Euclidean metric.
+\end{definition}
+
+\begin{proposition}\label{prop:boundary-dimension}
+  The length measure \( \nu_\beta \) of a \( (Q, \beta) \)-quantum disk of perimeter one has full support on \( \partial\disk \) and almost surely satisfies
+  \begin{equation}\label{eq:boundary-dimension}
+    d(\nu_\beta) = 1 - \frac{\beta^2}{4}.
+  \end{equation}
+  The map \( d \) is Borel and invariant under disk automorphisms.
+  In particular the laws of \( \nu_\beta \) for different \( \beta \) are mutually singular.
+\end{proposition}
+
+The proof in Appendix~\ref{app:disk-chart} compares the null sets of the boundary length measures of the disk and the free-boundary GFF.
+The infimum in Definition~\ref{def:measure-dimension} is attained by intersecting a minimizing sequence of sets of full mass.
+At \( \beta = 2 \) every open arc has positive length, although a Borel set of dimension zero has length one.\footnote{This set depends on the field.
+The boundary Knizhnik--Polyakov--Zamolodchikov (KPZ) formula for an independent set in~\cite[Section~6]{DSKPZ} does not apply.}
+
+\begin{remark}
+  If the initial quantum disk is standard, the limit in Proposition~\ref{prop:disk-weyl-change} is standard if and only if \( \max\{Q_0,2\}=\max\{Q_1,2\} \).
+  Indeed, the unchanged length measure determines \( Q^\partial \) by Proposition~\ref{prop:boundary-dimension}. Now apply~\eqref{eq:standard-curve}.
+\end{remark}
+
+\subsection{Changing the boundary charge}\label{sec:two-charges}
+
+To prove Theorem~\ref{thm:fixed-perimeter}\textup{(ii)}, we compare the joint densities of the projections in the three-point chart.
+
+Before ordering the marks in Definition~\ref{def:three-point-chart}, we sample them independently from \( \nu/L \).
+We first let \( L \) vary and integrate against \( \nu \) instead. The extra \( L^3 \) cancels at fixed \( L \).
+For an ordinary subcritical disk, \( Q=Q^\partial=\baseQ_\beta \) and \( s_\beta=\beta Q/2 \).
+The three insertions at the cube roots of unity sum to
+\begin{equation*}
+   -\beta\sum_{j=1}^3\log|z-z_j| = \beta S(z),
+   \qquad S(z)=-\log|1-z^3|.
+\end{equation*}
+We set the bulk cosmological constant to zero and omit the boundary cosmological factor, which depends only on \( L \).
+Up to a constant, this gives the following measure on Weyl fields~\cites[Section~3.6]{HRVDisk}[Eqs.~(3.2) and (3.7)--(3.8)]{CercleDisk}
+\begin{equation*}
+  W = \frac{G + \centered{H} + \beta S}{Q} + \weylconst
+  \quad\text{under}\quad
+  \dd\P_G\, \dd\P_{\centered{H}}\, e^{(3s_\beta - Q^2)\weylconst}\, \dd \weylconst.
+\end{equation*}
+
+Write \( \sigma = \dirpart_N + \harm_M + \weylconst \).
+Only the harmonic projection sees \( S \), as \( S \) is harmonic and \( S(0) = 0 \).
+In fact, expanding the logarithm gives
+\begin{equation*}
+  Q\harm_M = \harmproj_M\centered H + \beta S_M,\qquad S_M = \harmproj_M S = \sum_{1 \le k \le M/3} \frac{1}{k}\Re(z^{3k}).
+\end{equation*}
+\begin{lemma}\label{lem:mark-factor}
+  Relative to~\eqref{eq:unrestricted}, the three insertions multiply the density of \( (\dirpart_N,\harm_M,\weylconst) \) by a constant times
+  \( \exp\{s_\beta\sum_{j=1}^3\sigma(z_j)\} \).
+\end{lemma}
+
+\begin{proof}
+  For \( h\in\mathfrak H_M \), we can read off \( (S_M,h)_\nabla \) from the expansion above.
+  Indeed, \( \Re z^n \) has squared Dirichlet norm \( n/2 \) by Proposition~\ref{prop:free-boundary-split}.
+  Also \( \sum_j z_j^n \) is three if \( 3\mid n \) and zero otherwise.
+  Checking on \( \Re z^n \) and \( \Im z^n \) for \( 1\le n\le M \) gives
+  \begin{equation}\label{eq:mark-pairing}
+     (S_M, h)_\nabla = \tfrac12\sum_{j = 1}^3 h(z_j).
+  \end{equation}
+  In the Gaussian density of \( Q\harm_M \) we replace the mean zero by \( \beta S_M \).
+  By~\eqref{eq:mark-pairing} the log density changes by \( Q\beta(S_M,\harm_M)_\nabla=s_\beta\sum_j\harm_M(z_j) \) up to a constant.
+  The remaining term is \( 3s_\beta\weylconst \). Now use \( \dirpart_N(z_j)=0 \).
+\end{proof}
+
+For two ordinary subcritical disks with the perimeter still free, Lemma~\ref{lem:mark-factor},~\eqref{eq:tilt}, and~\eqref{eq:factorization} give the ratio of the densities of \( (\dirpart_N,\harm_M,\weylconst) \) up to a constant,
+\begin{equation*}
+  \reldet(\sigma)^p
+  \exp\!\left\{(s_{\beta_1} - s_{\beta_0})\sum_{j = 1}^3\sigma(z_j)\right\},
+  \qquad\text{where } p = \frac{\charge_0 - \charge_1}{2}.
+\end{equation*}
+
+We now change variables from \( \weylconst \) to the perimeter \( L \).
+Write \( \ell \) for the perimeter at \( \weylconst=0 \).
+With three marks and \( \beta<2 \), \( \ell=\ell_\beta \) is the mass of \( \nu_\beta^{\mathrm{raw}}=|1-z^3|^{-\beta^2/2}\nu_\beta^{\mathrm{GFF}} \), with zero mass at the marks (Definition~\ref{def:boundary-insertions}).
+Without the marks \( \ell=\ell_\beta^{\mathrm{GFF}}:=\nu_\beta^{\mathrm{GFF}}(\partial\disk) \).
+In either case \( L=e^{s_\beta\weylconst}\ell \), so for \( k=3 \) or \( 0 \) marks,
+\begin{equation}\label{eq:unmarked-length}
+  e^{(ks_\beta - (Q^\partial)^2)\weylconst}\,\dd \weylconst
+    = \frac{\ell^{r_{\beta, k}}}{s_\beta} L^{-1 - r_{\beta, k}}\,\dd L,
+  \qquad\text{where } r_{\beta, k} = \frac{(Q^\partial)^2}{s_\beta} - k = 1 + \frac4{\beta^2} - k.
+\end{equation}
+At fixed \( L \) the only random factor on the right is \( \ell^{r_{\beta,k}} \).
+
+\begin{remark*}
+  For \( k=0 \),~\eqref{eq:unmarked-length} holds also at \( \beta=2 \). For every \( 0<\beta\le2 \) we have \( \E_{\centered H}[(\ell_\beta^{\mathrm{GFF}})^{r_{\beta,0}}]=\infty \).
+  Indeed, the event \( 1<L<2 \) has infinite mass in~\eqref{eq:uniform-embedding} since \( \mathfrak m(\mathcal G)=\infty \).
+  By~\eqref{eq:unmarked-length} its mass is a finite positive multiple of this expectation.
+\end{remark*}
+
+For \( k=3 \) write \( r_\beta=r_{\beta,3}=4/\beta^2-2 \), so in particular \( r_2=-1 \).
+For \( \beta<2 \), Input~\ref{input:subcritical-law} and Lemma~\ref{lem:free-length-measurable} give the following description at perimeter one. Sample \( \centered{H} \) with density
+\begin{equation*}
+    \rho_\beta=\frac{\ell_\beta^{r_\beta}}{\E_{\centered H}[\ell_\beta^{r_\beta}]}\quad\text{with respect to }\P_{\centered H}.
+\end{equation*}
+The centered harmonic part, additive constant, and length measure are then
+\begin{equation}\label{eq:sub-boundary}
+   \centered{\harm} = \frac{\centered{H} + \beta S}{Q^\partial},\qquad
+   \weylconst = -\frac{\log\ell_\beta}{s_\beta},\qquad
+   \nu_\beta = \frac{\nu_\beta^{\mathrm{raw}}}{\ell_\beta}.
+\end{equation}
+This holds for any bulk background charge \( Q>0 \), since \( Q \) only enters through the independent zero-boundary part \( G_\beta/Q \).
+
+\begin{definition}[Perimeter correction]
+  For \( 0<\beta\le2 \), let \( Z_{\beta,M} \) be the density of the harmonic projection \( \harm_M \) of the disk of perimeter one relative to the Gaussian law of
+  \begin{equation*}
+     X_{\beta,M}=\frac{\harmproj_M\centered H+\beta S_M}{Q^\partial}
+     \quad\text{under }\P_{\centered H}.
+  \end{equation*}
+\end{definition}
+
+For \( \beta<2 \), we obtain \( Z_{\beta,M} \) by averaging \( \rho_\beta \) over the coefficients of degree greater than \( M \). Thus
+\begin{equation*}
+    Z_{\beta, M}(w) = \E_{\centered{H}}[\rho_\beta(\centered{H}) \mid X_{\beta, M} = w].
+\end{equation*}
+
+\begin{remark*}
+  For \( v\in\mathfrak H_M \), adding \( v-\harm_M \) to the Weyl field leaves the additive constant unchanged and multiplies \( \nu_\beta \) by \( e^{s_\beta(v-\harm_M)} \).
+  By Lemma~\ref{lem:mode-density} the density exists for \( 0<\beta\le2 \) and is given by
+  \begin{equation}\label{eq:z-translate}
+    Z_{\beta,M}(v)=\E\!\left[\left(\int_{\partial\disk} e^{s_\beta(v-\harm_M)}\,\dd\nu_\beta\right)^{r_\beta}\right].
+  \end{equation}
+  Here \( \E \) averages over the disk of perimeter one under \( \P_{Q,\beta} \). The integral is the new perimeter, so for \( \beta=2 \) we average its reciprocal (\( r_2=-1 \)).
+
+  The Gaussian density of \( X_{\beta,M} \) at \( \harm_M \) is proportional to \( \exp\{-\direnergy(Q^\partial\harm_M-\beta S_M)/2\} \).
+  Its log has cross term \( s_\beta\sum_j\harm_M(z_j) \) by~\eqref{eq:mark-pairing}.
+  Including \( Z_{\beta,M} \) and the independent density of \( \dirpart_N \) gives a joint density in Dirichlet orthonormal coordinates proportional to
+  \begin{equation}\label{eq:mode-density}
+      \exp\!\left\{-\frac{1}{2} Q^2\direnergy(\dirpart_N)
+         -\frac{1}{2} (Q^\partial)^2\direnergy(\harm_M) + s_\beta\sum_{j = 1}^3\harm_M(z_j)\right\}Z_{\beta, M}(\harm_M).
+  \end{equation}
+\end{remark*}
+
+Taking the ratio of~\eqref{eq:mode-density} for two disks gives the determinants \( \reldet(\dirpart_N)^p \) and \( \reldet(\harm_M)^{p_\partial} \) from the energy terms.
+The harmonic determinant omits the constant since we traded \( \weylconst \) for \( L \) in~\eqref{eq:unmarked-length}.
+The sum over \( z_j \) comes from the marks, and \( Z_{\beta,M} \) from fixing the perimeter.
+To pass from the projections to the field we need a tail bound uniform in the first \( 2M \) harmonic coefficients.
+
+We prove the following lemma in Appendix~\ref{app:translations} by translating one harmonic coefficient at a time.
+
+\begin{lemma}\label{lem:disk-tail}
+  In a \( (Q,\beta) \)-quantum disk of any perimeter, for \( M\ge0 \),
+  \begin{equation*}
+    \E\!\left[\|\centered{\harm}-\harm_M\|_{L^2(\disk)}^2\mid\harm_M\right]\le\frac{C(\beta)}{M+1}
+  \end{equation*}
+  for a constant \( C(\beta) \) depending only on \( \beta \).
+\end{lemma}
+
+For \( i = 0, 1 \) let \( Q_i > 0 \), \( 0 < \beta_i \le 2 \), and \( Q_i^\partial = \baseQ_{\beta_i} \).
+Let \( \P_i=\P_{Q_i,\beta_i} \) be the law of \( (W_i,\nu^{(i)}) \) at perimeter one in the three-point chart, and let \( \E_i \) denote expectation under \( \P_i \).
+Write \( G^{(i)}=G_{\beta_i} \) and \( \harm^{(i)}=H_{\beta_i}/Q_i^\partial \), so that
+\begin{equation*}
+    W_i = G^{(i)}/Q_i + \harm^{(i)}, \qquad
+    \weylconst_i = \harm^{(i)}(0), \qquad
+    \centered{\harm}^{(i)} = \harm^{(i)} - \weylconst_i, \qquad
+    \centered{W}_i = W_i - \weylconst_i.
+\end{equation*}
+Recall that \( p=3(Q_1^2-Q_0^2) \), \( p_\partial=3((Q_1^\partial)^2-(Q_0^\partial)^2) \) and \( s_\beta=1+\beta^2/4 \).
+
+\begin{proposition}\label{prop:mode-change}
+  For \( N \ge 1 \) and \( M \ge 0 \) let \( \dirpart_N = \Pi_N W_0 \) and \( \harm_M = \harmproj_M\harm^{(0)} \).
+  Set
+  \begin{equation}\label{eq:mode-weight}
+    F_{N, M} =
+    \reldet(\dirpart_N)^p\, \reldet(\harm_M)^{p_\partial}
+    \exp\!\left\{(s_{\beta_1}-s_{\beta_0})\sum_{j = 1}^3 \harm_M(z_j)\right\}
+    \frac{Z_{\beta_1, M}(\harm_M)}{Z_{\beta_0, M}(\harm_M)}.
+  \end{equation}
+  Define the probability measure
+  \begin{equation*}
+    \dd\P_{0\to1}^{(N,M)}=\frac{F_{N,M}}{\E_0[F_{N,M}]}\,\dd\P_0.
+  \end{equation*}
+  Under \( \P_{0\to1}^{(N,M)} \), the pair \( (\dirpart_N,\harm_M) \) has the same law as \( (\Pi_N W_1,\harmproj_M\harm^{(1)}) \) under \( \P_1 \).
+  Moreover, \( \centered{W}_0 \) converges in law to \( \centered{W}_1 \) in \( \Hminusone(\disk) \) as \( N,M\to\infty \) at arbitrary relative rates.
+\end{proposition}
+
+\begin{proof}
+  By~\eqref{eq:cutoff-det}, the target density in~\eqref{eq:mode-density} is proportional to \( F_{N,M} \) times the initial density.
+  Integrating shows that \( 0<\E_0[F_{N,M}]<\infty \), so the density ratio is \( F_{N,M}/\E_0[F_{N,M}] \).
+  We can therefore couple each weighted disk with the same target disk by matching their Dirichlet and harmonic projections.
+  The weight depends only on these two projections, so for \( i=0,1 \) we have
+  \begin{equation*}
+     \frac{G^{(i)}-\Pi_NG^{(i)}}{Q_i}\stackrel{\mathrm d}=\frac{G-\Pi_NG}{Q_i},\qquad
+     \E\|\centered{\harm}^{(i)}-\harm_M\|_{L^2(\disk)}^2\le\frac{C(\beta_i)}{M+1}
+  \end{equation*}
+  by independence and Lemma~\ref{lem:disk-tail}. Now use Lemma~\ref{lem:projection-recovery} and \( L^2(\disk)\hookrightarrow\Hminusone(\disk) \) to get \( \centered W_0-\centered W_1\to0 \) in probability in \( \Hminusone(\disk) \).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:fixed-perimeter}]
+  If \( Q_0^\partial=Q_1^\partial \), the uniqueness in~\eqref{eq:beta} gives \( \beta_0=\beta_1 \).
+  In particular \( s_{\beta_1}-s_{\beta_0}=p_\partial=0 \) and the \( Z \)'s cancel, so \( F_{N,M}=\reldet(\dirpart_N)^p \) for every \( M \).
+  Proposition~\ref{prop:disk-weyl-change} with \( L=1 \) now gives part~\textup{(i)}, including the assertion about \( \nu^{(0)} \).
+
+  Part~\textup{(ii)} follows from Proposition~\ref{prop:mode-change}. In~\eqref{eq:mode-weight} the exponential comes from sampling the three marks and the ratio \( Z_{\beta_1,M}/Z_{\beta_0,M} \) from fixing the perimeter.
+\end{proof}
+
+\subsection{Recovering the target quantum disk}\label{sec:recovery}
+
+Lemma~\ref{lem:projection-recovery} gives \( \centered{\harm}=\centered W-\lim_N\Pi_N\centered W \).
+By Remark~\ref{rem:centered-perimeter} this is the same harmonic function for every perimeter \( L \).
+Given \( \beta \), it determines the length measure of the centered field, hence also \( \nu_{\beta,L}/L \).
+
+\begin{proposition}\label{prop:harmonic-recovery}
+  For \( 0<\beta\le2 \) there is a Borel function \( \mathcal R_\beta \) such that in the three-point chart of a \( (Q,\beta) \)-quantum disk of any perimeter \( L>0 \),
+  \begin{equation}\label{eq:recover-length}
+    \mathcal R_\beta(\centered{\harm}) = e^{-s_\beta \weylconst}\nu_{\beta,L} \qquad\text{almost surely}.
+  \end{equation}
+\end{proposition}
+
+\begin{proof}
+  In the uniform embedding, Lemma~\ref{lem:free-length-measurable} gives a Borel map \( J_0 \) to nonzero finite measures such that \( J_0(\centered H)=\nu_\beta^{\mathrm{GFF}} \).
+  Thus the length measure on the left of~\eqref{eq:uniform-embedding} is \( J(\harm) \), where
+  \begin{equation*}
+    J(h)=e^{s_\beta h(0)}J_0\big(\baseQ_\beta(h-h(0))\big).
+  \end{equation*}
+  In~\eqref{eq:uniform-embedding} take \( F \) to be the indicator of \( \nu\ne J(\harm) \), recovering \( \harm \) from the field by Lemma~\ref{lem:projection-recovery}.
+  The left side is zero. Fix \( (L,\psi) \) for which the expectation on the right vanishes.
+  Writing \( \harm=H_{\beta,L}/\baseQ_\beta \) and \( \weylconst=\harm(0) \), we have almost surely
+  \begin{equation*}
+     (\psi^{-1})_*\nu_{\beta,L}=J(\harm\circ\psi+\log|\psi'|)=e^{s_\beta\weylconst}J(\centered{\harm}\circ\psi+\log|\psi'|).
+  \end{equation*}
+  Push forward by \( \psi \) and divide by \( e^{s_\beta\weylconst} \). This gives~\eqref{eq:recover-length} with
+  \( \mathcal R_\beta(h)=\psi_*J(h\circ\psi+\log|\psi'|) \).
+  Changing the perimeter from \( L \) to \( L' \) leaves \( \centered{\harm} \) unchanged by Remark~\ref{rem:centered-perimeter}.
+  On the right of~\eqref{eq:recover-length}, the factors \( e^{-s_\beta\weylconst} \) and \( \nu_{\beta,L} \) are multiplied by \( L/L' \) and \( L'/L \), respectively.
+  Changing \( Q \) affects only the zero-boundary part.
+\end{proof}
+
+To recover the additive constant as in Remark~\ref{rem:centered-perimeter}, write \( \centered\ell_\beta=\mathcal R_\beta(\centered{\harm})(\partial\disk) \). Then
+\begin{equation*}
+   \weylconst = \frac{1}{s_\beta}\log\frac{L}{\centered{\ell}_\beta},
+   \qquad \nu_{\beta,L} = \frac{L}{\centered{\ell}_\beta}\,\mathcal R_\beta(\centered{\harm}).
+\end{equation*}
+
+We use equality in law at each cutoff since the recovery map is only known to be Borel.
+To avoid assuming that \( \weylconst_1 \) is integrable,
+write \( \harm_M^{(1)}=\harmproj_M\harm^{(1)} \) and set
+\begin{equation*}
+  \arctan \weylconst_M^*(w) = \E_1[\arctan \weylconst_1\mid \harm_M^{(1)}=w], \qquad
+  \nu_M^*(w) = \E_1[\nu^{(1)}\mid \harm_M^{(1)}=w].
+\end{equation*}
+
+\begin{corollary}\label{cor:cross-disk}
+  Under \( \P_{0\to1}^{(N,M)} \) obtained by normalizing \( F_{N,M}\,\dd\P_0 \), as \( N,M\to\infty \),
+  \begin{equation}\label{eq:recovered-modes}
+    \big(\centered{W}_0+\weylconst_M^*(\harm_M),\nu_M^*(\harm_M)\big)
+    \xlongrightarrow{\mathrm d} (W_1,\nu^{(1)})
+    \quad\text{in }\Hminusone(\disk)\times\mathcal M(\partial\disk).
+  \end{equation}
+\end{corollary}
+
+\begin{proof}
+  Proposition~\ref{prop:mode-change} couples the disks so that \( \harm_M=\harm_M^{(1)} \) and \( \centered W_0-\centered W_1\to0 \) in probability.
+  By uniqueness of the harmonic expansion, \( \sigma(\harm_M^{(1)})\uparrow\sigma(\centered{\harm}^{(1)}) \). The latter determines \( \weylconst_1 \) and \( \nu^{(1)} \) by Proposition~\ref{prop:harmonic-recovery}.
+  Martingale convergence thus recovers \( \arctan\weylconst_1 \) and \( \int f\,\dd\nu^{(1)} \) almost surely from their conditional expectations for each continuous \( f \).
+  Taking the tangent gives convergence of the constants. For weak convergence of the probability measures it suffices to use a countable dense family of test functions.
+\end{proof}
+
+Corollary~\ref{cor:cross-disk} reconstructs length using \( \beta_1 \).
+On a triangulation, each of the \( n \) boundary vertices retains mass \( 1/n \).
+If \( \beta_0\ne\beta_1 \), every subsequential joint limit with \( \nu^{(0)} \) is mutually singular with the target law.
+Proposition~\ref{prop:boundary-dimension} alone cannot show this.
+For instance, uniform measure on the \( n \)th roots of unity converges weakly to normalized arclength, so the dimension jumps from zero to one.
+
+\begin{proposition}\label{prop:unmodified-boundary}
+  Suppose \( \beta_0\ne\beta_1 \).
+  Under \( \P_{0\to1}^{(N,M)} \), the laws of \( (\centered{W}_0,\nu^{(0)}) \) are tight as \( N,M\to\infty \).
+  Every subsequential limit has first marginal \( \Law(\centered{W}_1) \) and is mutually singular with \( \Law(\centered{W}_1,\nu^{(1)}) \).
+\end{proposition}
+
+\begin{proof}
+  The coupling in Proposition~\ref{prop:mode-change} gives
+  \( \centered{\harm}^{(0)}\to\centered{\harm}^{(1)} \) in probability in \( L^2(\disk) \).
+  Since probability measures on the circle form a compact space, the pairs are tight.
+  Let \( (\centered{\harm},\nu) \) have any subsequential limiting law of \( (\centered{\harm}^{(0)},\nu^{(0)}) \).
+  Then \( \centered{\harm}\stackrel{\mathrm d}=\centered{\harm}^{(1)} \).
+
+  Take \( u(z)=\tau\Re z \), where \( \tau \) is sampled uniformly from \( [-1,1] \) independently of \( (\centered{\harm},\nu) \).
+  Recall from Appendix~\ref{app:translations} that
+  \[
+    T_\beta^u(h,\nu)=\left(h+u,\frac{e^{s_\beta u}\nu}{\int e^{s_\beta u}\,\dd\nu}\right).
+  \]
+  We will use the fact that \( \Law(\centered{\harm},\nu)\ll\Law(T_{\beta_0}^u(\centered{\harm},\nu)) \).
+
+  To apply this observation, let \( R(h) \) be \( \mathcal R_{\beta_1}(h) \) normalized to mass one. In view of Proposition~\ref{prop:harmonic-recovery} it suffices to show that
+  \( R(\centered{\harm}+u)\not\propto e^{s_{\beta_0}u}\nu \) almost surely, where \( \propto \) means equality up to a positive factor.
+  By Lemma~\ref{lem:translation} for the target disk we have \( R(\centered{\harm}+u)\propto e^{s_{\beta_1}u}R(\centered{\harm}) \) almost surely.
+  Hence the exceptional event requires
+  \begin{equation*}
+    \nu\propto e^{(s_{\beta_1}-s_{\beta_0})\tau\Re z}R(\centered{\harm}).
+  \end{equation*}
+  Given the pair, two such values of \( \tau \) would force \( \Re z \) to be constant on the circle since \( s_{\beta_0}\ne s_{\beta_1} \) and \( R(\centered{\harm}) \) has full support by Proposition~\ref{prop:boundary-dimension}.
+  An independent uniform \( \tau \) almost surely misses any single value. Absolute continuity now gives \( \nu\ne R(\centered{\harm}) \) almost surely.
+
+  It remains to prove the absolute continuity. For \( \tau \) fixed, the effect of weighting by \( F_{N,M} \) on the density in~\eqref{eq:shift-comparison} is to multiply it by
+  \begin{equation*}
+    \frac{F_{N,M}(\dirpart_N,\harm_M-u)}{F_{N,M}(\dirpart_N,\harm_M)}.
+  \end{equation*}
+  Call this density \( D_\tau \). We need a lower bound, and here it is useful to average over the sign of \( \tau \). Indeed, by~\eqref{eq:cutoff-det},
+  \[
+    \sqrt{D_\tau D_{-\tau}}\ \ge\ c\exp\{-(Q_1^\partial)^2\tau^2/4\}
+  \]
+  for \( M\ge1 \) and a constant \( c>0 \) independent of \( N,M,\tau \).
+  To see this, the linear terms cancel, the length integrals lie between \( e^{-s_{\beta_0}} \) and \( e^{s_{\beta_0}} \), and the ratios of perimeter corrections are bounded by~\eqref{eq:log-bias}.
+  Since the arithmetic mean is at least the geometric mean, the random shift gives a law dominating a fixed positive multiple of the original law.
+  This inequality passes to the limit by continuity of the shift, proving the claim.
+
+  Adding back the independent Dirichlet part does not affect singularity. Indeed, by~\eqref{eq:mode-weight} it converges independently to \( G/Q_1 \), and we can recover \( \centered{\harm} \) from the sum by Lemma~\ref{lem:projection-recovery}.
+\end{proof}
+
+\begin{example}[Adding a scalar field to pure gravity]\label{ex:brownian-to-critical}
+  Adding one free scalar field to pure gravity increases \( \cM \) from zero to one.
+  By~\eqref{eq:charges} and~\eqref{eq:area-charge}, this should take us from the Brownian disk with \( (Q_0,\beta_0)=(5/\sqrt6,\sqrt{8/3}) \) to the critical disk with \( (Q_1,\beta_1)=(2,2) \).
+
+  By Proposition~\ref{prop:disk-weyl-change}, \( \reldet(\dirpart_N)^{-1/2} \) alone gives a \( (2,\sqrt{8/3}) \)-quantum disk in the limit.
+  Its length measure is unchanged, of dimension \( 1/3 \) by~\eqref{eq:boundary-dimension}. For the critical disk the dimension is zero.
+
+  We must also lower \( Q^\partial \) from \( 5/\sqrt6 \) to \( 2 \). Then \( p=p_\partial=-1/2 \) and \( s_{\beta_1}-s_{\beta_0}=1/3 \). By~\eqref{eq:factorization}, Proposition~\ref{prop:mode-change} gives the weight
+  \begin{equation}\label{eq:brownian-weight}
+    \reldet(\dirpart_N + \harm_M)^{-1/2}
+    \exp\!\left\{\frac{1}{3}\sum_{j = 1}^3\harm_M(z_j)\right\}
+    \frac{Z_{\beta_1, M}(\harm_M)}{Z_{\beta_0, M}(\harm_M)} .
+  \end{equation}
+  Under this weighting the centered Weyl field converges in law to that of the critical disk.
+  We recover the additive constant and boundary length measure as in Corollary~\ref{cor:cross-disk}.
+\end{example}
+
+\addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
+\section{Open questions}\label{sec:discussions}
+
+\subsection{Boundary sampling under alternative weights}\label{sec:boundary-sampling}
+
+Take the disk in Example~\ref{ex:brownian-to-critical} and sample a fourth point from \( \nu^{(0)} \) before weighting by~\eqref{eq:brownian-weight}.
+The weight leaves its law given the field and measure unchanged. By testing against continuous functions, in any joint limit \( (\centered W_1,\nu,\xi) \) the law of \( \xi \) given the pair is \( \nu \), hence given \( \centered W_1 \) it is \( \E[\nu\mid\centered W_1] \).
+
+\begin{openquestion}\label{oq:original-length}
+  Suppose \( \beta_0\ne\beta_1 \). Under \( \P_{0\to1}^{(N,M)} \) of Proposition~\ref{prop:mode-change}, does \( (\centered W_0,\nu^{(0)}) \) converge in law as \( N,M\to\infty \)?
+  Write any subsequential limit as \( (\centered W_1,\nu) \). What is the conditional law of \( \nu \) given \( \centered W_1 \)?
+  In particular, for which pairs \( (\beta_0,\beta_1) \) do we have
+  \begin{equation*}
+    \frac{e^{s_{\beta_0}\harm_k^{(1)}}\,\dd m}{\int_{\partial\disk} e^{s_{\beta_0}\harm_k^{(1)}}\,\dd m}
+    \longrightarrow \nu \qquad\text{weakly in probability as } k\to\infty,
+  \end{equation*}
+  where \( \harm_k^{(1)}=\harmproj_k\harm^{(1)} \) and \( m \) is normalized Lebesgue measure on \( \partial\disk \)?
+\end{openquestion}
+
+By~\eqref{eq:mode-density} and~\eqref{eq:log-bias}, dropping either or both corrections in~\eqref{eq:mode-weight} preserves integrability.
+
+\begin{openquestion}\label{oq:determinant-alone}
+  For \( \beta_0\ne\beta_1 \), weight the law \( \P_0 \) of \( (W_0,\nu^{(0)}) \) by \( \reldet(\dirpart_N)^p\reldet(\harm_M)^{p_\partial} \) with exponents~\eqref{eq:two-weights} and normalize.
+  Does \( (\centered W_0,\nu^{(0)}) \) converge in law as \( N,M\to\infty \)? Describe all subsequential limits.
+  Forget the marks in each limit.
+  When do we recover the law of \( W_1 \) up to~\eqref{eq:weyl-charts} and additive constants?
+  How is the boundary measure related to the field? Is it non-atomic?
+  Given the unmarked disk and measure, are the marks distributed as in Definition~\ref{def:three-point-chart}?
+  What if we restore either correction?
+\end{openquestion}
+
+Even the determinant depends on the marks through the chart. It would be interesting to find a regularization on the unmarked disk that gives the target joint law if we weight first and then sample the marks from the original measure.
+
+\subsection{Weighting by Liouville Brownian loop mass}\label{sec:choice-laplacian}
+
+Following~\cite[Question~7.3]{APPS}, we consider a cutoff on the duration of Brownian loops.
+Let \( (W_0,\nu^{(0)}) \) be a standard disk of perimeter one with \( \charge_0<1 \) in the three-point chart. Denote expectation by \( \E_0 \) and the quantum area measure of \( \Phi_0=Q(\charge_0)W_0 \) by \( \mu \).
+Write \( -L_\mu \) for the generator of Brownian motion run with clock \( \mu \) and killed on hitting \( \partial\disk \). The mass of loops of duration at least \( \delta \) is
+\begin{equation*}
+   M_\delta(\mu)=\int_\delta^\infty\operatorname{Tr}(e^{-sL_\mu})\,\frac{\dd s}{s}.
+\end{equation*}
+For a smooth metric \( g \) we take \( L_{\dd A_g}=\Delta_g \).
+If \( g=e^{2\sigma}|dz|^2 \) agrees with \( g_0=|dz|^2 \) near the boundary, then by~\cite[Theorem~1.3]{APPS},
+\begin{equation}\label{eq:loop-cutoff}
+  M_\delta(\dd A_g)-M_\delta(\dd A_{g_0})
+  -\frac{A_g(\disk)-A_{g_0}(\disk)}{4\pi\delta}
+  \longrightarrow -\log\reldet(\sigma) \qquad\text{as }\delta\downarrow0 .
+\end{equation}
+For the subcritical quantum area measure \( \mu_G \) of a zero-boundary GFF, \( s\operatorname{Tr}(e^{-sL_{\mu_G}}) \) converges in probability to a multiple of \( \mu_G(\disk) \) as \( s\downarrow0 \)~\cite[Theorem~1.3]{BWLiouvilleWeyl}.
+This suggests subtracting a multiple of the area on the disk as well.
+
+\begin{openquestion}\label{oq:quantum-area}
+  For \( \charge_0<\charge_1<1 \) put \( Q_1=Q(\charge_1) \) and
+  \begin{equation*}
+    \Omega_\delta=\exp\!\left\{\frac{\charge_1-\charge_0}{2}\bigl(M_\delta(\mu)-a_\delta\mu(\disk)\bigr)\right\}.
+  \end{equation*}
+  Can we choose \( a_\delta \) depending only on \( \charge_0 \) and \( \delta \) so that for every such \( \charge_1 \) we have \( 0<\E_0[\Omega_\delta]<\infty \) for all sufficiently small \( \delta \) and, under the normalized weight,
+  \begin{equation*}
+    \Law\bigl(x_1(W_0),\ldots,x_k(W_0)\bigr)\xlongrightarrow{\mathrm w}\mathcal N(0,Q_1^{-2})^{\otimes k}
+    \qquad\text{as }\delta\downarrow0
+  \end{equation*}
+  for every fixed \( k \), where \( x_j \) are the Dirichlet coordinates of Definition~\ref{def:dirichlet-projection}?
+  Can we also obtain joint convergence of \( (\centered W_0,\nu^{(0)}) \) to the centered Weyl field and boundary length measure of the standard disk with matter central charge \( \charge_1 \)?
+\end{openquestion}
+
+\subsection{Determinant weighting of planar maps}\label{sec:sampling}
+
+Suppose we fix only the perimeter \( n \) in Figure~\ref{fig:weighted-triangulations}.
+Give a rooted simple triangulation \( T \) with simple boundary of length \( n \) and \( F(T) \) inner faces weight
+\begin{equation*}
+   a^{F(T)}(\det\Delta_T)^{-\cM/2},
+\end{equation*}
+where \( a>0 \) and \( \Delta_T \) is the graph Laplacian with the boundary rows and columns deleted.
+Here we can weight first and only then sample the three marks. This is precisely the distinction discussed in Section~\ref{sec:boundary-sampling}.
+Glue unit equilateral triangles according to \( T \), sample three distinct boundary vertices uniformly and map conformally to \( \disk \) as in Definition~\ref{def:three-point-chart}.
+Let \( w_j^{(n)} \) be the image of the \( j \)th boundary vertex.
+
+\begin{openquestion}\label{oq:brownian}
+  For which \( \cM<25 \) can we choose \( a>0 \), independent of \( n \), so that the weights are summable for each \( n\ge3 \) and, under the normalized law,
+  \begin{equation*}
+    \nu_n^{\mathrm{map}}:=\frac1n\sum_{j=1}^n\delta_{w_j^{(n)}}\xrightarrow[n\to\infty]{\mathrm d}\nu_\beta,
+    \qquad \baseQ_\beta=\max\{Q(\cM),2\},\quad 0<\beta\le2,
+  \end{equation*}
+  where \( \nu_\beta \) is the boundary length measure of the standard disk of perimeter one in the three-point chart?
+\end{openquestion}
+
+More generally, one would like to identify the scaling limits of determinant-weighted maps beyond the cases of spanning trees and Gaussian free fields~\cite[Question~7.1]{APPS}.
+For a disk version of a model in Table~\ref{tab:map-limits}, one could compare its matter partition function on a fixed map \( T \) with the predicted weight \( (\det\Delta_T)^{-\cM/2} \).
+
+\clearpage
+\appendix
+\section{Boundary length measures}\label{app:disk-inputs}
+
+\subsection{The free-boundary GFF and circle chaos}\label{app:free-length}
+
+Let \( \nu_\beta^{\mathrm{GFF}} \) be the boundary length measure of the free-boundary GFF \( \centered\varphi \).
+
+\begin{lemma}\label{lem:critical-length}
+  As \( \beta\uparrow2 \), \( K_\beta\nu_\beta^{\mathrm{GFF}} \to \nu_2^{\mathrm{GFF}} \) weakly in probability, with \( K_\beta \) as in Proposition~\ref{prop:disk-split}.
+  Almost surely \( \nu_2^{\mathrm{GFF}} \) is finite, nonzero, and non-atomic.
+\end{lemma}
+
+\begin{proof}
+  Map \( \disk \) onto the strip \( \mathcal S=\R\times(0,\pi) \) and fix a compact boundary interval.
+  Decompose the free-boundary GFF into its average on vertical lines and the remainder, called its lateral part.
+  For the lateral part the convergence follows from the proof of~\cite[Eq.~(4.4)]{AHPSDisk}.
+  Restoring the average and changing coordinates multiply the measures by continuous functions converging uniformly on the interval.
+
+  For finiteness and absence of atoms, couple the free-boundary GFF and the critical disk of perimeter one using the same lateral part in the strip~\cite[Lemma~4.2 and Definition~4.3]{AHPSDisk}.
+  Their vertical averages differ continuously, so the two lengths on the interval differ by a positive continuous factor.
+  Some such interval has positive length since the disk has perimeter one and no atoms.
+  The two ends of the strip may be chosen arbitrarily on \( \partial\disk \), so we are done by a partition of unity.
+\end{proof}
+
+Write \( \mathcal C_\beta \) for the circle chaos with exponent \( \beta/2 \), subcritical as in~\eqref{eq:chaos} or critical at \( \beta=2 \).
+Set \( \mathcal C_\beta^{\mathrm{norm}}=\mathcal C_\beta/\mathcal C_\beta(\partial\disk) \).
+
+\begin{lemma}[Boundary length and circle chaos]\label{lem:boundary-chaos}
+  For \( 0<\beta\le2 \), almost surely
+  \begin{equation*}
+    \frac{\nu_\beta^{\mathrm{GFF}}}{\ell_\beta^{\mathrm{GFF}}}=\mathcal C_\beta^{\mathrm{norm}},\qquad
+    d(\mathcal C_\beta^{\mathrm{norm}})=1-\frac{\beta^2}4,\qquad
+    \operatorname{supp}\mathcal C_\beta=\partial\disk.
+  \end{equation*}
+\end{lemma}
+
+\begin{proof}
+  For \( \beta<2 \) use~\cite[Eq.~(3.6) and Remark~3.6]{FanSungWelding}.
+  Normalization cancels deterministic factors.
+  We can thus take \( \beta\uparrow2 \) in the first identity by Lemma~\ref{lem:critical-length} and~\cite[Remark~3.5]{FanSungWelding}.
+  For the dimension in the sense of Definition~\ref{def:measure-dimension}, use~\cite[Corollary~2.4]{ChhaibiNajnudel} with \( \gamma=\beta/2 \).
+
+  Fix an open arc \( I \) in a countable basis.
+  Changing finitely many of the independent Fourier coefficients multiplies the chaos by a positive continuous function.
+  It follows from Kolmogorov's zero--one law that \( \{\mathcal C_\beta(I)=0\} \) has probability zero or one.
+  It cannot be one, since by rotation invariance the chaos would then vanish on a finite cover by rotations of \( I \).
+\end{proof}
+
+\begin{lemma}\label{lem:free-length-measurable}
+  For \( 0<\beta\le2 \), the boundary length measure \( \nu_\beta^{\mathrm{GFF}} \) is a measurable function of \( \centered H \).
+\end{lemma}
+
+\begin{proof}
+  For \( \beta<2 \) only the field near the boundary matters.
+  We may drop finitely many terms from \( G=\sum_j\xi_j e_j \), since each \( e_j \) has compact support in \( \disk \).
+  Given \( \centered H \), we can thus apply Kolmogorov's zero--one law to \( \nu_\beta^{\mathrm{GFF}}(I) \) for any arc \( I \).
+  The mass is then almost surely constant.
+  The countably many arcs with endpoints at rational multiples of \( 2\pi \) determine the measure.
+  The assertion at \( \beta=2 \) follows by Lemma~\ref{lem:critical-length}.
+\end{proof}
+
+\subsection{Boundary length in the three-point chart}\label{app:disk-chart}
+
+We begin the proof of Proposition~\ref{prop:disk-split} with \( \gamma<2 \).
+
+\begin{definition}[Boundary insertions]\label{def:boundary-insertions}
+  For \( 0<\gamma<2 \) let
+  \begin{equation*}
+    \Phi^{\mathrm{ins}}_\gamma = \centered{\varphi} + \gamma S, \qquad S(z) = -\log|1 - z^3|.
+  \end{equation*}
+  Its boundary length measure \( \nu_\gamma^{\mathrm{raw}} \) is given off the marks by
+  \begin{equation*}
+    \nu_\gamma^{\mathrm{raw}}(\dd z)=|1-z^3|^{-\gamma^2/2}\nu_\gamma^{\mathrm{GFF}}(\dd z).
+  \end{equation*}
+  We give each \( z_j \) mass zero.
+\end{definition}
+
+On a closed arc missing the marks, \( S \) is smooth up to the circle, so the factor \( e^{\gamma^2 S/2} \) comes out of the semicircle average limit~\cite[Section~2.2.3]{CercleDisk}.
+By Lemma~\ref{lem:free-length-measurable} the raw measure, and hence its mass, depends only on \( \centered H \).
+Write \( \P \) for the law of \( \centered{\varphi} \) and put
+\begin{equation}\label{eq:sub-bias}
+  \ell_\gamma = \nu_\gamma^{\mathrm{raw}}(\partial\disk), \qquad
+  r_\gamma = 4/\gamma^2 - 2, \qquad
+  \rho_\gamma = \frac{\ell_\gamma^{r_\gamma}}{\E[\ell_\gamma^{r_\gamma}]}.
+\end{equation}
+
+\begin{inputtheorem}[{\cite[Theorem~1.1 and Corollary~1.2]{CercleDisk}}]\label{input:subcritical-law}
+  Almost surely \( 0 < \ell_\gamma < \infty \), and \( \E[\ell_\gamma^{r_\gamma}] < \infty \).
+  Under \( \rho_\gamma\,\dd\P \) the unit-perimeter disk in the three-point chart is given by
+  \begin{equation*}
+    \Upsilon_\gamma = \Phi^{\mathrm{ins}}_\gamma - \frac{2}{\gamma}\log\ell_\gamma, \qquad
+    \nu_\gamma = \frac{\nu_\gamma^{\mathrm{raw}}}{\ell_\gamma}.
+  \end{equation*}
+\end{inputtheorem}
+
+\begin{proof}[Proof of Proposition~\ref{prop:disk-split} for \( \gamma < 2 \)]
+  Since \( \rho_\gamma \) depends only on \( \centered H \), weighting by \( \rho_\gamma \) preserves the law of \( G \) and its independence of \( \centered{H} \).
+  Input~\ref{input:subcritical-law} gives \( G_\gamma = G \) and \( H_\gamma = \centered{H} + \gamma S - (2/\gamma)\log\ell_\gamma \).
+  Now apply Lemma~\ref{lem:projection-recovery}.
+\end{proof}
+
+For the critical case let \( \Phi_\gamma \) be the field in~\cite[Definition~4.8]{AHPSDisk}. The perimeter in that convention is \( K_\gamma\nu_{\Phi_\gamma}(\partial\disk)=1 \), where we set \( K_2=1 \).
+
+\begin{inputtheorem}[{\cite[Lemma~4.5 and Remark~4.9]{AHPSDisk}}]\label{input:near-critical}
+  As \( \gamma \uparrow 2 \) through \( (\sqrt 2, 2) \),
+  \begin{equation*}
+    (\Phi_\gamma, K_\gamma \nu_{\Phi_\gamma}) \xlongrightarrow{\mathrm d} (\Phi_2, \nu_{\Phi_2})
+    \qquad\text{in } \Hminusone_{\mathrm{loc}}(\disk)\times\mathcal M(\partial\disk).
+  \end{equation*}
+\end{inputtheorem}
+
+\begin{proof}[Proof of Proposition~\ref{prop:disk-split} at criticality]
+  We can include three independent samples from \( K_\gamma\nu_{\Phi_\gamma} \) in this convergence by taking the third tensor power. Since \( \nu_{\Phi_2} \) has no atoms, the three points are distinct in the limit. Passing to the chart of Definition~\ref{def:three-point-chart}, we obtain
+  \begin{equation*}
+    \left(\Upsilon_\gamma - \frac{2}{\gamma}\log K_\gamma, \nu_\gamma\right)
+       \xlongrightarrow{\mathrm d} (\Upsilon_2, \nu_2).
+  \end{equation*}
+  Indeed, the perimeter in~\cite{AHPSDisk} before multiplication by \( K_\gamma \) is \( 1/K_\gamma \). To get this perimeter from one we subtract \( (2/\gamma)\log K_\gamma \) from the field.
+  For continuity of \( (F,\alpha)\mapsto F\circ\alpha \) in \( \Hminusone_{\mathrm{loc}}(\disk) \), fix \( r<1 \). Locally in \( \alpha \) the maps \( f\mapsto(f\circ\alpha^{-1})|(\alpha^{-1})'|^2 \) are uniformly bounded from \( H_0^1(r\disk) \) to \( H_0^1(R\disk) \) for some \( R<1 \). It therefore suffices to approximate \( F \) by smooth functions on \( R\disk \).
+
+  To recover the two summands, include \( G_\gamma \) in this convergence along a subsequence.
+  This is possible since its law in \( \Hminusone(\disk) \) does not depend on \( \gamma \).
+  Write \( G_2 \) for the extra coordinate in any such limit.
+  By subtraction,
+  \begin{equation*}
+    (G_\gamma,H_\gamma^{\mathrm{nc}},\nu_\gamma)\xlongrightarrow{\mathrm d}(G_2,\Upsilon_2-G_2,\nu_2)
+  \end{equation*}
+  along this subsequence.
+  Write \( H_2=\Upsilon_2-G_2 \).
+  By independence before taking the limit, \( G_2 \) is a zero-boundary GFF independent of \( (H_2,\nu_2) \).
+  Taking distributional Laplacians gives \( \Delta H_2=0 \). Hence
+  \begin{equation*}
+  \Pi_N\Upsilon_2=\Pi_N G_2 \longrightarrow G_2 \qquad\text{almost surely in }\Hminusone(\disk)
+  \end{equation*}
+  by Lemma~\ref{lem:projection-recovery}.
+  So \( (\Upsilon_2,\nu_2) \) determines the joint law, which proves convergence without extracting a subsequence.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:boundary-dimension}]
+  Recall that \( d(\nu)=\inf\{\dim_{\rm H} A:\nu(A)=1\} \) for a probability measure \( \nu \) on the circle (Definition~\ref{def:measure-dimension}).
+  We can instead take the infimum of \( q\in\mathbb Q_{>0} \) for which at each \( n\ge1 \) we can find open arcs \( I_1,\ldots,I_k \) with
+  \begin{equation*}
+    \sum_{j=1}^k |I_j|^q<2^{-n},\qquad \nu\left(\bigcup_{j=1}^k I_j\right)>1-2^{-n}.
+  \end{equation*}
+  For \( q>d(\nu) \), start with a countable cover of a full mass set of dimension less than \( q \) satisfying the first inequality.
+  Stop as soon as the second holds.
+  In the other direction let \( U_n=\bigcup_j I_j \) at step \( n \).
+  Each \( \bigcup_{n\ge N}U_n \) has mass one and admits a cover of total \( q \)-cost at most \( 2^{1-N} \).
+  Hence \( \bigcap_N\bigcup_{n\ge N}U_n \) has full mass and dimension at most \( q \).
+
+  For fixed \( q,n \) the condition is open in \( \nu \) by lower semicontinuity of the mass of an open set.
+  Thus \( d \) is Borel. Disk automorphisms preserve \( d \) and full support since they are bi-Lipschitz on the circle.
+
+  A set has full mass for a probability measure exactly when its complement is null. So to apply Lemma~\ref{lem:boundary-chaos} to the disk we only have to compare null sets.
+
+  For \( \beta<2 \), recall Definition~\ref{def:boundary-insertions} and Input~\ref{input:subcritical-law}.
+  Under \( \rho_\beta\,\dd\P \),
+  \begin{equation*}
+  \nu_\beta(\dd z)=\ell_\beta^{-1}|1-z^3|^{-\beta^2/2}\nu_\beta^{\mathrm{GFF}}(\dd z).
+  \end{equation*}
+  Under \( \P \), the normalized \( \nu_\beta^{\mathrm{GFF}} \) has uniform mean by rotation invariance.
+  Thus the three marks have zero mass almost surely, also under \( \rho_\beta\,\dd\P \) by absolute continuity.
+  Hence the multiplier is positive and finite \( \nu_\beta^{\mathrm{GFF}} \)-almost everywhere.
+
+  At \( \beta=2 \), use the strip coupling in Lemma~\ref{lem:critical-length}.
+  The two measures have the same null sets on each \( [-n,n]\times\{0,\pi\} \), hence on \( \partial\mathcal S \).
+  The two ends carry no mass.
+  Mapping back to the disk and then applying a disk automorphism gives the result in the three-point chart.
+
+  In both cases, almost surely \( \operatorname{supp}\nu_\beta=\partial\disk \) and \( d(\nu_\beta)=1-\beta^2/4 \).
+  Mutual singularity follows since the Borel function \( d \) separates the laws.
+\end{proof}
+
+\section{The uniform embedding formula}\label{app:embedding-proof}
+
+We prove Proposition~\ref{prop:uniform-embedding} for \( 0<\beta\le2 \) and \( Q^\partial=\baseQ_\beta \).
+The free-boundary GFF comes with two normalizations here.
+In~\cite[Theorem~1.2]{AHSIntegrability} it is fixed on a semicircle in \( \mathbb H \), whereas we use the average on \( \partial\disk \).
+
+Let \( \P_{\mathbb H} \) be the law of a free-boundary GFF \( \varphi_{\mathbb H} \) on the upper half-plane \( \mathbb H \) with zero average on the unit semicircle.
+For \( Q>0 \), recall from~\cite[Definition~A.1]{AGSupercritical} that \( \mathrm{LF}_{\mathbb H}(1+6Q^2) \) is the law of
+\begin{equation*}
+  \Phi(z)=\varphi_{\mathbb H}(z)-2Q\log\max\{1,|z|\}+c_{\mathbb H}
+\end{equation*}
+under the infinite measure \( \P_{\mathbb H}(\dd \varphi_{\mathbb H})\,e^{-Qc_{\mathbb H}}\,\dd c_{\mathbb H} \), where \( c_{\mathbb H}\in\R \).
+
+\begin{lemma}\label{lem:half-plane-normalization}
+  Let \( f(z)=i(1+z)/(1-z) \). Under \( \mathrm{LF}_{\mathbb H}(1+6Q^2) \) with \( Q>0 \), the law of \( (\Phi\circ f)/Q+\log|f'| \) is \( Q\mathcal L_{Q,Q} \).
+\end{lemma}
+
+\begin{proof}
+  Put \( X=\varphi_{\mathbb H}\circ f \). Then \( (\Phi\circ f)/Q+\log|f'|=(X+c_{\mathbb H})/Q+r \), where
+  \begin{equation*}
+    r(z)=\log|f'(z)|-2\log\max\{1,|f(z)|\}=\log 2-2\log\max\{|1-z|,|1+z|\}.
+  \end{equation*}
+  Substituting \( f(z),f(w) \) in~\cite[Eq.~(2.2)]{AHSIntegrability} gives
+  \begin{equation*}
+     \Cov_X(z, w) = -\log|z - w| - \log|1 - z\overline w| - r(z) - r(w).
+  \end{equation*}
+  To compare with our normalization we have to subtract the average on \( \partial\disk \).
+  Write \( \bdyavg u=\int_0^{2\pi}u(e^{i\theta})\,\dd\theta/(2\pi) \), interpreted in \( L^2 \) for \( X \), and \( \centered u=u-\bdyavg u \).
+  Averaging in \( w \) gets rid of both logarithms, so \( \Cov(X(z),\bdyavg X)=-r(z)-\bdyavg r \). Hence
+  \begin{equation*}
+     \centered{X} \stackrel{\mathrm d}= G + \centered{H}, \qquad
+     \Cov(\centered{X}, \bdyavg{X}) = -\centered{r}, \qquad
+     \Var(\bdyavg{X}) = -2\bdyavg{r}.
+  \end{equation*}
+  The additive constant in the disk is \( \weylconst = (c_{\mathbb H} + \bdyavg{X})/Q + \bdyavg{r} \), so
+  \begin{equation*}
+    e^{-Qc_{\mathbb H}}\,\dd c_{\mathbb H} = Q\exp\!\left\{Q\bdyavg{X} - \tfrac12 Q^2\Var(\bdyavg{X})\right\}e^{-Q^2\weylconst}\,\dd \weylconst.
+  \end{equation*}
+  By the Cameron--Martin formula, the exponential shifts the mean of \( \centered{X}/Q \) by \( \Cov(\centered{X},\bdyavg X)=-\centered{r} \).
+  In particular the term \( \centered r \) disappears. The factor \( Q \) in the statement comes from \( \dd c_{\mathbb H}=Q\,\dd\weylconst \).
+\end{proof}
+
+Even if we restrict the perimeter to \( 1<L<2 \), the right side of~\eqref{eq:uniform-embedding} with \( F=1 \) is infinite since \( \mathfrak m(\mathcal G)=\infty \).
+To take the limit as \( \beta\uparrow2 \), we keep the three marks and require that they stay away from one another.
+
+\begin{lemma}\label{lem:marked-embedding}
+  For \( 0<\beta<2 \), the identity~\eqref{eq:uniform-embedding} holds also for nonnegative Borel functions of the field, the length measure and three marks \( \mathbf w=(w_1,w_2,w_3) \).
+  On the left they are sampled as in Definition~\ref{def:three-point-chart} and on the right they are \( \psi^{-1}(z_j) \), \( 1\le j\le 3 \).
+\end{lemma}
+
+\begin{proof}
+  Start with \( Q=Q^\partial \). To check the perimeter exponent, recall the strip construction of the doubly marked disk in~\cite[Definition~2.1]{AHSIntegrability} with weight two.
+  If \( \ell \) denotes the perimeter before adding the constant \( c_{\mathcal S} \), then \( L=\ell e^{\beta c_{\mathcal S}/2} \) and
+  \begin{equation*}
+    e^{(\beta - Q)c_{\mathcal S}}\,\dd c_{\mathcal S} = \frac2\beta \ell^{2Q/\beta - 2} L^{1 - 2Q/\beta}\,\dd L.
+  \end{equation*}
+  By~\cite[Definition~2.2]{AHSIntegrability}, the doubly marked disk measure is obtained by weighting the unmarked disk measure by \( L^2 \) and then sampling two points independently from \( \nu/L \).
+  To recover the unmarked measure we therefore forget the two marks and divide by \( L^2 \).
+  Thus \( L^{1-2Q/\beta}/L^2=L^{-1-2Q/\beta}=L^{-2-4/\beta^2} \), as required.
+  This proves~\eqref{eq:uniform-embedding} for \( Q=Q^\partial \) by~\cite[Theorem~1.2]{AHSIntegrability} and Lemma~\ref{lem:half-plane-normalization}.
+
+  Sample three points from normalized length on either side.
+  On the right, sample them before re-embedding and use them to choose the representative in Definition~\ref{def:three-point-chart}.
+  By left invariance of \( \mathfrak m \), this change of representative leaves the integral over \( \psi \) unchanged.
+  The marks in the resulting embedding are \( \psi^{-1}(z_j) \).
+  For each \( \psi \), the term \( \log|\psi'| \) is harmonic and \( G_\beta\circ\psi \) is a zero-boundary GFF independent of \( (H_\beta,\nu_\beta) \) by conformal invariance and Proposition~\ref{prop:disk-split}.
+  For any \( Q>0 \), multiply the zero-boundary part on both sides by \( Q^\partial/Q \) using Lemma~\ref{lem:projection-recovery}. This leaves the harmonic part, the length measure and the marks unchanged.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:uniform-embedding}]
+  For \( \beta<2 \), forgetting the marks in Lemma~\ref{lem:marked-embedding} gives~\eqref{eq:uniform-embedding}.
+  To pass to \( \beta=2 \), we retain the marks and omit the independent zero-boundary parts.
+  Multiply the lengths by \( K_\beta \). Writing \( L \) for the new perimeter, we have
+  \begin{equation*}
+     H_{\beta,L/K_\beta}=H_\beta^{\mathrm{nc}}+\frac{2\log L}{\beta}.
+  \end{equation*}
+  Thus the harmonic part and the length measure on the two sides, before applying \( \psi \) on the right, are
+  \begin{equation*}
+    \left(\frac{\centered{H}}{Q^\partial} + \weylconst, e^{s_\beta \weylconst}K_\beta\nu_\beta^{\mathrm{GFF}}\right),
+    \qquad
+    \left(\frac{H_\beta^{\mathrm{nc}}}{Q^\partial} + \frac{\log L}{s_\beta}, L\nu_\beta\right).
+  \end{equation*}
+  For fixed \( \weylconst \), the first pair in the preceding display converges by Lemma~\ref{lem:critical-length}, jointly with the marks since the limiting length measure has no atoms.
+  For the second pair fix \( L \) and \( \psi \) and apply Proposition~\ref{prop:disk-split}. In this case the marks are simply \( \psi^{-1}(z_j) \).
+
+  Denote by \( (\harm,\nu,\mathbf w) \) the harmonic part of the Weyl field, the length measure and the marks in the resulting embedding.
+  Let \( 0\le\chi_R(\harm,\nu,\mathbf w)\uparrow1 \) be continuous cutoffs on distinct triples, vanishing unless
+  \begin{equation*}
+     |\harm(0)| \le R, \qquad R^{-1} \le \nu(\partial\disk) \le R, \qquad
+     \min_{j \ne k}|w_j - w_k| \ge R^{-1}.
+  \end{equation*}
+  On the left the first condition gives \( |\weylconst|\le R \), while on the right the second gives \( R^{-1}\le L\le R \).
+  The last condition restricts \( \psi \) to a compact set as well, since \( \psi\mapsto(\psi^{-1}(z_j))_{j=1}^3 \) is a homeomorphism onto the counterclockwise triples of distinct boundary points.
+
+  On harmonic functions, evaluation at zero is continuous for local \( \Hminusone \) convergence by the mean value argument in Lemma~\ref{lem:projection-recovery}.
+  First factor out \( C_\beta K_\beta^{2Q^\partial/\beta} \) on the right using the change of variables
+  \begin{equation*}
+    \left(\frac{L}{K_\beta}\right)^{-1-2Q^\partial/\beta} \dd\!\left(\frac{L}{K_\beta}\right) = K_\beta^{2Q^\partial/\beta} L^{-1-2Q^\partial/\beta}\,\dd L.
+  \end{equation*}
+  Dominated convergence now applies on both sides to bounded continuous functions multiplied by \( \chi_R \).
+  Taking \( \chi_R \) alone gives two positive limits for large \( R \). Their ratio gives
+  \begin{equation*}
+    \lim_{\beta\uparrow2} C_\beta K_\beta^{2Q^\partial/\beta}=:C_2\in(0,\infty).
+  \end{equation*}
+  For each \( R \) the limiting finite measures with the cutoff therefore agree up to \( C_2 \).
+  Let \( R\to\infty \), forget the three marks, and restore the independent \( G/Q \) to obtain~\eqref{eq:uniform-embedding}.
+\end{proof}
+
+\section{Translations of the harmonic part}\label{app:translations}
+
+Consider a unit-perimeter quantum disk in the three-point chart.
+Write \( (\centered{\harm},\nu)\sim\P^\partial_\beta \) for its centered harmonic part and length measure.
+Hereafter \( Q^\partial=\baseQ_\beta \), \( \nu(f)=\int f\,\dd\nu \) and \( s_\beta=\beta Q^\partial/2 \). Recall also \( r_\beta=4/\beta^2-2 \) and \( \harm_M=\harmproj_M\centered{\harm} \) (Definition~\ref{def:dirichlet-projection}).
+Expectations without a subscript are under \( \P^\partial_\beta \).
+For \( u\in\mathfrak H_M \), let us add \( u \) to the field.
+To get back to perimeter one, we need to divide the new length measure by its mass \( \nu(e^{s_\beta u}) \).
+Thus we put
+\begin{equation*}
+  T_\beta^u(\centered{\harm}, \nu) = \left(\centered{\harm} + u, \frac{e^{s_\beta u}\nu}{\nu(e^{s_\beta u})}\right).
+\end{equation*}
+
+\begin{lemma}\label{lem:translation}
+  For \( 0<\beta\le2 \) and \( u\in\mathfrak H_M \),
+  \begin{equation}\label{eq:shift-comparison}
+    \frac{\dd(T_\beta^u)_*\P^\partial_\beta}{\dd\P^\partial_\beta}(\centered{\harm}, \nu)
+    =
+    \exp\!\left\{(Q^\partial)^2\left((\harm_M,u)_\nabla-\tfrac12\direnergy(u)\right)-s_\beta\sum_j u(z_j)\right\}
+        \nu(e^{-s_\beta u})^{r_\beta}.
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  For \( \beta<2 \) recall from~\eqref{eq:sub-boundary} that \( Q^\partial\centered{\harm}=\centered H+\beta S \). Thus adding \( u \) to \( \centered{\harm} \) means adding \( Q^\partial u \) to \( \centered H \). The Cameron--Martin factor is the exponential in~\eqref{eq:shift-comparison} since \( (S_M,u)_\nabla=\tfrac12\sum_j u(z_j) \).
+  For the raw perimeter of~\eqref{eq:sub-bias}, viewed as a function of \( \centered H \),
+  \begin{equation*}
+    \ell_\beta(\centered H-Q^\partial u)=\int_{\partial\disk} e^{-s_\beta u}\,\dd\nu_\beta^{\mathrm{raw}}=\ell_\beta(\centered H)\nu(e^{-s_\beta u}),
+  \end{equation*}
+  which gives the last factor by~\eqref{eq:sub-bias}.
+
+  The following way of writing the identity avoids any tail estimates as \( \beta\uparrow2 \). With \( D_\beta \) the right side of~\eqref{eq:shift-comparison} and \( f \) bounded continuous, we have
+  \begin{equation*}
+     \int \left(\frac{f}{1+D_\beta}\right)\circ T_\beta^u\,\dd\P^\partial_\beta
+       =\int f\frac{D_\beta}{1+D_\beta}\,\dd\P^\partial_\beta.
+  \end{equation*}
+  Both integrands are bounded and jointly continuous. Centering removes the term \( (2/\beta)\log K_\beta \), so \( \P_\beta^\partial\to\P_2^\partial \) weakly by Proposition~\ref{prop:disk-split}. This gives the identity at two after multiplying both measures by \( 1+D_2 \).
+\end{proof}
+
+\begin{lemma}\label{lem:mode-density}
+  For \( 0<\beta\le2 \),~\eqref{eq:z-translate} gives a version of the density of \( \harm_M \) relative to the law of \( X_{\beta,M} \).
+  It is finite, strictly positive and satisfies
+  \begin{equation}\label{eq:log-bias}
+    \big|\log Z_{\beta, M}(w + u) - \log Z_{\beta, M}(w)\big|
+    \le |r_\beta|s_\beta\|u\|_\infty
+  \end{equation}
+  for \( w, u\in \mathfrak H_M \). As \( \beta\uparrow2 \), \( Z_{\beta, M}\to Z_{2, M} \) locally uniformly.
+\end{lemma}
+
+\begin{proof}
+  Write \( w=\harm_M \) and denote the Lebesgue density of \( X_{\beta,M} \) by \( p \). Note that the exponential in~\eqref{eq:shift-comparison} is \( p(w-u)/p(w) \).
+  We integrate \( p(w)f(w-u) \) against both sides of~\eqref{eq:shift-comparison} for a nonnegative Borel function \( f \), i.e.,
+  \begin{equation*}
+    \E[p(w+u)f(w)] = \E[p(w-u)f(w-u)\nu(e^{-s_\beta u})^{r_\beta}].
+  \end{equation*}
+  Integrate in \( u \), using \( \int p(w+u)\,\dd u=1 \) on the left and \( v=w-u \) on the right. This gives
+  \begin{equation*}
+    \E[f(\harm_M)]=\int f(v)p(v)\E\!\left[\nu(e^{s_\beta(v-\harm_M)})^{r_\beta}\right]\dd v.
+  \end{equation*}
+  This proves~\eqref{eq:z-translate}. In particular \( 0<Z_{\beta,M}<\infty \) almost everywhere. Since
+  \( e^{-s_\beta\|u\|_\infty}\le e^{s_\beta u}\le e^{s_\beta\|u\|_\infty} \), this holds everywhere and we have~\eqref{eq:log-bias}.
+
+  To pass to the limit at \( w\in\mathfrak H_M \), average the density against \( f(v)p(v)\,\dd v \) with
+  \( f(v)=\max\{\eps-\|w-v\|_\infty,0\} \).
+  Where \( f>0 \) the logarithm varies from \( \log Z_{\beta,M}(w) \) by at most \( |r_\beta|s_\beta\eps \) by~\eqref{eq:log-bias}.
+  In other words, for \( 0<\beta\le2 \),
+  \begin{equation*}
+    \left|\log Z_{\beta,M}(w)-\log\frac{\E_{\P^\partial_\beta}f(\harm_M)}{\E_{\centered H}f(X_{\beta,M})}\right|\le |r_\beta|s_\beta\eps.
+  \end{equation*}
+  The ratio converges to its value at two by Proposition~\ref{prop:disk-split} and \( X_{\beta,M}\to X_{2,M} \).
+  Let \( \eps\downarrow0 \) to obtain pointwise convergence.
+  By~\eqref{eq:log-bias} the logarithms are uniformly Lipschitz for \( \beta \) near two, so convergence is locally uniform.
+\end{proof}
+
+We estimate the tail in Lemma~\ref{lem:disk-tail} one coefficient at a time.
+
+\begin{lemma}\label{lem:harmonic-tail}
+  Let \( e(z)=\sqrt{2/n}\,\Re z^n \) or \( \sqrt{2/n}\,\Im z^n \), and \( \xi=(\harm_n,e)_\nabla \). Then for all \( 0\le M<n \) and \( C=\sqrt2\,s_\beta(3+|r_\beta|) \),
+  \begin{equation}\label{eq:mode-moment}
+    \E[\cosh\xi\mid\harm_M]\le e^{(1/2+C)/(Q^\partial)^2}.
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  Denote by \( D_\pm \) the densities in~\eqref{eq:shift-comparison} for \( u=\pm e/(Q^\partial)^2 \) with \( M \) replaced by \( n \).
+  For either sign \( \E[D_\pm\mid\harm_M]=1 \) since adding a term of degree \( n \) does not affect the coefficients through degree \( M<n \).
+  Each mark contributes at most \( s_\beta\|u\|_\infty \) in absolute value to \( \log D_\pm \), and the perimeter term at most \( |r_\beta|s_\beta\|u\|_\infty \). Since \( \direnergy(e)=1 \) and \( \|e\|_\infty\le\sqrt2 \),
+  \begin{equation*}
+    \log D_\pm \ge \pm \xi-\frac{1/2+C}{(Q^\partial)^2}.
+  \end{equation*}
+  Exponentiate, condition on \( \harm_M \) and average over the two signs.
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:disk-tail}]
+  By Remark~\ref{rem:centered-perimeter} we may take \( L=1 \).
+  For either coefficient \( \xi \) of degree \( n>M \) in the Dirichlet orthonormal basis,~\eqref{eq:mode-moment} and \( x^2\le2\cosh x \) give a uniform bound on \( \E[\xi^2\mid\harm_M] \).
+  The basis functions in the proof of Proposition~\ref{prop:free-boundary-split} are orthogonal in \( L^2(r\disk) \) for \( 0<r\le 1 \). Each of degree \( n \) has squared \( L^2(\disk) \) norm \( \pi/[n(n+1)] \).
+  Apply Parseval on \( r\disk \) and let \( r\uparrow1 \). The bound follows since \( \sum_{n>M}1/[n(n+1)]=1/(M+1) \).
+\end{proof}
+
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
+\section*{Acknowledgments}
+
+The author is grateful to Scott Sheffield for initiating this line of research in their joint work~\cite{APPS} and to Ewain Gwynne, Morris Ang, and Joshua Pfeffer for helpful discussions.
+
+\section*{AI disclosure statement}
+
+The author used OpenAI's ChatGPT (GPT-6 Pro) to find references and refine arguments about harmonic projections and uniform embeddings.
+This assistance was extensive in the appendices and in the proofs in Section~\ref{sec:recovery}.
+The author also used OpenAI's Codex to draft and reorganize parts of the paper and to standardize the notation.
+The Python code for the figures was written with AI assistance and builds on the author's earlier visualizations.
+The author takes full responsibility for the results, proofs, references, and exposition.
+
+\printbibliography[heading=bibintoc]
+\end{document}

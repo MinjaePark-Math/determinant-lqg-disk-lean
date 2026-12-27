@@ -1,0 +1,4287 @@
+{
+  "DiskDet": [
+    "DiskDet.ArcBound",
+    "DiskDet.AutomorphismDimension",
+    "DiskDet.AveragedHeat",
+    "DiskDet.AveragedRemainder",
+    "DiskDet.BarrierCauchy",
+    "DiskDet.BarrierCorrelation",
+    "DiskDet.BarrierDrift",
+    "DiskDet.BarrierIntegral",
+    "DiskDet.BarrierKernel",
+    "DiskDet.BarrierMajorant",
+    "DiskDet.BarrierMass",
+    "DiskDet.BarrierMoments",
+    "DiskDet.BarrierObstruction",
+    "DiskDet.BarrierPairs",
+    "DiskDet.BarrierPaths",
+    "DiskDet.BarrierPoint",
+    "DiskDet.BarrierRooting",
+    "DiskDet.BarrierScale",
+    "DiskDet.BarrierSecond",
+    "DiskDet.BarrierStability",
+    "DiskDet.BarrierSums",
+    "DiskDet.BarrierSupport",
+    "DiskDet.BarrierTesting",
+    "DiskDet.BarrierTruncation",
+    "DiskDet.BasisEnergy",
+    "DiskDet.BlockSeparation",
+    "DiskDet.Boundary",
+    "DiskDet.BoundaryAction",
+    "DiskDet.BoundaryAverage",
+    "DiskDet.BoundaryBorel",
+    "DiskDet.BulkLimit",
+    "DiskDet.CameronMartin",
+    "DiskDet.CarrierMeasurability",
+    "DiskDet.CayleyKernel",
+    "DiskDet.CenteredChar",
+    "DiskDet.CenteredCluster",
+    "DiskDet.CenteredField",
+    "DiskDet.CenteredTranslation",
+    "DiskDet.ChangingBoundary",
+    "DiskDet.ChaosGap",
+    "DiskDet.ChaosSmallMass",
+    "DiskDet.ChartBulk",
+    "DiskDet.ChartDual",
+    "DiskDet.ChartDualTransport",
+    "DiskDet.ChartEnergy",
+    "DiskDet.ChartFromLengths",
+    "DiskDet.ChartGaussian",
+    "DiskDet.ChartGroup",
+    "DiskDet.ChartHarmonic",
+    "DiskDet.ChartIdentification",
+    "DiskDet.ChartInvariance",
+    "DiskDet.ChartLimit",
+    "DiskDet.ChartScale",
+    "DiskDet.ChartTests",
+    "DiskDet.ChartTilt",
+    "DiskDet.ChartTopology",
+    "DiskDet.ChartWeyl",
+    "DiskDet.CircleAtomless",
+    "DiskDet.CircleBase",
+    "DiskDet.CircleDefect",
+    "DiskDet.CircleDimension",
+    "DiskDet.CircleProcessLaw",
+    "DiskDet.CircleShift",
+    "DiskDet.CircleShiftLimit",
+    "DiskDet.CircleSupport",
+    "DiskDet.CircleTrace",
+    "DiskDet.ClusterWeighting",
+    "DiskDet.CompactEigenvector",
+    "DiskDet.CompactEnergy",
+    "DiskDet.CompactProbability",
+    "DiskDet.CompactRiesz",
+    "DiskDet.CompactSpectrum",
+    "DiskDet.ComplexVariation",
+    "DiskDet.ConditionalRim",
+    "DiskDet.ConditionalTail",
+    "DiskDet.ConformalInvariance",
+    "DiskDet.ConformalKernel",
+    "DiskDet.ConformalMass",
+    "DiskDet.CorrectionLimit",
+    "DiskDet.CountableCube",
+    "DiskDet.CountableObservations",
+    "DiskDet.CriticalLength",
+    "DiskDet.CriticalLocalization",
+    "DiskDet.CriticalReadout",
+    "DiskDet.CriticalRescaling",
+    "DiskDet.CriticalSemicircle",
+    "DiskDet.CriticalSplit",
+    "DiskDet.CriticalSubsequence",
+    "DiskDet.CrossRadial",
+    "DiskDet.CurlFree",
+    "DiskDet.CutoffDerivative",
+    "DiskDet.CutoffVariation",
+    "DiskDet.DeterminantScale",
+    "DiskDet.DiameterExtend",
+    "DiskDet.DiameterGreen",
+    "DiskDet.DiameterLaw",
+    "DiskDet.DiameterLayer",
+    "DiskDet.DiameterMoments",
+    "DiskDet.DiameterOffset",
+    "DiskDet.DiameterPairing",
+    "DiskDet.DiameterRectangle",
+    "DiskDet.DiameterStrip",
+    "DiskDet.DiameterTrace",
+    "DiskDet.DiameterTruncation",
+    "DiskDet.DiameterUnique",
+    "DiskDet.DiameterWeakLimit",
+    "DiskDet.DirectMassShape",
+    "DiskDet.DirichletEnergy",
+    "DiskDet.DirichletSpectrum",
+    "DiskDet.DirichletZeta",
+    "DiskDet.DiskAnomaly",
+    "DiskDet.DiskAnomalyWeighting",
+    "DiskDet.DiskAutomorphism",
+    "DiskDet.DiskChange",
+    "DiskDet.DiskChartGroup",
+    "DiskDet.DiskCoupling",
+    "DiskDet.DiskCriterion",
+    "DiskDet.DiskData",
+    "DiskDet.DiskDimension",
+    "DiskDet.DiskDivergence",
+    "DiskDet.DiskFactorization",
+    "DiskDet.DiskFields",
+    "DiskDet.DiskFlux",
+    "DiskDet.DiskFromCutoffs",
+    "DiskDet.DiskGreen",
+    "DiskDet.DiskGreenError",
+    "DiskDet.DiskHaar",
+    "DiskDet.DiskInsertionField",
+    "DiskDet.DiskInsertions",
+    "DiskDet.DiskMixture",
+    "DiskDet.DiskMultiplier",
+    "DiskDet.DiskOrbit",
+    "DiskDet.DiskPerimeter",
+    "DiskDet.DiskPolarIntegral",
+    "DiskDet.DiskRemainder",
+    "DiskDet.DiskSchwarz",
+    "DiskDet.DiskSupport",
+    "DiskDet.DiskTorus",
+    "DiskDet.DomainComparison",
+    "DiskDet.DoubleInsertion",
+    "DiskDet.EndpointForecast",
+    "DiskDet.EndpointHarmonicReadout",
+    "DiskDet.EndpointLimits",
+    "DiskDet.EnergyJensen",
+    "DiskDet.EnergyKernel",
+    "DiskDet.ExpansionMap",
+    "DiskDet.FamilyIdentification",
+    "DiskDet.FamilyModeReadout",
+    "DiskDet.FamilyRecovery",
+    "DiskDet.FaultSplitMass",
+    "DiskDet.FieldRecovery",
+    "DiskDet.FixedBoundary",
+    "DiskDet.FlatFromPath",
+    "DiskDet.FluxRayIdentity",
+    "DiskDet.ForecastLaw",
+    "DiskDet.ForecastLimit",
+    "DiskDet.ForecastMap",
+    "DiskDet.ForecastRecord",
+    "DiskDet.ForecastTarget",
+    "DiskDet.FourierCriterion",
+    "DiskDet.FourierIBP",
+    "DiskDet.FourierProduct",
+    "DiskDet.FourierRadial",
+    "DiskDet.FourierSupport",
+    "DiskDet.FourierTail",
+    "DiskDet.FourierTrace",
+    "DiskDet.FourierWeights",
+    "DiskDet.FreeField",
+    "DiskDet.FrequencyCount",
+    "DiskDet.FrostmanArcs",
+    "DiskDet.FrostmanCompact",
+    "DiskDet.FrostmanCost",
+    "DiskDet.FrostmanDiameter",
+    "DiskDet.FrostmanDimension",
+    "DiskDet.FrostmanLimit",
+    "DiskDet.FrostmanPrice",
+    "DiskDet.FrostmanTrim",
+    "DiskDet.FullChartComparison",
+    "DiskDet.FullDiskEmbedding",
+    "DiskDet.FullField",
+    "DiskDet.FullFieldFinite",
+    "DiskDet.FullFieldGaussian",
+    "DiskDet.FullFieldProjection",
+    "DiskDet.FullFieldRecovery",
+    "DiskDet.FullFieldSingularity",
+    "DiskDet.FullMellin",
+    "DiskDet.Gaussian",
+    "DiskDet.GaussianBasisLaw",
+    "DiskDet.GaussianBlocks",
+    "DiskDet.GaussianDual",
+    "DiskDet.GaussianIncrement",
+    "DiskDet.GaussianSeries",
+    "DiskDet.GeneralForecast",
+    "DiskDet.GeometricCoefficient",
+    "DiskDet.GeometricHeat",
+    "DiskDet.GeometricPowers",
+    "DiskDet.HalfPlane",
+    "DiskDet.HarmonicCircle",
+    "DiskDet.HarmonicComparison",
+    "DiskDet.HarmonicCovariance",
+    "DiskDet.HarmonicEnergy",
+    "DiskDet.HarmonicKernel",
+    "DiskDet.HarmonicLocal",
+    "DiskDet.HarmonicMass",
+    "DiskDet.HarmonicMoments",
+    "DiskDet.HarmonicParseval",
+    "DiskDet.HarmonicRecovery",
+    "DiskDet.HarmonicRotations",
+    "DiskDet.HarmonicTransport",
+    "DiskDet.HeadEnergy",
+    "DiskDet.HeadSections",
+    "DiskDet.HeatBound",
+    "DiskDet.HeatCoefficient",
+    "DiskDet.HeatComparison",
+    "DiskDet.HeatDecay",
+    "DiskDet.HeatDiagonal",
+    "DiskDet.HeatFinitePart",
+    "DiskDet.HeatPolynomial",
+    "DiskDet.HeatRemainder",
+    "DiskDet.HeatSubtraction",
+    "DiskDet.HeatTail",
+    "DiskDet.HeatTailFubini",
+    "DiskDet.ImageDiagonalFlat",
+    "DiskDet.InitialRowLimit",
+    "DiskDet.InsertBudget",
+    "DiskDet.InsertCubic",
+    "DiskDet.InsertExpectation",
+    "DiskDet.InsertMoment",
+    "DiskDet.InsertPoint",
+    "DiskDet.InsertedBias",
+    "DiskDet.InsertedCircle",
+    "DiskDet.InsertedContinuation",
+    "DiskDet.InsertedHeat",
+    "DiskDet.InsertedKernel",
+    "DiskDet.InsertionIdentity",
+    "DiskDet.IntegrateSupport",
+    "DiskDet.IntegratedGeometry",
+    "DiskDet.IntegratedVariation",
+    "DiskDet.InteriorBessel",
+    "DiskDet.InverseLayers",
+    "DiskDet.InverseMarkHaar",
+    "DiskDet.InversePerimeter",
+    "DiskDet.JointCluster",
+    "DiskDet.JointModes",
+    "DiskDet.KernelShift",
+    "DiskDet.LeadingSpectral",
+    "DiskDet.LimitDomination",
+    "DiskDet.LiouvilleField",
+    "DiskDet.LipschitzPath",
+    "DiskDet.LocalBoundary",
+    "DiskDet.LocalCutoffTopology",
+    "DiskDet.LocalDual",
+    "DiskDet.LocalLimit",
+    "DiskDet.LocalRimOrder",
+    "DiskDet.LogLayers",
+    "DiskDet.Loops",
+    "DiskDet.MarkNecessity",
+    "DiskDet.MarkObstruction",
+    "DiskDet.MarkedHaar",
+    "DiskDet.MarkedIntegral",
+    "DiskDet.MarkedKernel",
+    "DiskDet.MarkedMobius",
+    "DiskDet.MarkedOrder",
+    "DiskDet.MarkedOrientation",
+    "DiskDet.MarkedRadialLaw",
+    "DiskDet.MarkedRadialMoments",
+    "DiskDet.MarkedRadialTranslation",
+    "DiskDet.MarkedSample",
+    "DiskDet.MarkedTarget",
+    "DiskDet.MarkedTransport",
+    "DiskDet.MassVariation",
+    "DiskDet.MatchedBlocks",
+    "DiskDet.MellinAverage",
+    "DiskDet.MellinInjective",
+    "DiskDet.MellinUniform",
+    "DiskDet.MetricComparison",
+    "DiskDet.MetricUndo",
+    "DiskDet.MobiusChart",
+    "DiskDet.ModeAnomaly",
+    "DiskDet.ModeChange",
+    "DiskDet.ModeChangeCritical",
+    "DiskDet.ModeChangeDensity",
+    "DiskDet.ModeChangeParameters",
+    "DiskDet.ModeChangeTail",
+    "DiskDet.ModeCutoffLength",
+    "DiskDet.ModeDensity",
+    "DiskDet.ModeFiltration",
+    "DiskDet.ModeGrad",
+    "DiskDet.ModeOrtho",
+    "DiskDet.MomentDense",
+    "DiskDet.MomentStep",
+    "DiskDet.MultiplierValues",
+    "DiskDet.NeumannArea",
+    "DiskDet.NeumannBasis",
+    "DiskDet.NeumannDensity",
+    "DiskDet.NeumannLaw",
+    "DiskDet.NeumannObservation",
+    "DiskDet.NeumannSpace",
+    "DiskDet.NeumannSplit",
+    "DiskDet.NonnegativeBias",
+    "DiskDet.NormalizedCircle",
+    "DiskDet.OpenTests",
+    "DiskDet.OpticalBoundTransport",
+    "DiskDet.OpticalPathFault",
+    "DiskDet.PairCorrectionAsymptotic",
+    "DiskDet.PalmChartSupport",
+    "DiskDet.PalmCrossDecode",
+    "DiskDet.PalmCrossDouble",
+    "DiskDet.PalmCrossFar",
+    "DiskDet.PalmCrossGap",
+    "DiskDet.PalmCrossLength",
+    "DiskDet.PalmCrossMargin",
+    "DiskDet.PalmFiberNull",
+    "DiskDet.PalmFiberUndo",
+    "DiskDet.PalmGeometry",
+    "DiskDet.PalmGraph",
+    "DiskDet.PalmJoinDom",
+    "DiskDet.PalmJoinGateQuotient",
+    "DiskDet.PalmJoinLogTail",
+    "DiskDet.PalmJoinMark",
+    "DiskDet.PalmJoinTail",
+    "DiskDet.PalmJoinWall",
+    "DiskDet.PalmLawBulk",
+    "DiskDet.PalmLawCut",
+    "DiskDet.PalmLawIdentify",
+    "DiskDet.PalmLengthMixture",
+    "DiskDet.PalmNearRoot",
+    "DiskDet.PalmNearShift",
+    "DiskDet.PalmOrbitBarrier",
+    "DiskDet.PalmOrbitDecay",
+    "DiskDet.PalmOrbitFactor",
+    "DiskDet.PalmRestoredLaw",
+    "DiskDet.PalmSampling",
+    "DiskDet.PalmSharpBalance",
+    "DiskDet.PalmSharpFinite",
+    "DiskDet.PalmSharpFirstMoment",
+    "DiskDet.PalmSharpNeighborhood",
+    "DiskDet.PalmSharpTight",
+    "DiskDet.PalmSupport",
+    "DiskDet.PalmTrioDecay",
+    "DiskDet.PalmTrioLink",
+    "DiskDet.PalmVisitCircle",
+    "DiskDet.PalmVisitFlux",
+    "DiskDet.PalmVisitPort",
+    "DiskDet.PaperEmbedding",
+    "DiskDet.PaperGeometry",
+    "DiskDet.PaperHaar",
+    "DiskDet.PaperLength",
+    "DiskDet.PaperModes",
+    "DiskDet.PaperNormalization",
+    "DiskDet.PaperReadout",
+    "DiskDet.PaperSplit",
+    "DiskDet.PerimeterDimension",
+    "DiskDet.PerimeterMarking",
+    "DiskDet.PerimeterSampling",
+    "DiskDet.PerimeterTopology",
+    "DiskDet.PlanarCluster",
+    "DiskDet.PolarFlux",
+    "DiskDet.PoleNormalize",
+    "DiskDet.PositiveScalar",
+    "DiskDet.ProbeExample",
+    "DiskDet.ProjectionLimit",
+    "DiskDet.QuarterTurn",
+    "DiskDet.QuarticPairBarrier",
+    "DiskDet.QuarticTimeComparison",
+    "DiskDet.Quenched",
+    "DiskDet.RadialAction",
+    "DiskDet.RadialAlignment",
+    "DiskDet.RadialBiasLaw",
+    "DiskDet.RadialBiasRecord",
+    "DiskDet.RadialCircleChaos",
+    "DiskDet.RadialCriterion",
+    "DiskDet.RadialDimension",
+    "DiskDet.RadialExpectation",
+    "DiskDet.RadialExtraction",
+    "DiskDet.RadialIdentification",
+    "DiskDet.RadialInProbability",
+    "DiskDet.RadialInsertionBound",
+    "DiskDet.RadialKernelVector",
+    "DiskDet.RadialLaw",
+    "DiskDet.RadialMeanCauchy",
+    "DiskDet.RadialMeasureLimit",
+    "DiskDet.RadialNoise",
+    "DiskDet.RadialRecord",
+    "DiskDet.RadialRecovery",
+    "DiskDet.RadialSecondMoment",
+    "DiskDet.RadialTestLoss",
+    "DiskDet.RadialVersion",
+    "DiskDet.RadialVersionChoice",
+    "DiskDet.RadialWeighting",
+    "DiskDet.RadiusFamilyCompact",
+    "DiskDet.RayVariation",
+    "DiskDet.Readout",
+    "DiskDet.RealCorrelation",
+    "DiskDet.RealLoss",
+    "DiskDet.RealRadius",
+    "DiskDet.RealRadiusCauchy",
+    "DiskDet.RealRadiusKernel",
+    "DiskDet.RealTesting",
+    "DiskDet.RealTruncation",
+    "DiskDet.RechartLimit",
+    "DiskDet.RecordCosh",
+    "DiskDet.RecordTight",
+    "DiskDet.RecoveredModes",
+    "DiskDet.RecoverySubcriticalCircle",
+    "DiskDet.RelativeHeat",
+    "DiskDet.Reproducing",
+    "DiskDet.ResolventDensity",
+    "DiskDet.ResolventDisk",
+    "DiskDet.RestoreBulk",
+    "DiskDet.RetainedBound",
+    "DiskDet.RetainedCluster",
+    "DiskDet.RetainedCorrection",
+    "DiskDet.RetainedDensity",
+    "DiskDet.RetainedDisk",
+    "DiskDet.RetainedExceptional",
+    "DiskDet.RetainedGaussian",
+    "DiskDet.RetainedGraph",
+    "DiskDet.RetainedLaw",
+    "DiskDet.RetainedLength",
+    "DiskDet.RetainedPush",
+    "DiskDet.RetainedRadial",
+    "DiskDet.RetainedSource",
+    "DiskDet.RetainedSupport",
+    "DiskDet.RetainedTight",
+    "DiskDet.RetainedTurn",
+    "DiskDet.RootPotential",
+    "DiskDet.Rotation",
+    "DiskDet.RotationJensen",
+    "DiskDet.RowKernelPair",
+    "DiskDet.SemicircleAgreement",
+    "DiskDet.SemicircleArclength",
+    "DiskDet.SemicircleBand",
+    "DiskDet.SemicircleBarrier",
+    "DiskDet.SemicircleBiasedSplit",
+    "DiskDet.SemicircleBoundary",
+    "DiskDet.SemicircleBulk",
+    "DiskDet.SemicircleBulkWick",
+    "DiskDet.SemicircleCharge",
+    "DiskDet.SemicircleChart",
+    "DiskDet.SemicircleComparison",
+    "DiskDet.SemicircleConservation",
+    "DiskDet.SemicircleCovariance",
+    "DiskDet.SemicircleCrossFatou",
+    "DiskDet.SemicircleCrossLimit",
+    "DiskDet.SemicircleCrossShift",
+    "DiskDet.SemicircleDecay",
+    "DiskDet.SemicircleDiagonal",
+    "DiskDet.SemicircleDiameter",
+    "DiskDet.SemicircleDirichlet",
+    "DiskDet.SemicircleDisintegrate",
+    "DiskDet.SemicircleDrift",
+    "DiskDet.SemicircleEnergy",
+    "DiskDet.SemicircleEnsemble",
+    "DiskDet.SemicircleExtract",
+    "DiskDet.SemicircleFieldBias",
+    "DiskDet.SemicircleFirstChaos",
+    "DiskDet.SemicircleFull",
+    "DiskDet.SemicircleFullEnergy",
+    "DiskDet.SemicircleFunctional",
+    "DiskDet.SemicircleGaussian",
+    "DiskDet.SemicircleGlobal",
+    "DiskDet.SemicircleHarmonic",
+    "DiskDet.SemicircleIdentification",
+    "DiskDet.SemicircleInsert",
+    "DiskDet.SemicircleIntensity",
+    "DiskDet.SemicircleJump",
+    "DiskDet.SemicircleLebesgue",
+    "DiskDet.SemicircleLength",
+    "DiskDet.SemicircleLineTest",
+    "DiskDet.SemicircleMajorant",
+    "DiskDet.SemicircleMarks",
+    "DiskDet.SemicircleMass",
+    "DiskDet.SemicircleMeanCauchy",
+    "DiskDet.SemicircleMeasurable",
+    "DiskDet.SemicircleMixed",
+    "DiskDet.SemicircleMomentLimit",
+    "DiskDet.SemicircleNormalized",
+    "DiskDet.SemicirclePassLimit",
+    "DiskDet.SemicirclePathIntegral",
+    "DiskDet.SemicirclePerimeterIntegral",
+    "DiskDet.SemicirclePinAverage",
+    "DiskDet.SemicirclePinBoundary",
+    "DiskDet.SemicirclePinContinuity",
+    "DiskDet.SemicirclePinCorrection",
+    "DiskDet.SemicirclePinDefect",
+    "DiskDet.SemicirclePinDirichlet",
+    "DiskDet.SemicirclePinHarmonic",
+    "DiskDet.SemicirclePinKernel",
+    "DiskDet.SemicirclePinLaw",
+    "DiskDet.SemicirclePinSeries",
+    "DiskDet.SemicircleProbe",
+    "DiskDet.SemicircleProducts",
+    "DiskDet.SemicircleProjection",
+    "DiskDet.SemicircleRayShift",
+    "DiskDet.SemicircleRecover",
+    "DiskDet.SemicircleRegularity",
+    "DiskDet.SemicircleRemove",
+    "DiskDet.SemicircleRetained",
+    "DiskDet.SemicircleRetainedGap",
+    "DiskDet.SemicircleRetainedMass",
+    "DiskDet.SemicircleRooting",
+    "DiskDet.SemicircleSamples",
+    "DiskDet.SemicircleSampling",
+    "DiskDet.SemicircleShell",
+    "DiskDet.SemicircleShift",
+    "DiskDet.SemicircleStrip",
+    "DiskDet.SemicircleSubcritical",
+    "DiskDet.SemicircleSubcriticalIdentity",
+    "DiskDet.SemicircleTail",
+    "DiskDet.SemicircleTestLimit",
+    "DiskDet.SemicircleTraceEnergy",
+    "DiskDet.SemicircleTransport",
+    "DiskDet.SemicircleUnequal",
+    "DiskDet.SemicircleWeak",
+    "DiskDet.SemicircleWeylRead",
+    "DiskDet.SemicircleZoom",
+    "DiskDet.SequenceLaw",
+    "DiskDet.SequenceSeparation",
+    "DiskDet.Series",
+    "DiskDet.SeriesReadback",
+    "DiskDet.SeriesShift",
+    "DiskDet.ShiftExtension",
+    "DiskDet.Singularity",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevBound",
+    "DiskDet.SobolevDisk",
+    "DiskDet.SobolevInjection",
+    "DiskDet.SobolevPotential",
+    "DiskDet.SobolevProbes",
+    "DiskDet.SobolevRecovery",
+    "DiskDet.SpectralAnalytic",
+    "DiskDet.SpectralAnomaly",
+    "DiskDet.SpectralCount",
+    "DiskDet.SpectralCutoff",
+    "DiskDet.SpectralDisk",
+    "DiskDet.SpectralExpansion",
+    "DiskDet.SpectralFamily",
+    "DiskDet.SpectralHeat",
+    "DiskDet.SpectralIndependence",
+    "DiskDet.SpectralJensen",
+    "DiskDet.SpectralNormalization",
+    "DiskDet.SpectralPowers",
+    "DiskDet.SpectralRayleigh",
+    "DiskDet.SpectralRetained",
+    "DiskDet.SpectralScale",
+    "DiskDet.SpectralSubspace",
+    "DiskDet.SpectralTangent",
+    "DiskDet.SpectralThreePoint",
+    "DiskDet.SpectralTrace",
+    "DiskDet.SpectralWindow",
+    "DiskDet.SquareRootRate",
+    "DiskDet.StarArc",
+    "DiskDet.StarBound",
+    "DiskDet.StarFatou",
+    "DiskDet.StarGaussian",
+    "DiskDet.StarIntegral",
+    "DiskDet.StarKernel",
+    "DiskDet.StarMoment",
+    "DiskDet.StarProduct",
+    "DiskDet.StarSoft",
+    "DiskDet.StarUniform",
+    "DiskDet.StripAdjustedLength",
+    "DiskDet.StripAnchor",
+    "DiskDet.StripApplication",
+    "DiskDet.StripApprox",
+    "DiskDet.StripApproxLine",
+    "DiskDet.StripArcWeight",
+    "DiskDet.StripAssembled",
+    "DiskDet.StripAssembledLaw",
+    "DiskDet.StripBands",
+    "DiskDet.StripBiasLimit",
+    "DiskDet.StripBrownian",
+    "DiskDet.StripBrownianHalves",
+    "DiskDet.StripCayley",
+    "DiskDet.StripCenteredLaw",
+    "DiskDet.StripCentral",
+    "DiskDet.StripChangePin",
+    "DiskDet.StripCircleMoment",
+    "DiskDet.StripCombineMove",
+    "DiskDet.StripCompareLines",
+    "DiskDet.StripComparison",
+    "DiskDet.StripConditionalFuture",
+    "DiskDet.StripConditionedCut",
+    "DiskDet.StripContinuousStay",
+    "DiskDet.StripConvergence",
+    "DiskDet.StripCoordinates",
+    "DiskDet.StripCovariance",
+    "DiskDet.StripCrossingChance",
+    "DiskDet.StripCrossingCost",
+    "DiskDet.StripCrossingLimit",
+    "DiskDet.StripCrossingSum",
+    "DiskDet.StripCrossingTail",
+    "DiskDet.StripCrossingUniform",
+    "DiskDet.StripCutDivision",
+    "DiskDet.StripCutPair",
+    "DiskDet.StripCutTest",
+    "DiskDet.StripCutTime",
+    "DiskDet.StripDiagonal",
+    "DiskDet.StripDiffuse",
+    "DiskDet.StripDilation",
+    "DiskDet.StripDiscrepancy",
+    "DiskDet.StripDisintegration",
+    "DiskDet.StripDiskCorrection",
+    "DiskDet.StripDiskLaw",
+    "DiskDet.StripDiskMean",
+    "DiskDet.StripDiskNormalization",
+    "DiskDet.StripDiskProfile",
+    "DiskDet.StripDiskTransport",
+    "DiskDet.StripDrift",
+    "DiskDet.StripDriftCut",
+    "DiskDet.StripDriftMaximum",
+    "DiskDet.StripDriver",
+    "DiskDet.StripEachHalf",
+    "DiskDet.StripEdges",
+    "DiskDet.StripEntranceLaw",
+    "DiskDet.StripEntranceLimit",
+    "DiskDet.StripEntranceTest",
+    "DiskDet.StripEnvelope",
+    "DiskDet.StripFamilyShift",
+    "DiskDet.StripField",
+    "DiskDet.StripFinite",
+    "DiskDet.StripFirstPassage",
+    "DiskDet.StripFixed",
+    "DiskDet.StripFreeLength",
+    "DiskDet.StripFreezeProfile",
+    "DiskDet.StripFullIndependent",
+    "DiskDet.StripFutureLaw",
+    "DiskDet.StripGaussian",
+    "DiskDet.StripGaussianBlock",
+    "DiskDet.StripGaussianFamily",
+    "DiskDet.StripGaussianSquare",
+    "DiskDet.StripGaussianTime",
+    "DiskDet.StripGreen",
+    "DiskDet.StripGridConvergence",
+    "DiskDet.StripGridFactor",
+    "DiskDet.StripGridLimit",
+    "DiskDet.StripGridPeak",
+    "DiskDet.StripGridProduct",
+    "DiskDet.StripGridRecord",
+    "DiskDet.StripGridResample",
+    "DiskDet.StripGridSides",
+    "DiskDet.StripGridTally",
+    "DiskDet.StripGridTests",
+    "DiskDet.StripGridWeight",
+    "DiskDet.StripHalfBands",
+    "DiskDet.StripHistoryStep",
+    "DiskDet.StripHorizontal",
+    "DiskDet.StripIdentified",
+    "DiskDet.StripIncrements",
+    "DiskDet.StripIndependence",
+    "DiskDet.StripIndependentHalves",
+    "DiskDet.StripInputB",
+    "DiskDet.StripInputC",
+    "DiskDet.StripIntegrability",
+    "DiskDet.StripIntegral",
+    "DiskDet.StripInversion",
+    "DiskDet.StripJacobian",
+    "DiskDet.StripJoint",
+    "DiskDet.StripJointFuture",
+    "DiskDet.StripJointPoles",
+    "DiskDet.StripJointRadial",
+    "DiskDet.StripJointRestart",
+    "DiskDet.StripJointTest",
+    "DiskDet.StripKernels",
+    "DiskDet.StripKilledTransition",
+    "DiskDet.StripLateral",
+    "DiskDet.StripLateralLaw",
+    "DiskDet.StripLevel",
+    "DiskDet.StripLimit",
+    "DiskDet.StripLine",
+    "DiskDet.StripLineChart",
+    "DiskDet.StripLinkedPaths",
+    "DiskDet.StripLocalDual",
+    "DiskDet.StripLocalFunction",
+    "DiskDet.StripMeander",
+    "DiskDet.StripMeanderLaw",
+    "DiskDet.StripMeshControl",
+    "DiskDet.StripMeshCost",
+    "DiskDet.StripMeshLimit",
+    "DiskDet.StripMeshSteps",
+    "DiskDet.StripMeshTail",
+    "DiskDet.StripMirrorCut",
+    "DiskDet.StripMirrorEndpoint",
+    "DiskDet.StripMirrorLaw",
+    "DiskDet.StripMirrorLimit",
+    "DiskDet.StripMirrorSum",
+    "DiskDet.StripMirrorTest",
+    "DiskDet.StripModification",
+    "DiskDet.StripMomentDetermine",
+    "DiskDet.StripMomentDriver",
+    "DiskDet.StripMomentPeel",
+    "DiskDet.StripMomentRecursion",
+    "DiskDet.StripMomentShift",
+    "DiskDet.StripMomentTests",
+    "DiskDet.StripMoveBand",
+    "DiskDet.StripMoveBounds",
+    "DiskDet.StripMoveCritical",
+    "DiskDet.StripMoveDensity",
+    "DiskDet.StripMoveField",
+    "DiskDet.StripMoveWindow",
+    "DiskDet.StripMovingAction",
+    "DiskDet.StripMovingAllMass",
+    "DiskDet.StripMovingBalance",
+    "DiskDet.StripMovingBand",
+    "DiskDet.StripMovingBulk",
+    "DiskDet.StripMovingCancel",
+    "DiskDet.StripMovingCharge",
+    "DiskDet.StripMovingChart",
+    "DiskDet.StripMovingCircle",
+    "DiskDet.StripMovingDecode",
+    "DiskDet.StripMovingDecoded",
+    "DiskDet.StripMovingDensity",
+    "DiskDet.StripMovingDiffuse",
+    "DiskDet.StripMovingEndpoint",
+    "DiskDet.StripMovingEnds",
+    "DiskDet.StripMovingExistence",
+    "DiskDet.StripMovingField",
+    "DiskDet.StripMovingFixedTriple",
+    "DiskDet.StripMovingForm",
+    "DiskDet.StripMovingFresh",
+    "DiskDet.StripMovingGeometry",
+    "DiskDet.StripMovingGlobal",
+    "DiskDet.StripMovingHarmonic",
+    "DiskDet.StripMovingHeight",
+    "DiskDet.StripMovingIdentification",
+    "DiskDet.StripMovingIntegral",
+    "DiskDet.StripMovingLaw",
+    "DiskDet.StripMovingLengthBase",
+    "DiskDet.StripMovingLimit",
+    "DiskDet.StripMovingMarkedEmbedding",
+    "DiskDet.StripMovingMarkedLaw",
+    "DiskDet.StripMovingMean",
+    "DiskDet.StripMovingMeasure",
+    "DiskDet.StripMovingMultiplier",
+    "DiskDet.StripMovingNormalization",
+    "DiskDet.StripMovingOrbit",
+    "DiskDet.StripMovingOrdinary",
+    "DiskDet.StripMovingPair",
+    "DiskDet.StripMovingPairReader",
+    "DiskDet.StripMovingPath",
+    "DiskDet.StripMovingPlaced",
+    "DiskDet.StripMovingPlacedField",
+    "DiskDet.StripMovingProbe",
+    "DiskDet.StripMovingRecordScale",
+    "DiskDet.StripMovingSample",
+    "DiskDet.StripMovingScale",
+    "DiskDet.StripMovingScore",
+    "DiskDet.StripMovingSize",
+    "DiskDet.StripMovingSplit",
+    "DiskDet.StripMovingStable",
+    "DiskDet.StripMovingSupercritical",
+    "DiskDet.StripMovingSupport",
+    "DiskDet.StripMovingSupportLaw",
+    "DiskDet.StripMovingTargetBand",
+    "DiskDet.StripMovingTargetLaw",
+    "DiskDet.StripMovingTargetTest",
+    "DiskDet.StripMovingThirdMark",
+    "DiskDet.StripMovingTrace",
+    "DiskDet.StripMovingTwoPoles",
+    "DiskDet.StripMovingUnit",
+    "DiskDet.StripMovingValid",
+    "DiskDet.StripMovingWindow",
+    "DiskDet.StripMovingWindowTest",
+    "DiskDet.StripMovingWindows",
+    "DiskDet.StripNormHalves",
+    "DiskDet.StripNormSymmetry",
+    "DiskDet.StripObservableStep",
+    "DiskDet.StripOrbit",
+    "DiskDet.StripOriginal",
+    "DiskDet.StripOriginalAmbient",
+    "DiskDet.StripOriginalBands",
+    "DiskDet.StripOriginalChart",
+    "DiskDet.StripOriginalDisk",
+    "DiskDet.StripOriginalGlue",
+    "DiskDet.StripOriginalLaw",
+    "DiskDet.StripOriginalRecipe",
+    "DiskDet.StripOriginalVersions",
+    "DiskDet.StripOscillation",
+    "DiskDet.StripOvershoot",
+    "DiskDet.StripPassage",
+    "DiskDet.StripPathBound",
+    "DiskDet.StripPeakAll",
+    "DiskDet.StripPeakBias",
+    "DiskDet.StripPeakIndependent",
+    "DiskDet.StripPeakMass",
+    "DiskDet.StripPeakMirror",
+    "DiskDet.StripPeakReflect",
+    "DiskDet.StripPeakStamp",
+    "DiskDet.StripPeakSymmetry",
+    "DiskDet.StripPeakTime",
+    "DiskDet.StripPeakWindow",
+    "DiskDet.StripPinCost",
+    "DiskDet.StripPinError",
+    "DiskDet.StripPinObservation",
+    "DiskDet.StripPinReadback",
+    "DiskDet.StripPinnedLength",
+    "DiskDet.StripPinnedMoment",
+    "DiskDet.StripPinnedRead",
+    "DiskDet.StripPinning",
+    "DiskDet.StripPoleDisintegration",
+    "DiskDet.StripPoleLength",
+    "DiskDet.StripPrefixTilt",
+    "DiskDet.StripProbability",
+    "DiskDet.StripProbeAlgebra",
+    "DiskDet.StripProbeImage",
+    "DiskDet.StripProbeIntegral",
+    "DiskDet.StripProbeStep",
+    "DiskDet.StripProfile",
+    "DiskDet.StripProjectedLimit",
+    "DiskDet.StripProjection",
+    "DiskDet.StripRadial",
+    "DiskDet.StripRadialCriterion",
+    "DiskDet.StripRadialLaw",
+    "DiskDet.StripRadialPalm",
+    "DiskDet.StripRadialQuotient",
+    "DiskDet.StripRadialStationary",
+    "DiskDet.StripRadialSupport",
+    "DiskDet.StripRamp",
+    "DiskDet.StripRationalCut",
+    "DiskDet.StripRearrange",
+    "DiskDet.StripReattach",
+    "DiskDet.StripRebuildField",
+    "DiskDet.StripRebuildLength",
+    "DiskDet.StripRebuildNorm",
+    "DiskDet.StripRecenter",
+    "DiskDet.StripRecut",
+    "DiskDet.StripReflection",
+    "DiskDet.StripRegion",
+    "DiskDet.StripRegular",
+    "DiskDet.StripRemoval",
+    "DiskDet.StripRescale",
+    "DiskDet.StripReserve",
+    "DiskDet.StripResidual",
+    "DiskDet.StripRestore",
+    "DiskDet.StripRestriction",
+    "DiskDet.StripSampling",
+    "DiskDet.StripScalarKernel",
+    "DiskDet.StripScalarStep",
+    "DiskDet.StripScale",
+    "DiskDet.StripScaleTime",
+    "DiskDet.StripSegmentCost",
+    "DiskDet.StripSegmentCover",
+    "DiskDet.StripSeries",
+    "DiskDet.StripStayCut",
+    "DiskDet.StripStayExpectation",
+    "DiskDet.StripSublinear",
+    "DiskDet.StripSupport",
+    "DiskDet.StripSurvivalKernel",
+    "DiskDet.StripSurvivalRate",
+    "DiskDet.StripSurvivalSides",
+    "DiskDet.StripTie",
+    "DiskDet.StripTiltDirection",
+    "DiskDet.StripTiltEvent",
+    "DiskDet.StripTiltFactor",
+    "DiskDet.StripTiltLimit",
+    "DiskDet.StripTiltMove",
+    "DiskDet.StripTiltPath",
+    "DiskDet.StripTiltSum",
+    "DiskDet.StripTiltTransport",
+    "DiskDet.StripTiltWindow",
+    "DiskDet.StripTimes",
+    "DiskDet.StripTrace",
+    "DiskDet.StripTransfer",
+    "DiskDet.StripTruncation",
+    "DiskDet.StripTwoPoles",
+    "DiskDet.StripUniqueMaximum",
+    "DiskDet.StripWeakUniform",
+    "DiskDet.StripWeightedStay",
+    "DiskDet.StripWindowCoupling",
+    "DiskDet.StripWindowLaw",
+    "DiskDet.StripWindowLimit",
+    "DiskDet.StripWindows",
+    "DiskDet.SubcriticalBias",
+    "DiskDet.SubcriticalCircle",
+    "DiskDet.SubcriticalRecovery",
+    "DiskDet.SubcriticalTranslation",
+    "DiskDet.SupercriticalChart",
+    "DiskDet.SupercriticalMarks",
+    "DiskDet.TailTransfer",
+    "DiskDet.TailTransform",
+    "DiskDet.TestDiagonal",
+    "DiskDet.TestedMultiplier",
+    "DiskDet.ThickCarrier",
+    "DiskDet.ThickDimension",
+    "DiskDet.ThickGaussian",
+    "DiskDet.ThickGrid",
+    "DiskDet.ThickMass",
+    "DiskDet.ThickSums",
+    "DiskDet.ThreeDistances",
+    "DiskDet.ThreePointCoupling",
+    "DiskDet.ThreePointEnsemble",
+    "DiskDet.ThreePointIdentification",
+    "DiskDet.ThreePointObservation",
+    "DiskDet.ThreePointReadout",
+    "DiskDet.ThreePointSample",
+    "DiskDet.ThreePointWeight",
+    "DiskDet.TightCompactness",
+    "DiskDet.TightEmbedding",
+    "DiskDet.TorusCharacter",
+    "DiskDet.TorusTrace",
+    "DiskDet.TraceCriterion",
+    "DiskDet.TraceDerivative",
+    "DiskDet.TraceMeasurability",
+    "DiskDet.TracePolynomial",
+    "DiskDet.TraceRatio",
+    "DiskDet.TranslationCritical",
+    "DiskDet.TranslationDensity",
+    "DiskDet.TranslationPassage",
+    "DiskDet.TranslationTail",
+    "DiskDet.TransportZeta",
+    "DiskDet.TrimPotential",
+    "DiskDet.TrimProbability",
+    "DiskDet.TwoCharge",
+    "DiskDet.UniformEmbedding",
+    "DiskDet.UniformEmbeddingLift",
+    "DiskDet.UniformEmbeddingTheorem",
+    "DiskDet.UniformExpansion",
+    "DiskDet.UniformHarmonic",
+    "DiskDet.UniformHeat",
+    "DiskDet.UniformProjection",
+    "DiskDet.UniformSpectrum",
+    "DiskDet.UnmodifiedBoundary",
+    "DiskDet.Unrestricted",
+    "DiskDet.UpperApprox",
+    "DiskDet.UpperBasis",
+    "DiskDet.UpperCayley",
+    "DiskDet.UpperCurl",
+    "DiskDet.UpperEnergy",
+    "DiskDet.UpperGaussian",
+    "DiskDet.UpperLiouville",
+    "DiskDet.UpperModes",
+    "DiskDet.UpperPinning",
+    "DiskDet.UpperPullback",
+    "DiskDet.UpperSeries",
+    "DiskDet.UpperTests",
+    "DiskDet.VariationMatrix",
+    "DiskDet.VaryingProjection",
+    "DiskDet.WallChangeLipschitz",
+    "DiskDet.WaveBessel",
+    "DiskDet.WeakCurl",
+    "DiskDet.WeakGradient",
+    "DiskDet.WeakQuotient",
+    "DiskDet.WeakRiesz",
+    "DiskDet.WeakTight",
+    "DiskDet.WeylAction",
+    "DiskDet.WeylDivisor",
+    "DiskDet.WeylGluing",
+    "DiskDet.WeylJoint",
+    "DiskDet.WeylMeasurable",
+    "DiskDet.WirtingerTest",
+    "DiskDet.ZeroTrace",
+    "DiskDet.ZetaContinuation",
+    "DiskDet.ZetaDerivative",
+    "DiskDet.ZetaIdentity",
+    "DiskDet.ZetaNumerator"
+  ],
+  "DiskDet.ArcBound": [
+    "DiskDet.CircleBase"
+  ],
+  "DiskDet.AutomorphismDimension": [
+    "DiskDet.CarrierMeasurability",
+    "DiskDet.ConformalInvariance",
+    "DiskDet.RetainedDisk"
+  ],
+  "DiskDet.AveragedHeat": [
+    "DiskDet.UniformSpectrum"
+  ],
+  "DiskDet.AveragedRemainder": [
+    "DiskDet.MellinAverage",
+    "DiskDet.TraceMeasurability",
+    "DiskDet.ZetaContinuation"
+  ],
+  "DiskDet.BarrierCauchy": [
+    "DiskDet.BarrierIntegral"
+  ],
+  "DiskDet.BarrierCorrelation": [
+    "DiskDet.BarrierRooting"
+  ],
+  "DiskDet.BarrierDrift": [
+    "DiskDet.DoubleInsertion"
+  ],
+  "DiskDet.BarrierIntegral": [
+    "DiskDet.BarrierTesting"
+  ],
+  "DiskDet.BarrierKernel": [
+    "DiskDet.BarrierScale"
+  ],
+  "DiskDet.BarrierMajorant": [
+    "DiskDet.SeriesShift"
+  ],
+  "DiskDet.BarrierMass": [
+    "DiskDet.BarrierSecond"
+  ],
+  "DiskDet.BarrierMoments": [
+    "DiskDet.BarrierScale"
+  ],
+  "DiskDet.BarrierObstruction": [
+    "DiskDet.BarrierPoint"
+  ],
+  "DiskDet.BarrierPairs": [
+    "DiskDet.ArcBound",
+    "DiskDet.BarrierSums"
+  ],
+  "DiskDet.BarrierPaths": [
+    "DiskDet.SeriesShift"
+  ],
+  "DiskDet.BarrierPoint": [
+    "DiskDet.BarrierPairs"
+  ],
+  "DiskDet.BarrierRooting": [
+    "DiskDet.BarrierStability"
+  ],
+  "DiskDet.BarrierScale": [
+    "DiskDet.CircleBase",
+    "DiskDet.FourierProduct"
+  ],
+  "DiskDet.BarrierSecond": [
+    "DiskDet.BarrierObstruction"
+  ],
+  "DiskDet.BarrierStability": [
+    "DiskDet.BarrierDrift",
+    "DiskDet.BarrierPaths"
+  ],
+  "DiskDet.BarrierSums": [
+    "DiskDet.BarrierTruncation"
+  ],
+  "DiskDet.BarrierSupport": [
+    "DiskDet.BarrierMass",
+    "DiskDet.FourierCriterion"
+  ],
+  "DiskDet.BarrierTesting": [
+    "DiskDet.BarrierCorrelation",
+    "DiskDet.BarrierMajorant"
+  ],
+  "DiskDet.BarrierTruncation": [
+    "DiskDet.BarrierKernel",
+    "DiskDet.BarrierMoments"
+  ],
+  "DiskDet.BasisEnergy": [],
+  "DiskDet.BlockSeparation": [
+    "DiskDet.GaussianIncrement"
+  ],
+  "DiskDet.Boundary": [
+    "DiskDet.Gaussian"
+  ],
+  "DiskDet.BoundaryAction": [
+    "DiskDet.RadialRecovery"
+  ],
+  "DiskDet.BoundaryAverage": [
+    "DiskDet.DiskAnomaly",
+    "DiskDet.DiskFlux",
+    "DiskDet.SobolevPotential"
+  ],
+  "DiskDet.BoundaryBorel": [
+    "DiskDet.TranslationTail"
+  ],
+  "DiskDet.BulkLimit": [
+    "DiskDet.DiskFields",
+    "DiskDet.FullFieldProjection"
+  ],
+  "DiskDet.CameronMartin": [
+    "DiskDet.Loops",
+    "DiskDet.SequenceLaw",
+    "DiskDet.ShiftExtension"
+  ],
+  "DiskDet.CarrierMeasurability": [
+    "DiskDet.Boundary",
+    "DiskDet.PerimeterDimension",
+    "DiskDet.PerimeterSampling"
+  ],
+  "DiskDet.CayleyKernel": [
+    "DiskDet.MobiusChart"
+  ],
+  "DiskDet.CenteredChar": [
+    "DiskDet.FreeField",
+    "DiskDet.FullFieldGaussian"
+  ],
+  "DiskDet.CenteredCluster": [
+    "DiskDet.JointCluster",
+    "DiskDet.RestoreBulk",
+    "DiskDet.RetainedRadial"
+  ],
+  "DiskDet.CenteredField": [
+    "DiskDet.Boundary",
+    "DiskDet.Quenched",
+    "DiskDet.TwoCharge"
+  ],
+  "DiskDet.CenteredTranslation": [
+    "DiskDet.PalmRestoredLaw",
+    "DiskDet.ThreePointIdentification",
+    "DiskDet.ThreePointWeight"
+  ],
+  "DiskDet.ChangingBoundary": [
+    "DiskDet.DiskRemainder",
+    "DiskDet.ModeChangeDensity"
+  ],
+  "DiskDet.ChaosGap": [
+    "DiskDet.EnergyJensen",
+    "DiskDet.TrimProbability"
+  ],
+  "DiskDet.ChaosSmallMass": [
+    "DiskDet.ChaosGap",
+    "DiskDet.FrostmanCompact"
+  ],
+  "DiskDet.ChartBulk": [
+    "DiskDet.BasisEnergy",
+    "DiskDet.CenteredChar",
+    "DiskDet.ChartDual"
+  ],
+  "DiskDet.ChartDual": [
+    "DiskDet.DiskMultiplier",
+    "DiskDet.FreeField"
+  ],
+  "DiskDet.ChartDualTransport": [
+    "DiskDet.DiskChartGroup",
+    "DiskDet.LocalDual"
+  ],
+  "DiskDet.ChartEnergy": [
+    "DiskDet.ChartTests"
+  ],
+  "DiskDet.ChartFromLengths": [
+    "DiskDet.LocalLimit"
+  ],
+  "DiskDet.ChartGaussian": [
+    "DiskDet.ChartDual",
+    "DiskDet.HalfPlane"
+  ],
+  "DiskDet.ChartGroup": [
+    "DiskDet.BoundaryAction",
+    "DiskDet.DiskSchwarz"
+  ],
+  "DiskDet.ChartHarmonic": [
+    "DiskDet.ChartTilt"
+  ],
+  "DiskDet.ChartIdentification": [
+    "DiskDet.MarkedRadialTranslation"
+  ],
+  "DiskDet.ChartInvariance": [
+    "DiskDet.ChartScale",
+    "DiskDet.ChartWeyl"
+  ],
+  "DiskDet.ChartLimit": [],
+  "DiskDet.ChartScale": [
+    "DiskDet.ChartBulk"
+  ],
+  "DiskDet.ChartTests": [
+    "DiskDet.DiskAutomorphism"
+  ],
+  "DiskDet.ChartTilt": [
+    "DiskDet.ChartGaussian",
+    "DiskDet.CountableObservations",
+    "DiskDet.EnergyKernel"
+  ],
+  "DiskDet.ChartTopology": [
+    "DiskDet.WeylAction"
+  ],
+  "DiskDet.ChartWeyl": [
+    "DiskDet.ChartHarmonic"
+  ],
+  "DiskDet.CircleAtomless": [
+    "DiskDet.CircleDefect"
+  ],
+  "DiskDet.CircleBase": [
+    "DiskDet.FourierSupport"
+  ],
+  "DiskDet.CircleDefect": [
+    "DiskDet.SubcriticalCircle"
+  ],
+  "DiskDet.CircleDimension": [
+    "DiskDet.FrostmanDimension",
+    "DiskDet.ThickDimension"
+  ],
+  "DiskDet.CircleProcessLaw": [
+    "DiskDet.CircleSupport",
+    "DiskDet.DiskChartGroup",
+    "DiskDet.FullDiskEmbedding"
+  ],
+  "DiskDet.CircleShift": [
+    "DiskDet.InsertedBias"
+  ],
+  "DiskDet.CircleShiftLimit": [
+    "DiskDet.CircleShift"
+  ],
+  "DiskDet.CircleSupport": [
+    "DiskDet.ChartLimit",
+    "DiskDet.UniformEmbedding"
+  ],
+  "DiskDet.CircleTrace": [
+    "DiskDet.WeakQuotient"
+  ],
+  "DiskDet.ClusterWeighting": [
+    "DiskDet.CriticalSubsequence",
+    "DiskDet.RadialWeighting"
+  ],
+  "DiskDet.CompactEigenvector": [
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection",
+    "DiskDet.SpectralRayleigh"
+  ],
+  "DiskDet.CompactEnergy": [
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.CompactProbability": [
+    "DiskDet.BoundaryBorel",
+    "DiskDet.CompactRiesz"
+  ],
+  "DiskDet.CompactRiesz": [
+    "DiskDet.WeakRiesz"
+  ],
+  "DiskDet.CompactSpectrum": [
+    "DiskDet.CompactEigenvector",
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.ComplexVariation": [
+    "DiskDet.FullMellin",
+    "DiskDet.TransportZeta"
+  ],
+  "DiskDet.ConditionalRim": [
+    "DiskDet.ModeFiltration"
+  ],
+  "DiskDet.ConditionalTail": [
+    "DiskDet.HarmonicParseval"
+  ],
+  "DiskDet.ConformalInvariance": [
+    "DiskDet.ChartInvariance",
+    "DiskDet.DiskSchwarz"
+  ],
+  "DiskDet.ConformalKernel": [
+    "DiskDet.HarmonicKernel"
+  ],
+  "DiskDet.ConformalMass": [
+    "DiskDet.CompactEnergy",
+    "DiskDet.DiskMultiplier",
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.CorrectionLimit": [
+    "DiskDet.ModeChangeDensity",
+    "DiskDet.ModeChangeParameters"
+  ],
+  "DiskDet.CountableCube": [
+    "DiskDet.BoundaryBorel"
+  ],
+  "DiskDet.CountableObservations": [],
+  "DiskDet.CriticalLength": [],
+  "DiskDet.CriticalLocalization": [
+    "DiskDet.CriticalLength",
+    "DiskDet.LocalDual",
+    "DiskDet.PerimeterMarking",
+    "DiskDet.UniformEmbeddingTheorem"
+  ],
+  "DiskDet.CriticalReadout": [
+    "DiskDet.BulkLimit",
+    "DiskDet.ChartLimit"
+  ],
+  "DiskDet.CriticalRescaling": [
+    "DiskDet.CriticalLocalization"
+  ],
+  "DiskDet.CriticalSemicircle": [
+    "DiskDet.PalmTrioLink",
+    "DiskDet.RadialIdentification"
+  ],
+  "DiskDet.CriticalSplit": [
+    "DiskDet.CriticalReadout",
+    "DiskDet.DiskPerimeter"
+  ],
+  "DiskDet.CriticalSubsequence": [
+    "DiskDet.RecordTight"
+  ],
+  "DiskDet.CrossRadial": [
+    "DiskDet.ForecastLaw",
+    "DiskDet.ForecastMap"
+  ],
+  "DiskDet.CurlFree": [
+    "DiskDet.WeakGradient"
+  ],
+  "DiskDet.CutoffDerivative": [
+    "DiskDet.RelativeHeat"
+  ],
+  "DiskDet.CutoffVariation": [
+    "DiskDet.ComplexVariation",
+    "DiskDet.MellinInjective",
+    "DiskDet.TailTransform"
+  ],
+  "DiskDet.DeterminantScale": [
+    "DiskDet.SpectralScale",
+    "DiskDet.ZetaDerivative"
+  ],
+  "DiskDet.DiameterExtend": [
+    "DiskDet.DiameterWeakLimit"
+  ],
+  "DiskDet.DiameterGreen": [
+    "DiskDet.DiameterOffset",
+    "DiskDet.SemicircleJump"
+  ],
+  "DiskDet.DiameterLaw": [
+    "DiskDet.DiameterTrace",
+    "DiskDet.DiameterUnique"
+  ],
+  "DiskDet.DiameterLayer": [
+    "DiskDet.DiameterPairing",
+    "DiskDet.DiameterTruncation"
+  ],
+  "DiskDet.DiameterMoments": [
+    "DiskDet.DiameterExtend",
+    "DiskDet.MomentDense"
+  ],
+  "DiskDet.DiameterOffset": [
+    "DiskDet.DiameterRectangle"
+  ],
+  "DiskDet.DiameterPairing": [
+    "DiskDet.DiameterGreen"
+  ],
+  "DiskDet.DiameterRectangle": [
+    "DiskDet.CayleyKernel"
+  ],
+  "DiskDet.DiameterStrip": [
+    "DiskDet.DiameterPairing"
+  ],
+  "DiskDet.DiameterTrace": [
+    "DiskDet.DiameterStrip"
+  ],
+  "DiskDet.DiameterTruncation": [
+    "DiskDet.DiameterRectangle",
+    "DiskDet.SobolevDisk"
+  ],
+  "DiskDet.DiameterUnique": [
+    "DiskDet.DiameterMoments",
+    "DiskDet.SobolevPotential"
+  ],
+  "DiskDet.DiameterWeakLimit": [
+    "DiskDet.DiameterLayer",
+    "DiskDet.NeumannSpace"
+  ],
+  "DiskDet.DirectMassShape": [
+    "DiskDet.WallChangeLipschitz"
+  ],
+  "DiskDet.DirichletEnergy": [
+    "DiskDet.Gaussian"
+  ],
+  "DiskDet.DirichletSpectrum": [
+    "DiskDet.CompactSpectrum",
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection",
+    "DiskDet.SpectralTrace"
+  ],
+  "DiskDet.DirichletZeta": [
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection",
+    "DiskDet.SpectralExpansion",
+    "DiskDet.SpectralJensen",
+    "DiskDet.SpectralPowers"
+  ],
+  "DiskDet.DiskAnomaly": [
+    "DiskDet.DiskFields",
+    "DiskDet.HarmonicEnergy"
+  ],
+  "DiskDet.DiskAnomalyWeighting": [
+    "DiskDet.DirectMassShape",
+    "DiskDet.DiskFactorization"
+  ],
+  "DiskDet.DiskAutomorphism": [
+    "DiskDet.HarmonicTransport",
+    "DiskDet.SobolevDisk"
+  ],
+  "DiskDet.DiskChange": [
+    "DiskDet.DiskData",
+    "DiskDet.ModeAnomaly",
+    "DiskDet.SeriesReadback"
+  ],
+  "DiskDet.DiskChartGroup": [
+    "DiskDet.HalfPlane",
+    "DiskDet.HarmonicTransport",
+    "DiskDet.MobiusChart",
+    "DiskDet.RadialCircleChaos",
+    "DiskDet.UniformEmbedding"
+  ],
+  "DiskDet.DiskCoupling": [
+    "DiskDet.DiskAnomaly",
+    "DiskDet.Rotation",
+    "DiskDet.SobolevRecovery"
+  ],
+  "DiskDet.DiskCriterion": [
+    "DiskDet.DiskMixture"
+  ],
+  "DiskDet.DiskData": [
+    "DiskDet.JointModes",
+    "DiskDet.TranslationDensity"
+  ],
+  "DiskDet.DiskDimension": [
+    "DiskDet.RadialDimension"
+  ],
+  "DiskDet.DiskDivergence": [
+    "DiskDet.DiskAnomaly",
+    "DiskDet.DiskPolarIntegral",
+    "DiskDet.PolarFlux"
+  ],
+  "DiskDet.DiskFactorization": [
+    "DiskDet.DiskAnomaly"
+  ],
+  "DiskDet.DiskFields": [
+    "DiskDet.DiskTorus",
+    "DiskDet.FullFieldSingularity",
+    "DiskDet.SobolevBasis"
+  ],
+  "DiskDet.DiskFlux": [
+    "DiskDet.NeumannSpace"
+  ],
+  "DiskDet.DiskFromCutoffs": [
+    "DiskDet.DiskChange",
+    "DiskDet.ModeCutoffLength",
+    "DiskDet.TranslationPassage"
+  ],
+  "DiskDet.DiskGreen": [
+    "DiskDet.DirichletEnergy",
+    "DiskDet.DiskDivergence"
+  ],
+  "DiskDet.DiskGreenError": [
+    "DiskDet.FaultSplitMass"
+  ],
+  "DiskDet.DiskHaar": [
+    "DiskDet.ChartTopology"
+  ],
+  "DiskDet.DiskInsertionField": [
+    "DiskDet.DiskInsertions",
+    "DiskDet.HarmonicParseval"
+  ],
+  "DiskDet.DiskInsertions": [
+    "DiskDet.DiskFields",
+    "DiskDet.HarmonicEnergy",
+    "DiskDet.ModeChange"
+  ],
+  "DiskDet.DiskMixture": [
+    "DiskDet.DiskOrbit",
+    "DiskDet.DiskPerimeter",
+    "DiskDet.LocalDual"
+  ],
+  "DiskDet.DiskMultiplier": [
+    "DiskDet.ChartEnergy"
+  ],
+  "DiskDet.DiskOrbit": [
+    "DiskDet.DiskHaar",
+    "DiskDet.WeylMeasurable"
+  ],
+  "DiskDet.DiskPerimeter": [
+    "DiskDet.DiskCoupling",
+    "DiskDet.ModeChangeParameters"
+  ],
+  "DiskDet.DiskPolarIntegral": [
+    "DiskDet.DiskFlux"
+  ],
+  "DiskDet.DiskRemainder": [
+    "DiskDet.ModeChangeTail",
+    "DiskDet.ProjectionLimit",
+    "DiskDet.SequenceLaw"
+  ],
+  "DiskDet.DiskSchwarz": [
+    "DiskDet.DiskAutomorphism"
+  ],
+  "DiskDet.DiskSupport": [
+    "DiskDet.NeumannBasis"
+  ],
+  "DiskDet.DiskTorus": [
+    "DiskDet.SobolevBound",
+    "DiskDet.TorusCharacter",
+    "DiskDet.TorusTrace"
+  ],
+  "DiskDet.DomainComparison": [
+    "DiskDet.SpectralCutoff"
+  ],
+  "DiskDet.DoubleInsertion": [
+    "DiskDet.SeriesShift"
+  ],
+  "DiskDet.EndpointForecast": [
+    "DiskDet.ForecastRecord",
+    "DiskDet.RetainedCluster",
+    "DiskDet.SpectralNormalization"
+  ],
+  "DiskDet.EndpointHarmonicReadout": [
+    "DiskDet.SpectralFamily"
+  ],
+  "DiskDet.EndpointLimits": [
+    "DiskDet.FamilyRecovery",
+    "DiskDet.GeneralForecast"
+  ],
+  "DiskDet.EnergyJensen": [
+    "DiskDet.HeadEnergy",
+    "DiskDet.TrimPotential"
+  ],
+  "DiskDet.EnergyKernel": [
+    "DiskDet.WeakQuotient"
+  ],
+  "DiskDet.ExpansionMap": [
+    "DiskDet.NeumannBasis"
+  ],
+  "DiskDet.FamilyIdentification": [
+    "DiskDet.SpectralFamily"
+  ],
+  "DiskDet.FamilyModeReadout": [
+    "DiskDet.EndpointHarmonicReadout",
+    "DiskDet.SpectralFamily"
+  ],
+  "DiskDet.FamilyRecovery": [
+    "DiskDet.EndpointForecast",
+    "DiskDet.FamilyModeReadout"
+  ],
+  "DiskDet.FaultSplitMass": [
+    "DiskDet.RadiusFamilyCompact"
+  ],
+  "DiskDet.FieldRecovery": [
+    "DiskDet.Quenched"
+  ],
+  "DiskDet.FixedBoundary": [
+    "DiskDet.CenteredField"
+  ],
+  "DiskDet.FlatFromPath": [
+    "DiskDet.SpectralDisk",
+    "DiskDet.WeylGluing"
+  ],
+  "DiskDet.FluxRayIdentity": [
+    "DiskDet.PairCorrectionAsymptotic"
+  ],
+  "DiskDet.ForecastLaw": [
+    "DiskDet.ForecastTarget"
+  ],
+  "DiskDet.ForecastLimit": [
+    "DiskDet.ForecastTarget",
+    "DiskDet.TailTransfer"
+  ],
+  "DiskDet.ForecastMap": [
+    "DiskDet.ForecastLimit"
+  ],
+  "DiskDet.ForecastRecord": [
+    "DiskDet.RetainedSource"
+  ],
+  "DiskDet.ForecastTarget": [
+    "DiskDet.ConditionalRim",
+    "DiskDet.MatchedBlocks"
+  ],
+  "DiskDet.FourierCriterion": [
+    "DiskDet.CircleBase",
+    "DiskDet.DiskCriterion"
+  ],
+  "DiskDet.FourierIBP": [],
+  "DiskDet.FourierProduct": [
+    "DiskDet.FourierWeights"
+  ],
+  "DiskDet.FourierRadial": [
+    "DiskDet.RadialNoise"
+  ],
+  "DiskDet.FourierSupport": [
+    "DiskDet.FourierTail",
+    "DiskDet.OpenTests"
+  ],
+  "DiskDet.FourierTail": [
+    "DiskDet.HarmonicRotations"
+  ],
+  "DiskDet.FourierTrace": [
+    "DiskDet.DomainComparison"
+  ],
+  "DiskDet.FourierWeights": [
+    "DiskDet.ChartTopology",
+    "DiskDet.CircleSupport",
+    "DiskDet.FourierRadial"
+  ],
+  "DiskDet.FreeField": [
+    "DiskDet.DiskFields",
+    "DiskDet.HarmonicCovariance",
+    "DiskDet.SobolevRecovery"
+  ],
+  "DiskDet.FrequencyCount": [
+    "DiskDet.SpectralPowers"
+  ],
+  "DiskDet.FrostmanArcs": [
+    "DiskDet.FrostmanPrice"
+  ],
+  "DiskDet.FrostmanCompact": [
+    "DiskDet.CircleAtomless"
+  ],
+  "DiskDet.FrostmanCost": [
+    "DiskDet.FrostmanPrice"
+  ],
+  "DiskDet.FrostmanDiameter": [
+    "DiskDet.FrostmanCompact",
+    "DiskDet.FrostmanPrice",
+    "DiskDet.PerimeterDimension"
+  ],
+  "DiskDet.FrostmanDimension": [
+    "DiskDet.FrostmanDiameter",
+    "DiskDet.FrostmanLimit"
+  ],
+  "DiskDet.FrostmanLimit": [
+    "DiskDet.FrostmanCompact",
+    "DiskDet.FrostmanTrim"
+  ],
+  "DiskDet.FrostmanPrice": [
+    "DiskDet.CircleAtomless"
+  ],
+  "DiskDet.FrostmanTrim": [
+    "DiskDet.FrostmanArcs",
+    "DiskDet.FrostmanCost"
+  ],
+  "DiskDet.FullChartComparison": [
+    "DiskDet.HarmonicComparison"
+  ],
+  "DiskDet.FullDiskEmbedding": [
+    "DiskDet.BasisEnergy",
+    "DiskDet.ChartDualTransport",
+    "DiskDet.DiskFields",
+    "DiskDet.FullFieldGaussian",
+    "DiskDet.InverseMarkHaar"
+  ],
+  "DiskDet.FullField": [],
+  "DiskDet.FullFieldFinite": [
+    "DiskDet.FullField"
+  ],
+  "DiskDet.FullFieldGaussian": [
+    "DiskDet.CenteredField",
+    "DiskDet.GaussianBasisLaw"
+  ],
+  "DiskDet.FullFieldProjection": [
+    "DiskDet.FixedBoundary"
+  ],
+  "DiskDet.FullFieldRecovery": [
+    "DiskDet.FixedBoundary",
+    "DiskDet.Singularity",
+    "DiskDet.Unrestricted"
+  ],
+  "DiskDet.FullFieldSingularity": [
+    "DiskDet.LiouvilleField"
+  ],
+  "DiskDet.FullMellin": [
+    "DiskDet.MellinAverage",
+    "DiskDet.TraceMeasurability",
+    "DiskDet.UniformHeat"
+  ],
+  "DiskDet.Gaussian": [],
+  "DiskDet.GaussianBasisLaw": [
+    "DiskDet.BasisEnergy",
+    "DiskDet.GaussianSeries"
+  ],
+  "DiskDet.GaussianBlocks": [
+    "DiskDet.SequenceLaw",
+    "DiskDet.ShiftExtension"
+  ],
+  "DiskDet.GaussianDual": [
+    "DiskDet.GaussianBlocks"
+  ],
+  "DiskDet.GaussianIncrement": [
+    "DiskDet.RotationJensen"
+  ],
+  "DiskDet.GaussianSeries": [
+    "DiskDet.Loops",
+    "DiskDet.Series"
+  ],
+  "DiskDet.GeneralForecast": [
+    "DiskDet.EndpointForecast"
+  ],
+  "DiskDet.GeometricCoefficient": [
+    "DiskDet.DiskGreen"
+  ],
+  "DiskDet.GeometricHeat": [
+    "DiskDet.GeometricCoefficient",
+    "DiskDet.GeometricPowers",
+    "DiskDet.SpectralDisk"
+  ],
+  "DiskDet.GeometricPowers": [
+    "DiskDet.DiskAnomaly",
+    "DiskDet.DiskPolarIntegral"
+  ],
+  "DiskDet.HalfPlane": [
+    "DiskDet.HarmonicKernel",
+    "DiskDet.LiouvilleField"
+  ],
+  "DiskDet.HarmonicCircle": [
+    "DiskDet.NormalizedCircle",
+    "DiskDet.SubcriticalRecovery"
+  ],
+  "DiskDet.HarmonicComparison": [
+    "DiskDet.SupercriticalMarks"
+  ],
+  "DiskDet.HarmonicCovariance": [
+    "DiskDet.FullFieldGaussian",
+    "DiskDet.HarmonicKernel",
+    "DiskDet.HarmonicLocal"
+  ],
+  "DiskDet.HarmonicEnergy": [
+    "DiskDet.HarmonicMass",
+    "DiskDet.HarmonicMoments"
+  ],
+  "DiskDet.HarmonicKernel": [
+    "DiskDet.TwoCharge"
+  ],
+  "DiskDet.HarmonicLocal": [
+    "DiskDet.GaussianSeries",
+    "DiskDet.HarmonicParseval"
+  ],
+  "DiskDet.HarmonicMass": [],
+  "DiskDet.HarmonicMoments": [],
+  "DiskDet.HarmonicParseval": [
+    "DiskDet.DiskRemainder",
+    "DiskDet.HarmonicMass",
+    "DiskDet.HarmonicMoments"
+  ],
+  "DiskDet.HarmonicRecovery": [],
+  "DiskDet.HarmonicRotations": [
+    "DiskDet.FourierWeights"
+  ],
+  "DiskDet.HarmonicTransport": [
+    "DiskDet.ConformalKernel",
+    "DiskDet.HarmonicCovariance"
+  ],
+  "DiskDet.HeadEnergy": [
+    "DiskDet.RadialKernelVector",
+    "DiskDet.SequenceSeparation"
+  ],
+  "DiskDet.HeadSections": [
+    "DiskDet.GaussianBlocks"
+  ],
+  "DiskDet.HeatBound": [
+    "DiskDet.SpectralCount"
+  ],
+  "DiskDet.HeatCoefficient": [
+    "DiskDet.HeatSubtraction"
+  ],
+  "DiskDet.HeatComparison": [
+    "DiskDet.MetricComparison"
+  ],
+  "DiskDet.HeatDecay": [
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection",
+    "DiskDet.SpectralHeat"
+  ],
+  "DiskDet.HeatDiagonal": [
+    "DiskDet.ModeDensity"
+  ],
+  "DiskDet.HeatFinitePart": [
+    "DiskDet.SquareRootRate"
+  ],
+  "DiskDet.HeatPolynomial": [
+    "DiskDet.UniformSpectrum"
+  ],
+  "DiskDet.HeatRemainder": [
+    "DiskDet.HeatDecay",
+    "DiskDet.HeatSubtraction"
+  ],
+  "DiskDet.HeatSubtraction": [],
+  "DiskDet.HeatTail": [
+    "DiskDet.FullMellin"
+  ],
+  "DiskDet.HeatTailFubini": [
+    "DiskDet.HeatTail"
+  ],
+  "DiskDet.ImageDiagonalFlat": [
+    "DiskDet.InitialRowLimit"
+  ],
+  "DiskDet.InitialRowLimit": [
+    "DiskDet.RowKernelPair"
+  ],
+  "DiskDet.InsertBudget": [
+    "DiskDet.NormalizedCircle"
+  ],
+  "DiskDet.InsertCubic": [
+    "DiskDet.InsertPoint",
+    "DiskDet.ThreeDistances"
+  ],
+  "DiskDet.InsertExpectation": [
+    "DiskDet.InsertedCircle"
+  ],
+  "DiskDet.InsertMoment": [
+    "DiskDet.Boundary",
+    "DiskDet.InsertExpectation"
+  ],
+  "DiskDet.InsertPoint": [
+    "DiskDet.InsertBudget"
+  ],
+  "DiskDet.InsertedBias": [
+    "DiskDet.InsertMoment"
+  ],
+  "DiskDet.InsertedCircle": [
+    "DiskDet.HarmonicCircle",
+    "DiskDet.InsertCubic"
+  ],
+  "DiskDet.InsertedContinuation": [
+    "DiskDet.AveragedRemainder"
+  ],
+  "DiskDet.InsertedHeat": [
+    "DiskDet.HeatBound",
+    "DiskDet.IntegratedVariation"
+  ],
+  "DiskDet.InsertedKernel": [
+    "DiskDet.CircleShift"
+  ],
+  "DiskDet.InsertionIdentity": [
+    "DiskDet.RadialIdentification",
+    "DiskDet.RootPotential",
+    "DiskDet.SemicircleEnsemble"
+  ],
+  "DiskDet.IntegrateSupport": [],
+  "DiskDet.IntegratedGeometry": [
+    "DiskDet.GeometricHeat"
+  ],
+  "DiskDet.IntegratedVariation": [
+    "DiskDet.IntegrateSupport",
+    "DiskDet.RayVariation"
+  ],
+  "DiskDet.InteriorBessel": [
+    "DiskDet.TestedMultiplier"
+  ],
+  "DiskDet.InverseLayers": [
+    "DiskDet.ChaosSmallMass"
+  ],
+  "DiskDet.InverseMarkHaar": [
+    "DiskDet.CriticalRescaling",
+    "DiskDet.DiskChartGroup",
+    "DiskDet.LocalLimit"
+  ],
+  "DiskDet.InversePerimeter": [
+    "DiskDet.InsertedBias",
+    "DiskDet.InverseLayers"
+  ],
+  "DiskDet.JointCluster": [
+    "DiskDet.ForecastRecord",
+    "DiskDet.RetainedCluster"
+  ],
+  "DiskDet.JointModes": [
+    "DiskDet.BulkLimit",
+    "DiskDet.ChangingBoundary",
+    "DiskDet.DiskPerimeter",
+    "DiskDet.TranslationTail"
+  ],
+  "DiskDet.KernelShift": [
+    "DiskDet.CircleShiftLimit",
+    "DiskDet.InsertedKernel"
+  ],
+  "DiskDet.LeadingSpectral": [
+    "DiskDet.MetricUndo"
+  ],
+  "DiskDet.LimitDomination": [
+    "DiskDet.FrostmanCompact",
+    "DiskDet.RetainedLaw"
+  ],
+  "DiskDet.LiouvilleField": [
+    "DiskDet.FullFieldRecovery"
+  ],
+  "DiskDet.LipschitzPath": [
+    "DiskDet.SequenceLaw",
+    "DiskDet.ShiftExtension"
+  ],
+  "DiskDet.LocalBoundary": [
+    "DiskDet.ChartLimit",
+    "DiskDet.SubcriticalRecovery"
+  ],
+  "DiskDet.LocalCutoffTopology": [
+    "DiskDet.ChartDualTransport",
+    "DiskDet.DiskMultiplier"
+  ],
+  "DiskDet.LocalDual": [
+    "DiskDet.SobolevRecovery"
+  ],
+  "DiskDet.LocalLimit": [
+    "DiskDet.CriticalSplit",
+    "DiskDet.DiskFromCutoffs",
+    "DiskDet.LocalDual"
+  ],
+  "DiskDet.LocalRimOrder": [
+    "DiskDet.QuarticTimeComparison"
+  ],
+  "DiskDet.LogLayers": [
+    "DiskDet.RadialKernelVector"
+  ],
+  "DiskDet.Loops": [],
+  "DiskDet.MarkNecessity": [
+    "DiskDet.BarrierObstruction",
+    "DiskDet.DiskCriterion"
+  ],
+  "DiskDet.MarkObstruction": [
+    "DiskDet.CircleProcessLaw",
+    "DiskDet.DiskInsertionField",
+    "DiskDet.FullDiskEmbedding",
+    "DiskDet.FullFieldFinite",
+    "DiskDet.PalmChartSupport",
+    "DiskDet.RadialCircleChaos"
+  ],
+  "DiskDet.MarkedHaar": [
+    "DiskDet.MarkedTransport"
+  ],
+  "DiskDet.MarkedIntegral": [
+    "DiskDet.MarkedOrder"
+  ],
+  "DiskDet.MarkedKernel": [
+    "DiskDet.MarkedTarget",
+    "DiskDet.ThreePointEnsemble"
+  ],
+  "DiskDet.MarkedMobius": [
+    "DiskDet.DiskOrbit",
+    "DiskDet.MobiusChart"
+  ],
+  "DiskDet.MarkedOrder": [
+    "DiskDet.MarkedOrientation"
+  ],
+  "DiskDet.MarkedOrientation": [
+    "DiskDet.MarkedSample"
+  ],
+  "DiskDet.MarkedRadialLaw": [
+    "DiskDet.DiskDimension",
+    "DiskDet.MarkedKernel"
+  ],
+  "DiskDet.MarkedRadialMoments": [
+    "DiskDet.RadialCircleChaos",
+    "DiskDet.RadialInsertionBound",
+    "DiskDet.RecoverySubcriticalCircle"
+  ],
+  "DiskDet.MarkedRadialTranslation": [
+    "DiskDet.ChartLimit",
+    "DiskDet.MarkObstruction",
+    "DiskDet.MarkedRadialMoments",
+    "DiskDet.ModeChangeParameters",
+    "DiskDet.ModeCutoffLength",
+    "DiskDet.RadialInsertionBound",
+    "DiskDet.TranslationDensity"
+  ],
+  "DiskDet.MarkedSample": [
+    "DiskDet.ChartLimit",
+    "DiskDet.MarkedHaar"
+  ],
+  "DiskDet.MarkedTarget": [
+    "DiskDet.MarkedIntegral"
+  ],
+  "DiskDet.MarkedTransport": [
+    "DiskDet.MarkedMobius"
+  ],
+  "DiskDet.MassVariation": [
+    "DiskDet.ConformalMass"
+  ],
+  "DiskDet.MatchedBlocks": [
+    "DiskDet.ThreePointWeight",
+    "DiskDet.VaryingProjection"
+  ],
+  "DiskDet.MellinAverage": [
+    "DiskDet.AveragedHeat"
+  ],
+  "DiskDet.MellinInjective": [],
+  "DiskDet.MellinUniform": [
+    "DiskDet.VariationMatrix"
+  ],
+  "DiskDet.MetricComparison": [
+    "DiskDet.MultiplierValues",
+    "DiskDet.SpectralWindow"
+  ],
+  "DiskDet.MetricUndo": [
+    "DiskDet.InteriorBessel"
+  ],
+  "DiskDet.MobiusChart": [],
+  "DiskDet.ModeAnomaly": [
+    "DiskDet.DiskAnomaly",
+    "DiskDet.ModeChange"
+  ],
+  "DiskDet.ModeChange": [
+    "DiskDet.Boundary"
+  ],
+  "DiskDet.ModeChangeCritical": [],
+  "DiskDet.ModeChangeDensity": [
+    "DiskDet.ModeChange"
+  ],
+  "DiskDet.ModeChangeParameters": [
+    "DiskDet.ModeChange"
+  ],
+  "DiskDet.ModeChangeTail": [
+    "DiskDet.ModeChange"
+  ],
+  "DiskDet.ModeCutoffLength": [
+    "DiskDet.CriticalLength",
+    "DiskDet.SubcriticalTranslation"
+  ],
+  "DiskDet.ModeDensity": [
+    "DiskDet.InsertedHeat",
+    "DiskDet.MultiplierValues"
+  ],
+  "DiskDet.ModeFiltration": [
+    "DiskDet.RecoveredModes",
+    "DiskDet.ThreePointReadout"
+  ],
+  "DiskDet.ModeGrad": [
+    "DiskDet.HarmonicMass",
+    "DiskDet.WeakCurl"
+  ],
+  "DiskDet.ModeOrtho": [
+    "DiskDet.NeumannSpace"
+  ],
+  "DiskDet.MomentDense": [
+    "DiskDet.SobolevDisk"
+  ],
+  "DiskDet.MomentStep": [
+    "DiskDet.SobolevDisk"
+  ],
+  "DiskDet.MultiplierValues": [
+    "DiskDet.MassVariation"
+  ],
+  "DiskDet.NeumannArea": [
+    "DiskDet.NeumannLaw"
+  ],
+  "DiskDet.NeumannBasis": [
+    "DiskDet.FreeField",
+    "DiskDet.ModeOrtho",
+    "DiskDet.NeumannDensity"
+  ],
+  "DiskDet.NeumannDensity": [
+    "DiskDet.ModeGrad",
+    "DiskDet.MomentDense",
+    "DiskDet.NeumannSpace",
+    "DiskDet.WirtingerTest",
+    "DiskDet.ZeroTrace"
+  ],
+  "DiskDet.NeumannLaw": [
+    "DiskDet.ExpansionMap",
+    "DiskDet.NeumannObservation"
+  ],
+  "DiskDet.NeumannObservation": [
+    "DiskDet.CenteredChar",
+    "DiskDet.GaussianBasisLaw",
+    "DiskDet.NeumannBasis"
+  ],
+  "DiskDet.NeumannSpace": [
+    "DiskDet.HarmonicEnergy",
+    "DiskDet.MomentStep",
+    "DiskDet.WeakCurl"
+  ],
+  "DiskDet.NeumannSplit": [
+    "DiskDet.CircleTrace"
+  ],
+  "DiskDet.NonnegativeBias": [
+    "DiskDet.StarMoment"
+  ],
+  "DiskDet.NormalizedCircle": [
+    "DiskDet.CircleDimension"
+  ],
+  "DiskDet.OpenTests": [
+    "DiskDet.FourierWeights"
+  ],
+  "DiskDet.OpticalBoundTransport": [
+    "DiskDet.LocalRimOrder"
+  ],
+  "DiskDet.OpticalPathFault": [
+    "DiskDet.FluxRayIdentity"
+  ],
+  "DiskDet.PairCorrectionAsymptotic": [
+    "DiskDet.QuarticPairBarrier"
+  ],
+  "DiskDet.PalmChartSupport": [
+    "DiskDet.FullDiskEmbedding",
+    "DiskDet.PalmGeometry",
+    "DiskDet.PalmLengthMixture",
+    "DiskDet.PalmSupport"
+  ],
+  "DiskDet.PalmCrossDecode": [
+    "DiskDet.PalmSampling",
+    "DiskDet.PalmSharpFirstMoment"
+  ],
+  "DiskDet.PalmCrossDouble": [
+    "DiskDet.PalmCrossLength"
+  ],
+  "DiskDet.PalmCrossFar": [
+    "DiskDet.PalmCrossDecode"
+  ],
+  "DiskDet.PalmCrossGap": [
+    "DiskDet.PalmCrossDouble"
+  ],
+  "DiskDet.PalmCrossLength": [
+    "DiskDet.PalmCrossFar"
+  ],
+  "DiskDet.PalmCrossMargin": [
+    "DiskDet.PalmCrossGap"
+  ],
+  "DiskDet.PalmFiberNull": [
+    "DiskDet.PalmFiberUndo"
+  ],
+  "DiskDet.PalmFiberUndo": [
+    "DiskDet.CircleProcessLaw",
+    "DiskDet.PalmTrioDecay"
+  ],
+  "DiskDet.PalmGeometry": [
+    "DiskDet.CircleProcessLaw",
+    "DiskDet.DiskChartGroup",
+    "DiskDet.FreeField",
+    "DiskDet.FullDiskEmbedding",
+    "DiskDet.InverseMarkHaar",
+    "DiskDet.PalmSampling"
+  ],
+  "DiskDet.PalmGraph": [
+    "DiskDet.PalmGeometry",
+    "DiskDet.UnmodifiedBoundary"
+  ],
+  "DiskDet.PalmJoinDom": [
+    "DiskDet.PalmJoinLogTail"
+  ],
+  "DiskDet.PalmJoinGateQuotient": [
+    "DiskDet.PalmJoinDom"
+  ],
+  "DiskDet.PalmJoinLogTail": [
+    "DiskDet.PalmJoinWall"
+  ],
+  "DiskDet.PalmJoinMark": [
+    "DiskDet.PalmCrossMargin"
+  ],
+  "DiskDet.PalmJoinTail": [
+    "DiskDet.PalmJoinMark"
+  ],
+  "DiskDet.PalmJoinWall": [
+    "DiskDet.PalmJoinTail"
+  ],
+  "DiskDet.PalmLawBulk": [
+    "DiskDet.PalmLawIdentify"
+  ],
+  "DiskDet.PalmLawCut": [
+    "DiskDet.DiskChange",
+    "DiskDet.PalmFiberNull",
+    "DiskDet.PalmNearRoot"
+  ],
+  "DiskDet.PalmLawIdentify": [
+    "DiskDet.PalmLawCut",
+    "DiskDet.PalmRestoredLaw"
+  ],
+  "DiskDet.PalmLengthMixture": [
+    "DiskDet.CarrierMeasurability",
+    "DiskDet.PalmSupport",
+    "DiskDet.PerimeterDimension",
+    "DiskDet.PerimeterMarking",
+    "DiskDet.RootPotential"
+  ],
+  "DiskDet.PalmNearRoot": [
+    "DiskDet.MarkedRadialTranslation",
+    "DiskDet.PalmLengthMixture",
+    "DiskDet.PalmOrbitBarrier",
+    "DiskDet.PalmOrbitDecay"
+  ],
+  "DiskDet.PalmNearShift": [
+    "DiskDet.PalmRestoredLaw",
+    "DiskDet.PalmSharpBalance"
+  ],
+  "DiskDet.PalmOrbitBarrier": [
+    "DiskDet.CircleProcessLaw",
+    "DiskDet.DiskChartGroup",
+    "DiskDet.MarkedRadialTranslation",
+    "DiskDet.PalmLengthMixture"
+  ],
+  "DiskDet.PalmOrbitDecay": [
+    "DiskDet.CircleProcessLaw",
+    "DiskDet.LocalBoundary",
+    "DiskDet.PalmOrbitBarrier",
+    "DiskDet.PalmOrbitFactor"
+  ],
+  "DiskDet.PalmOrbitFactor": [
+    "DiskDet.PalmOrbitBarrier"
+  ],
+  "DiskDet.PalmRestoredLaw": [
+    "DiskDet.MarkedRadialTranslation",
+    "DiskDet.RootPotential",
+    "DiskDet.SubcriticalRecovery"
+  ],
+  "DiskDet.PalmSampling": [
+    "DiskDet.PerimeterMarking",
+    "DiskDet.RootPotential"
+  ],
+  "DiskDet.PalmSharpBalance": [
+    "DiskDet.PalmNearRoot"
+  ],
+  "DiskDet.PalmSharpFinite": [
+    "DiskDet.PalmSharpNeighborhood",
+    "DiskDet.RootPotential"
+  ],
+  "DiskDet.PalmSharpFirstMoment": [
+    "DiskDet.CircleProcessLaw",
+    "DiskDet.PalmSharpFinite"
+  ],
+  "DiskDet.PalmSharpNeighborhood": [
+    "DiskDet.PalmSharpTight"
+  ],
+  "DiskDet.PalmSharpTight": [
+    "DiskDet.MarkedRadialTranslation",
+    "DiskDet.PalmNearShift",
+    "DiskDet.PalmRestoredLaw"
+  ],
+  "DiskDet.PalmSupport": [
+    "DiskDet.PalmGraph"
+  ],
+  "DiskDet.PalmTrioDecay": [
+    "DiskDet.PalmTrioLink"
+  ],
+  "DiskDet.PalmTrioLink": [
+    "DiskDet.PalmVisitPort"
+  ],
+  "DiskDet.PalmVisitCircle": [
+    "DiskDet.PalmVisitFlux"
+  ],
+  "DiskDet.PalmVisitFlux": [
+    "DiskDet.PalmJoinGateQuotient"
+  ],
+  "DiskDet.PalmVisitPort": [
+    "DiskDet.PalmVisitCircle"
+  ],
+  "DiskDet.PaperEmbedding": [
+    "DiskDet.StripMovingMarkedEmbedding"
+  ],
+  "DiskDet.PaperGeometry": [
+    "DiskDet.StripMovingMarkedEmbedding"
+  ],
+  "DiskDet.PaperHaar": [
+    "DiskDet.PaperEmbedding"
+  ],
+  "DiskDet.PaperLength": [
+    "DiskDet.StripMovingMarkedEmbedding"
+  ],
+  "DiskDet.PaperModes": [
+    "DiskDet.StripMovingMarkedEmbedding"
+  ],
+  "DiskDet.PaperNormalization": [
+    "DiskDet.EndpointLimits",
+    "DiskDet.StripInputB"
+  ],
+  "DiskDet.PaperReadout": [
+    "DiskDet.EndpointHarmonicReadout",
+    "DiskDet.StripMovingMarkedEmbedding"
+  ],
+  "DiskDet.PaperSplit": [
+    "DiskDet.BulkLimit",
+    "DiskDet.StripInputB",
+    "DiskDet.StripMovingSupercritical"
+  ],
+  "DiskDet.PerimeterDimension": [],
+  "DiskDet.PerimeterMarking": [
+    "DiskDet.BoundaryBorel",
+    "DiskDet.DiskPerimeter",
+    "DiskDet.MobiusChart",
+    "DiskDet.ModeChangeParameters",
+    "DiskDet.PerimeterSampling",
+    "DiskDet.UniformEmbedding"
+  ],
+  "DiskDet.PerimeterSampling": [
+    "DiskDet.ChartLimit"
+  ],
+  "DiskDet.PerimeterTopology": [
+    "DiskDet.RetainedLaw"
+  ],
+  "DiskDet.PlanarCluster": [
+    "DiskDet.UniformHarmonic"
+  ],
+  "DiskDet.PolarFlux": [
+    "DiskDet.DiskFlux"
+  ],
+  "DiskDet.PoleNormalize": [
+    "DiskDet.MellinUniform"
+  ],
+  "DiskDet.PositiveScalar": [
+    "DiskDet.FullFieldFinite",
+    "DiskDet.RadialRecovery"
+  ],
+  "DiskDet.ProbeExample": [
+    "DiskDet.FullFieldSingularity"
+  ],
+  "DiskDet.ProjectionLimit": [],
+  "DiskDet.QuarterTurn": [
+    "DiskDet.GaussianBlocks",
+    "DiskDet.LipschitzPath"
+  ],
+  "DiskDet.QuarticPairBarrier": [
+    "DiskDet.StripFreezeProfile"
+  ],
+  "DiskDet.QuarticTimeComparison": [
+    "DiskDet.ImageDiagonalFlat"
+  ],
+  "DiskDet.Quenched": [
+    "DiskDet.GaussianSeries",
+    "DiskDet.Readout"
+  ],
+  "DiskDet.RadialAction": [
+    "DiskDet.BoundaryAction",
+    "DiskDet.RadialVersion"
+  ],
+  "DiskDet.RadialAlignment": [
+    "DiskDet.CriticalLength",
+    "DiskDet.RadialMeasureLimit"
+  ],
+  "DiskDet.RadialBiasLaw": [
+    "DiskDet.KernelShift"
+  ],
+  "DiskDet.RadialBiasRecord": [
+    "DiskDet.RadialBiasLaw"
+  ],
+  "DiskDet.RadialCircleChaos": [
+    "DiskDet.Boundary",
+    "DiskDet.CriticalLength",
+    "DiskDet.RadialSecondMoment"
+  ],
+  "DiskDet.RadialCriterion": [
+    "DiskDet.RadialAction",
+    "DiskDet.RadialLaw"
+  ],
+  "DiskDet.RadialDimension": [
+    "DiskDet.CarrierMeasurability",
+    "DiskDet.RetainedDisk"
+  ],
+  "DiskDet.RadialExpectation": [
+    "DiskDet.RadialInProbability"
+  ],
+  "DiskDet.RadialExtraction": [
+    "DiskDet.TestDiagonal"
+  ],
+  "DiskDet.RadialIdentification": [
+    "DiskDet.CircleProcessLaw",
+    "DiskDet.RecoverySubcriticalCircle",
+    "DiskDet.SemicircleSubcriticalIdentity"
+  ],
+  "DiskDet.RadialInProbability": [
+    "DiskDet.RadialAlignment"
+  ],
+  "DiskDet.RadialInsertionBound": [
+    "DiskDet.CircleProcessLaw",
+    "DiskDet.DiskChartGroup",
+    "DiskDet.RecoverySubcriticalCircle"
+  ],
+  "DiskDet.RadialKernelVector": [
+    "DiskDet.EnergyKernel",
+    "DiskDet.FrostmanTrim"
+  ],
+  "DiskDet.RadialLaw": [
+    "DiskDet.PositiveScalar",
+    "DiskDet.RadialVersion"
+  ],
+  "DiskDet.RadialMeanCauchy": [
+    "DiskDet.RadialTestLoss"
+  ],
+  "DiskDet.RadialMeasureLimit": [
+    "DiskDet.RadialExtraction"
+  ],
+  "DiskDet.RadialNoise": [
+    "DiskDet.RadialCriterion"
+  ],
+  "DiskDet.RadialRecord": [
+    "DiskDet.DiskFromCutoffs",
+    "DiskDet.RadialVersionChoice"
+  ],
+  "DiskDet.RadialRecovery": [
+    "DiskDet.ChartInvariance",
+    "DiskDet.UniformEmbeddingTheorem"
+  ],
+  "DiskDet.RadialSecondMoment": [
+    "DiskDet.ChartLimit",
+    "DiskDet.HarmonicCovariance",
+    "DiskDet.UniformEmbedding"
+  ],
+  "DiskDet.RadialTestLoss": [
+    "DiskDet.BarrierCauchy"
+  ],
+  "DiskDet.RadialVersion": [
+    "DiskDet.RadialRecovery"
+  ],
+  "DiskDet.RadialVersionChoice": [
+    "DiskDet.SubcriticalBias"
+  ],
+  "DiskDet.RadialWeighting": [
+    "DiskDet.RadialRecord"
+  ],
+  "DiskDet.RadiusFamilyCompact": [
+    "DiskDet.OpticalPathFault"
+  ],
+  "DiskDet.RayVariation": [
+    "DiskDet.MassVariation",
+    "DiskDet.SpectralTangent"
+  ],
+  "DiskDet.Readout": [
+    "DiskDet.SequenceLaw"
+  ],
+  "DiskDet.RealCorrelation": [
+    "DiskDet.RealTruncation"
+  ],
+  "DiskDet.RealLoss": [
+    "DiskDet.RealTruncation"
+  ],
+  "DiskDet.RealRadius": [
+    "DiskDet.RadialExpectation"
+  ],
+  "DiskDet.RealRadiusCauchy": [
+    "DiskDet.RealLoss",
+    "DiskDet.RealTesting"
+  ],
+  "DiskDet.RealRadiusKernel": [
+    "DiskDet.RealRadius"
+  ],
+  "DiskDet.RealTesting": [
+    "DiskDet.RealCorrelation"
+  ],
+  "DiskDet.RealTruncation": [
+    "DiskDet.RealRadiusKernel"
+  ],
+  "DiskDet.RechartLimit": [
+    "DiskDet.SupercriticalMarks",
+    "DiskDet.WeylJoint"
+  ],
+  "DiskDet.RecordCosh": [
+    "DiskDet.CompactProbability",
+    "DiskDet.RadialRecord"
+  ],
+  "DiskDet.RecordTight": [
+    "DiskDet.RecordCosh",
+    "DiskDet.TightCompactness"
+  ],
+  "DiskDet.RecoveredModes": [],
+  "DiskDet.RecoverySubcriticalCircle": [
+    "DiskDet.CircleProcessLaw"
+  ],
+  "DiskDet.RelativeHeat": [
+    "DiskDet.FlatFromPath",
+    "DiskDet.IntegratedGeometry",
+    "DiskDet.TraceDerivative"
+  ],
+  "DiskDet.Reproducing": [
+    "DiskDet.CircleTrace",
+    "DiskDet.EnergyKernel"
+  ],
+  "DiskDet.ResolventDensity": [
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.ResolventDisk": [
+    "DiskDet.ResolventDensity"
+  ],
+  "DiskDet.RestoreBulk": [
+    "DiskDet.PlanarCluster",
+    "DiskDet.RetainedLength"
+  ],
+  "DiskDet.RetainedBound": [
+    "DiskDet.RetainedCorrection"
+  ],
+  "DiskDet.RetainedCluster": [
+    "DiskDet.RetainedSource"
+  ],
+  "DiskDet.RetainedCorrection": [
+    "DiskDet.RetainedGaussian",
+    "DiskDet.RetainedLaw"
+  ],
+  "DiskDet.RetainedDensity": [
+    "DiskDet.RetainedBound"
+  ],
+  "DiskDet.RetainedDisk": [
+    "DiskDet.RetainedLength",
+    "DiskDet.RetainedRadial"
+  ],
+  "DiskDet.RetainedExceptional": [
+    "DiskDet.RetainedSupport",
+    "DiskDet.UnmodifiedBoundary"
+  ],
+  "DiskDet.RetainedGaussian": [
+    "DiskDet.DiskData"
+  ],
+  "DiskDet.RetainedGraph": [
+    "DiskDet.RetainedExceptional",
+    "DiskDet.RetainedPush"
+  ],
+  "DiskDet.RetainedLaw": [
+    "DiskDet.RetainedTight"
+  ],
+  "DiskDet.RetainedLength": [
+    "DiskDet.PerimeterTopology"
+  ],
+  "DiskDet.RetainedPush": [
+    "DiskDet.LimitDomination",
+    "DiskDet.RetainedDensity",
+    "DiskDet.RetainedTurn"
+  ],
+  "DiskDet.RetainedRadial": [
+    "DiskDet.RetainedGraph"
+  ],
+  "DiskDet.RetainedSource": [
+    "DiskDet.ClusterWeighting",
+    "DiskDet.RetainedDisk"
+  ],
+  "DiskDet.RetainedSupport": [
+    "DiskDet.InsertedCircle",
+    "DiskDet.RetainedLaw"
+  ],
+  "DiskDet.RetainedTight": [
+    "DiskDet.CrossRadial",
+    "DiskDet.WeakTight"
+  ],
+  "DiskDet.RetainedTurn": [
+    "DiskDet.RetainedBound"
+  ],
+  "DiskDet.RootPotential": [
+    "DiskDet.MarkedRadialMoments"
+  ],
+  "DiskDet.Rotation": [
+    "DiskDet.Quenched"
+  ],
+  "DiskDet.RotationJensen": [
+    "DiskDet.GaussianDual",
+    "DiskDet.QuarterTurn"
+  ],
+  "DiskDet.RowKernelPair": [
+    "DiskDet.LeadingSpectral"
+  ],
+  "DiskDet.SemicircleAgreement": [
+    "DiskDet.SemicircleTransport"
+  ],
+  "DiskDet.SemicircleArclength": [
+    "DiskDet.CircleBase",
+    "DiskDet.SemicircleSamples"
+  ],
+  "DiskDet.SemicircleBand": [
+    "DiskDet.SemicircleRetainedMass"
+  ],
+  "DiskDet.SemicircleBarrier": [
+    "DiskDet.SemicircleGlobal"
+  ],
+  "DiskDet.SemicircleBiasedSplit": [
+    "DiskDet.SemicircleFieldBias"
+  ],
+  "DiskDet.SemicircleBoundary": [
+    "DiskDet.SemicircleNormalized"
+  ],
+  "DiskDet.SemicircleBulk": [
+    "DiskDet.Quenched",
+    "DiskDet.SemicircleFunctional",
+    "DiskDet.SemicircleHarmonic"
+  ],
+  "DiskDet.SemicircleBulkWick": [
+    "DiskDet.SemicircleFullEnergy",
+    "DiskDet.SemicircleSamples"
+  ],
+  "DiskDet.SemicircleCharge": [
+    "DiskDet.ModeChangeParameters",
+    "DiskDet.SemicircleDiagonal",
+    "DiskDet.SemicircleWeak"
+  ],
+  "DiskDet.SemicircleChart": [
+    "DiskDet.HarmonicKernel",
+    "DiskDet.SemicircleEnergy"
+  ],
+  "DiskDet.SemicircleComparison": [
+    "DiskDet.SemicircleMixed"
+  ],
+  "DiskDet.SemicircleConservation": [
+    "DiskDet.SemicircleSubcritical"
+  ],
+  "DiskDet.SemicircleCovariance": [
+    "DiskDet.CayleyKernel"
+  ],
+  "DiskDet.SemicircleCrossFatou": [
+    "DiskDet.SemicircleCrossLimit"
+  ],
+  "DiskDet.SemicircleCrossLimit": [
+    "DiskDet.SemicircleCrossShift"
+  ],
+  "DiskDet.SemicircleCrossShift": [
+    "DiskDet.SemicircleIntensity"
+  ],
+  "DiskDet.SemicircleDecay": [
+    "DiskDet.SemicircleFull",
+    "DiskDet.SemicircleRegularity",
+    "DiskDet.SemicircleStrip"
+  ],
+  "DiskDet.SemicircleDiagonal": [
+    "DiskDet.SemicircleProjection",
+    "DiskDet.SemicircleZoom"
+  ],
+  "DiskDet.SemicircleDiameter": [
+    "DiskDet.SemicircleArclength",
+    "DiskDet.SemicirclePinAverage"
+  ],
+  "DiskDet.SemicircleDirichlet": [
+    "DiskDet.DiskAutomorphism",
+    "DiskDet.SemicircleTraceEnergy"
+  ],
+  "DiskDet.SemicircleDisintegrate": [
+    "DiskDet.SemicircleFieldBias",
+    "DiskDet.SemicirclePerimeterIntegral"
+  ],
+  "DiskDet.SemicircleDrift": [
+    "DiskDet.SemicircleRooting"
+  ],
+  "DiskDet.SemicircleEnergy": [
+    "DiskDet.SemicircleCovariance"
+  ],
+  "DiskDet.SemicircleEnsemble": [
+    "DiskDet.SemicircleSampling"
+  ],
+  "DiskDet.SemicircleExtract": [
+    "DiskDet.SemicircleMeanCauchy",
+    "DiskDet.SemicircleNormalized"
+  ],
+  "DiskDet.SemicircleFieldBias": [
+    "DiskDet.SemicircleEnsemble",
+    "DiskDet.SemicircleSubcriticalIdentity",
+    "DiskDet.ThreePointWeight"
+  ],
+  "DiskDet.SemicircleFirstChaos": [
+    "DiskDet.HalfPlane",
+    "DiskDet.SemicircleFull"
+  ],
+  "DiskDet.SemicircleFull": [
+    "DiskDet.SemicircleBulk",
+    "DiskDet.SemicircleGaussian"
+  ],
+  "DiskDet.SemicircleFullEnergy": [
+    "DiskDet.SemicircleDecay",
+    "DiskDet.SemicircleMass"
+  ],
+  "DiskDet.SemicircleFunctional": [
+    "DiskDet.FreeField",
+    "DiskDet.SemicircleDirichlet"
+  ],
+  "DiskDet.SemicircleGaussian": [
+    "DiskDet.SemicircleHarmonic"
+  ],
+  "DiskDet.SemicircleGlobal": [
+    "DiskDet.SemicircleLength"
+  ],
+  "DiskDet.SemicircleHarmonic": [
+    "DiskDet.FreeField",
+    "DiskDet.SemicircleMixed"
+  ],
+  "DiskDet.SemicircleIdentification": [
+    "DiskDet.RadialVersionChoice",
+    "DiskDet.SemicircleArclength"
+  ],
+  "DiskDet.SemicircleInsert": [
+    "DiskDet.SemicircleShift"
+  ],
+  "DiskDet.SemicircleIntensity": [
+    "DiskDet.SemicircleConservation"
+  ],
+  "DiskDet.SemicircleJump": [
+    "DiskDet.SemicircleDiameter"
+  ],
+  "DiskDet.SemicircleLebesgue": [
+    "DiskDet.SemicircleCharge"
+  ],
+  "DiskDet.SemicircleLength": [
+    "DiskDet.SemicircleIdentification",
+    "DiskDet.SemicircleProducts"
+  ],
+  "DiskDet.SemicircleLineTest": [
+    "DiskDet.SemicircleRetainedGap"
+  ],
+  "DiskDet.SemicircleMajorant": [
+    "DiskDet.SemicircleUnequal"
+  ],
+  "DiskDet.SemicircleMarks": [
+    "DiskDet.SemicircleBoundary",
+    "DiskDet.ThreePointEnsemble"
+  ],
+  "DiskDet.SemicircleMass": [
+    "DiskDet.SemicircleRegularity"
+  ],
+  "DiskDet.SemicircleMeanCauchy": [
+    "DiskDet.SemicircleLineTest"
+  ],
+  "DiskDet.SemicircleMeasurable": [
+    "DiskDet.SemicircleExtract"
+  ],
+  "DiskDet.SemicircleMixed": [
+    "DiskDet.SemicircleChart"
+  ],
+  "DiskDet.SemicircleMomentLimit": [
+    "DiskDet.SemicirclePassLimit"
+  ],
+  "DiskDet.SemicircleNormalized": [
+    "DiskDet.SemicircleLebesgue"
+  ],
+  "DiskDet.SemicirclePassLimit": [
+    "DiskDet.SemicircleDrift"
+  ],
+  "DiskDet.SemicirclePathIntegral": [
+    "DiskDet.SemicircleBiasedSplit",
+    "DiskDet.SemicircleDisintegrate"
+  ],
+  "DiskDet.SemicirclePerimeterIntegral": [
+    "DiskDet.ModeChangeParameters"
+  ],
+  "DiskDet.SemicirclePinAverage": [
+    "DiskDet.SemicirclePinBoundary"
+  ],
+  "DiskDet.SemicirclePinBoundary": [
+    "DiskDet.SemicirclePinContinuity"
+  ],
+  "DiskDet.SemicirclePinContinuity": [
+    "DiskDet.SemicirclePinDefect"
+  ],
+  "DiskDet.SemicirclePinCorrection": [
+    "DiskDet.SemicirclePinSeries",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.SemicirclePinDefect": [
+    "DiskDet.ChartTilt",
+    "DiskDet.SemicirclePinDirichlet"
+  ],
+  "DiskDet.SemicirclePinDirichlet": [
+    "DiskDet.SemicirclePinHarmonic"
+  ],
+  "DiskDet.SemicirclePinHarmonic": [
+    "DiskDet.SemicirclePinKernel"
+  ],
+  "DiskDet.SemicirclePinKernel": [
+    "DiskDet.SemicirclePinCorrection"
+  ],
+  "DiskDet.SemicirclePinLaw": [
+    "DiskDet.ChartScale",
+    "DiskDet.SemicircleProbe"
+  ],
+  "DiskDet.SemicirclePinSeries": [
+    "DiskDet.SemicirclePinLaw",
+    "DiskDet.SemicircleProjection"
+  ],
+  "DiskDet.SemicircleProbe": [
+    "DiskDet.SemicircleFirstChaos"
+  ],
+  "DiskDet.SemicircleProducts": [
+    "DiskDet.SemicircleBulkWick"
+  ],
+  "DiskDet.SemicircleProjection": [
+    "DiskDet.SemicircleComparison",
+    "DiskDet.SemicircleGaussian"
+  ],
+  "DiskDet.SemicircleRayShift": [
+    "DiskDet.SemicircleBand",
+    "DiskDet.SemicircleInsert"
+  ],
+  "DiskDet.SemicircleRecover": [
+    "DiskDet.HarmonicRecovery",
+    "DiskDet.SemicircleWeylRead"
+  ],
+  "DiskDet.SemicircleRegularity": [
+    "DiskDet.SemicircleProjection"
+  ],
+  "DiskDet.SemicircleRemove": [
+    "DiskDet.SemicircleAgreement"
+  ],
+  "DiskDet.SemicircleRetained": [
+    "DiskDet.SemicircleShell"
+  ],
+  "DiskDet.SemicircleRetainedGap": [
+    "DiskDet.SemicircleMomentLimit"
+  ],
+  "DiskDet.SemicircleRetainedMass": [
+    "DiskDet.SemicircleMajorant"
+  ],
+  "DiskDet.SemicircleRooting": [
+    "DiskDet.SemicircleRayShift"
+  ],
+  "DiskDet.SemicircleSamples": [
+    "DiskDet.FourierWeights",
+    "DiskDet.SemicircleMass"
+  ],
+  "DiskDet.SemicircleSampling": [
+    "DiskDet.SemicircleMarks"
+  ],
+  "DiskDet.SemicircleShell": [
+    "DiskDet.SemicircleBarrier"
+  ],
+  "DiskDet.SemicircleShift": [
+    "DiskDet.SemicircleRetained"
+  ],
+  "DiskDet.SemicircleStrip": [
+    "DiskDet.SemicircleEnergy",
+    "DiskDet.SemicircleFunctional"
+  ],
+  "DiskDet.SemicircleSubcritical": [
+    "DiskDet.SemicircleMeasurable"
+  ],
+  "DiskDet.SemicircleSubcriticalIdentity": [
+    "DiskDet.SemicircleBoundary",
+    "DiskDet.SemicircleRemove"
+  ],
+  "DiskDet.SemicircleTail": [
+    "DiskDet.SemicircleGlobal"
+  ],
+  "DiskDet.SemicircleTestLimit": [
+    "DiskDet.SemicircleTail"
+  ],
+  "DiskDet.SemicircleTraceEnergy": [
+    "DiskDet.DiskGreen",
+    "DiskDet.DiskPolarIntegral",
+    "DiskDet.SemicircleChart"
+  ],
+  "DiskDet.SemicircleTransport": [
+    "DiskDet.SemicircleCrossFatou"
+  ],
+  "DiskDet.SemicircleUnequal": [
+    "DiskDet.SemicircleRetained"
+  ],
+  "DiskDet.SemicircleWeak": [
+    "DiskDet.SemicircleTestLimit"
+  ],
+  "DiskDet.SemicircleWeylRead": [
+    "DiskDet.SemicircleBiasedSplit"
+  ],
+  "DiskDet.SemicircleZoom": [
+    "DiskDet.ChartEnergy",
+    "DiskDet.SemicircleFull"
+  ],
+  "DiskDet.SequenceLaw": [
+    "DiskDet.Gaussian"
+  ],
+  "DiskDet.SequenceSeparation": [
+    "DiskDet.BlockSeparation",
+    "DiskDet.HeadSections"
+  ],
+  "DiskDet.Series": [],
+  "DiskDet.SeriesReadback": [
+    "DiskDet.DiskFields"
+  ],
+  "DiskDet.SeriesShift": [
+    "DiskDet.BarrierSupport"
+  ],
+  "DiskDet.ShiftExtension": [],
+  "DiskDet.Singularity": [
+    "DiskDet.Loops",
+    "DiskDet.SequenceLaw"
+  ],
+  "DiskDet.SobolevBasis": [
+    "DiskDet.HarmonicMass",
+    "DiskDet.HarmonicMoments",
+    "DiskDet.SobolevDisk"
+  ],
+  "DiskDet.SobolevBound": [
+    "DiskDet.SobolevProbes"
+  ],
+  "DiskDet.SobolevDisk": [
+    "DiskDet.DirichletEnergy",
+    "DiskDet.DomainComparison"
+  ],
+  "DiskDet.SobolevInjection": [
+    "DiskDet.SobolevProbes"
+  ],
+  "DiskDet.SobolevPotential": [
+    "DiskDet.CurlFree"
+  ],
+  "DiskDet.SobolevProbes": [
+    "DiskDet.HarmonicMass",
+    "DiskDet.HarmonicMoments",
+    "DiskDet.LiouvilleField",
+    "DiskDet.SobolevDisk"
+  ],
+  "DiskDet.SobolevRecovery": [
+    "DiskDet.DiskTorus",
+    "DiskDet.FullFieldProjection",
+    "DiskDet.SobolevBasis"
+  ],
+  "DiskDet.SpectralAnalytic": [
+    "DiskDet.DirichletZeta",
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.SpectralAnomaly": [
+    "DiskDet.DiskAnomaly",
+    "DiskDet.TransportZeta"
+  ],
+  "DiskDet.SpectralCount": [
+    "DiskDet.FrequencyCount",
+    "DiskDet.HeatDecay",
+    "DiskDet.SpectralSubspace"
+  ],
+  "DiskDet.SpectralCutoff": [
+    "DiskDet.BasisEnergy"
+  ],
+  "DiskDet.SpectralDisk": [
+    "DiskDet.UniformExpansion"
+  ],
+  "DiskDet.SpectralExpansion": [
+    "DiskDet.DirichletSpectrum",
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.SpectralFamily": [
+    "DiskDet.ChartIdentification",
+    "DiskDet.DiskAnomalyWeighting",
+    "DiskDet.PalmLawBulk"
+  ],
+  "DiskDet.SpectralHeat": [
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection",
+    "DiskDet.SpectralIndependence"
+  ],
+  "DiskDet.SpectralIndependence": [
+    "DiskDet.DirichletZeta",
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.SpectralJensen": [
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.SpectralNormalization": [
+    "DiskDet.CenteredTranslation",
+    "DiskDet.SpectralFamily"
+  ],
+  "DiskDet.SpectralPowers": [
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.SpectralRayleigh": [
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.SpectralRetained": [
+    "DiskDet.RetainedDisk",
+    "DiskDet.SpectralThreePoint"
+  ],
+  "DiskDet.SpectralScale": [
+    "DiskDet.DirichletZeta"
+  ],
+  "DiskDet.SpectralSubspace": [
+    "DiskDet.DirichletZeta"
+  ],
+  "DiskDet.SpectralTangent": [
+    "DiskDet.DirichletZeta"
+  ],
+  "DiskDet.SpectralThreePoint": [
+    "DiskDet.CenteredTranslation",
+    "DiskDet.CrossRadial",
+    "DiskDet.DiskAnomalyWeighting"
+  ],
+  "DiskDet.SpectralTrace": [
+    "DiskDet.ConformalMass",
+    "DiskDet.DiskTorus",
+    "DiskDet.SobolevBasis",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.SpectralWindow": [
+    "DiskDet.InsertedHeat"
+  ],
+  "DiskDet.SquareRootRate": [
+    "DiskDet.CutoffDerivative"
+  ],
+  "DiskDet.StarArc": [
+    "DiskDet.StarKernel",
+    "DiskDet.StarProduct"
+  ],
+  "DiskDet.StarBound": [
+    "DiskDet.StarGaussian"
+  ],
+  "DiskDet.StarFatou": [
+    "DiskDet.StarSoft",
+    "DiskDet.StarUniform"
+  ],
+  "DiskDet.StarGaussian": [
+    "DiskDet.StarKernel",
+    "DiskDet.StarProduct"
+  ],
+  "DiskDet.StarIntegral": [
+    "DiskDet.StarArc",
+    "DiskDet.StarBound"
+  ],
+  "DiskDet.StarKernel": [
+    "DiskDet.RadialBiasRecord"
+  ],
+  "DiskDet.StarMoment": [
+    "DiskDet.StarFatou"
+  ],
+  "DiskDet.StarProduct": [
+    "DiskDet.RadialBiasRecord"
+  ],
+  "DiskDet.StarSoft": [
+    "DiskDet.StarArc"
+  ],
+  "DiskDet.StarUniform": [
+    "DiskDet.StarIntegral"
+  ],
+  "DiskDet.StripAdjustedLength": [
+    "DiskDet.StripArcWeight"
+  ],
+  "DiskDet.StripAnchor": [
+    "DiskDet.StripRecut"
+  ],
+  "DiskDet.StripApplication": [
+    "DiskDet.StripReflection"
+  ],
+  "DiskDet.StripApprox": [
+    "DiskDet.SemicircleSubcriticalIdentity",
+    "DiskDet.StripRegion"
+  ],
+  "DiskDet.StripApproxLine": [
+    "DiskDet.StripApprox"
+  ],
+  "DiskDet.StripArcWeight": [
+    "DiskDet.StripPinError"
+  ],
+  "DiskDet.StripAssembled": [
+    "DiskDet.StripEachHalf",
+    "DiskDet.StripOriginal"
+  ],
+  "DiskDet.StripAssembledLaw": [
+    "DiskDet.StripRebuildNorm"
+  ],
+  "DiskDet.StripBands": [
+    "DiskDet.StripSeries"
+  ],
+  "DiskDet.StripBiasLimit": [
+    "DiskDet.StripDiskLaw"
+  ],
+  "DiskDet.StripBrownian": [
+    "DiskDet.StripApplication",
+    "DiskDet.StripModification"
+  ],
+  "DiskDet.StripBrownianHalves": [
+    "DiskDet.StripFullIndependent"
+  ],
+  "DiskDet.StripCayley": [
+    "DiskDet.StripProfile",
+    "DiskDet.UpperLiouville"
+  ],
+  "DiskDet.StripCenteredLaw": [
+    "DiskDet.StripPeakAll"
+  ],
+  "DiskDet.StripCentral": [
+    "DiskDet.StripPinCost"
+  ],
+  "DiskDet.StripChangePin": [
+    "DiskDet.StripPoleLength"
+  ],
+  "DiskDet.StripCircleMoment": [
+    "DiskDet.PalmTrioDecay"
+  ],
+  "DiskDet.StripCombineMove": [
+    "DiskDet.StripTiltTransport"
+  ],
+  "DiskDet.StripCompareLines": [
+    "DiskDet.StripWindowLimit"
+  ],
+  "DiskDet.StripComparison": [
+    "DiskDet.StripDisintegration",
+    "DiskDet.StripRescale"
+  ],
+  "DiskDet.StripConditionalFuture": [
+    "DiskDet.StripCutDivision"
+  ],
+  "DiskDet.StripConditionedCut": [
+    "DiskDet.StripDriftCut"
+  ],
+  "DiskDet.StripContinuousStay": [
+    "DiskDet.StripGridResample"
+  ],
+  "DiskDet.StripConvergence": [
+    "DiskDet.StripComparison",
+    "DiskDet.StripJoint"
+  ],
+  "DiskDet.StripCoordinates": [
+    "DiskDet.CayleyKernel",
+    "DiskDet.StripDrift",
+    "DiskDet.StripLocalDual"
+  ],
+  "DiskDet.StripCovariance": [
+    "DiskDet.SemicircleFull",
+    "DiskDet.StripGreen"
+  ],
+  "DiskDet.StripCrossingChance": [
+    "DiskDet.StripCrossingLimit"
+  ],
+  "DiskDet.StripCrossingCost": [
+    "DiskDet.StripFirstPassage"
+  ],
+  "DiskDet.StripCrossingLimit": [
+    "DiskDet.StripOvershoot"
+  ],
+  "DiskDet.StripCrossingSum": [
+    "DiskDet.StripCrossingCost"
+  ],
+  "DiskDet.StripCrossingTail": [
+    "DiskDet.StripCrossingChance"
+  ],
+  "DiskDet.StripCrossingUniform": [
+    "DiskDet.StripCrossingTail"
+  ],
+  "DiskDet.StripCutDivision": [
+    "DiskDet.StripFutureLaw"
+  ],
+  "DiskDet.StripCutPair": [
+    "DiskDet.StripCutTest"
+  ],
+  "DiskDet.StripCutTest": [
+    "DiskDet.StripWeakUniform"
+  ],
+  "DiskDet.StripCutTime": [
+    "DiskDet.StripRationalCut"
+  ],
+  "DiskDet.StripDiagonal": [
+    "DiskDet.CriticalLength",
+    "DiskDet.StripBands"
+  ],
+  "DiskDet.StripDiffuse": [
+    "DiskDet.StripBands"
+  ],
+  "DiskDet.StripDilation": [
+    "DiskDet.StripIndependence",
+    "DiskDet.StripScale"
+  ],
+  "DiskDet.StripDiscrepancy": [
+    "DiskDet.StripApproxLine"
+  ],
+  "DiskDet.StripDisintegration": [
+    "DiskDet.FullChartComparison",
+    "DiskDet.StripDiskLaw"
+  ],
+  "DiskDet.StripDiskCorrection": [
+    "DiskDet.StripIdentified"
+  ],
+  "DiskDet.StripDiskLaw": [
+    "DiskDet.HarmonicComparison",
+    "DiskDet.SemicirclePerimeterIntegral"
+  ],
+  "DiskDet.StripDiskMean": [
+    "DiskDet.StripRamp",
+    "DiskDet.StripTiltTransport"
+  ],
+  "DiskDet.StripDiskNormalization": [
+    "DiskDet.StripOriginalDisk"
+  ],
+  "DiskDet.StripDiskProfile": [
+    "DiskDet.SemicirclePinDefect",
+    "DiskDet.StripDiskTransport"
+  ],
+  "DiskDet.StripDiskTransport": [
+    "DiskDet.StripDiskMean"
+  ],
+  "DiskDet.StripDrift": [
+    "DiskDet.StripConvergence"
+  ],
+  "DiskDet.StripDriftCut": [
+    "DiskDet.StripSurvivalKernel"
+  ],
+  "DiskDet.StripDriftMaximum": [
+    "DiskDet.StripSublinear"
+  ],
+  "DiskDet.StripDriver": [
+    "DiskDet.StripApplication",
+    "DiskDet.StripBrownian"
+  ],
+  "DiskDet.StripEachHalf": [
+    "DiskDet.StripWindowLimit"
+  ],
+  "DiskDet.StripEdges": [
+    "DiskDet.CriticalSemicircle",
+    "DiskDet.StripLevel",
+    "DiskDet.StripRestriction"
+  ],
+  "DiskDet.StripEntranceLaw": [
+    "DiskDet.StripEntranceLimit"
+  ],
+  "DiskDet.StripEntranceLimit": [
+    "DiskDet.StripHistoryStep"
+  ],
+  "DiskDet.StripEntranceTest": [
+    "DiskDet.StripProbeStep"
+  ],
+  "DiskDet.StripEnvelope": [
+    "DiskDet.StripMeshCost"
+  ],
+  "DiskDet.StripFamilyShift": [
+    "DiskDet.StripGaussianFamily"
+  ],
+  "DiskDet.StripField": [
+    "DiskDet.ChartScale",
+    "DiskDet.StripComparison",
+    "DiskDet.StripGaussian"
+  ],
+  "DiskDet.StripFinite": [
+    "DiskDet.StripBands"
+  ],
+  "DiskDet.StripFirstPassage": [
+    "DiskDet.StripSurvivalRate"
+  ],
+  "DiskDet.StripFixed": [
+    "DiskDet.StripTimes"
+  ],
+  "DiskDet.StripFreeLength": [
+    "DiskDet.StripProjectedLimit",
+    "DiskDet.StripTwoPoles"
+  ],
+  "DiskDet.StripFreezeProfile": [
+    "DiskDet.OpticalBoundTransport"
+  ],
+  "DiskDet.StripFullIndependent": [
+    "DiskDet.StripCombineMove",
+    "DiskDet.StripMoveCritical",
+    "DiskDet.StripMoveField"
+  ],
+  "DiskDet.StripFutureLaw": [
+    "DiskDet.StripCutTime"
+  ],
+  "DiskDet.StripGaussian": [
+    "DiskDet.StripOrbit"
+  ],
+  "DiskDet.StripGaussianBlock": [
+    "DiskDet.StripGaussianSquare"
+  ],
+  "DiskDet.StripGaussianFamily": [
+    "DiskDet.StripDriftMaximum"
+  ],
+  "DiskDet.StripGaussianSquare": [
+    "DiskDet.StripKilledTransition"
+  ],
+  "DiskDet.StripGaussianTime": [
+    "DiskDet.SemicircleFirstChaos",
+    "DiskDet.StripCovariance"
+  ],
+  "DiskDet.StripGreen": [
+    "DiskDet.SemicircleZoom",
+    "DiskDet.SobolevPotential",
+    "DiskDet.StripTrace"
+  ],
+  "DiskDet.StripGridConvergence": [
+    "DiskDet.StripGridTally"
+  ],
+  "DiskDet.StripGridFactor": [
+    "DiskDet.StripGridTests"
+  ],
+  "DiskDet.StripGridLimit": [
+    "DiskDet.StripGridPeak"
+  ],
+  "DiskDet.StripGridPeak": [
+    "DiskDet.StripRadialCriterion"
+  ],
+  "DiskDet.StripGridProduct": [
+    "DiskDet.StripGridSides"
+  ],
+  "DiskDet.StripGridRecord": [
+    "DiskDet.StripGridLimit"
+  ],
+  "DiskDet.StripGridResample": [
+    "DiskDet.StripConditionedCut"
+  ],
+  "DiskDet.StripGridSides": [
+    "DiskDet.StripGridWeight"
+  ],
+  "DiskDet.StripGridTally": [
+    "DiskDet.StripGridRecord"
+  ],
+  "DiskDet.StripGridTests": [
+    "DiskDet.StripGridProduct"
+  ],
+  "DiskDet.StripGridWeight": [
+    "DiskDet.StripGridConvergence"
+  ],
+  "DiskDet.StripHalfBands": [
+    "DiskDet.StripCentral"
+  ],
+  "DiskDet.StripHistoryStep": [
+    "DiskDet.StripObservableStep"
+  ],
+  "DiskDet.StripHorizontal": [
+    "DiskDet.StripPeakWindow"
+  ],
+  "DiskDet.StripIdentified": [
+    "DiskDet.StripRadialLaw"
+  ],
+  "DiskDet.StripIncrements": [
+    "DiskDet.StripGaussianTime"
+  ],
+  "DiskDet.StripIndependence": [
+    "DiskDet.StripIncrements"
+  ],
+  "DiskDet.StripIndependentHalves": [
+    "DiskDet.StripDiskCorrection"
+  ],
+  "DiskDet.StripInputB": [
+    "DiskDet.StripMovingGlobal",
+    "DiskDet.StripMovingSplit"
+  ],
+  "DiskDet.StripInputC": [
+    "DiskDet.StripOriginalRecipe"
+  ],
+  "DiskDet.StripIntegrability": [
+    "DiskDet.StripLimit",
+    "DiskDet.StripProbability"
+  ],
+  "DiskDet.StripIntegral": [
+    "DiskDet.Loops",
+    "DiskDet.StripTruncation"
+  ],
+  "DiskDet.StripInversion": [
+    "DiskDet.StripBrownian",
+    "DiskDet.StripDilation",
+    "DiskDet.StripTwoPoles"
+  ],
+  "DiskDet.StripJacobian": [
+    "DiskDet.StripPinnedLength"
+  ],
+  "DiskDet.StripJoint": [
+    "DiskDet.StripDiffuse",
+    "DiskDet.StripIntegrability",
+    "DiskDet.StripPassage"
+  ],
+  "DiskDet.StripJointFuture": [
+    "DiskDet.StripLinkedPaths"
+  ],
+  "DiskDet.StripJointPoles": [
+    "DiskDet.StripChangePin"
+  ],
+  "DiskDet.StripJointRadial": [
+    "DiskDet.StripCenteredLaw",
+    "DiskDet.StripFullIndependent",
+    "DiskDet.StripJointPoles"
+  ],
+  "DiskDet.StripJointRestart": [
+    "DiskDet.StripJointFuture"
+  ],
+  "DiskDet.StripJointTest": [
+    "DiskDet.StripEntranceTest"
+  ],
+  "DiskDet.StripKernels": [
+    "DiskDet.StripRemoval"
+  ],
+  "DiskDet.StripKilledTransition": [
+    "DiskDet.StripPrefixTilt"
+  ],
+  "DiskDet.StripLateral": [
+    "DiskDet.StripWindowCoupling"
+  ],
+  "DiskDet.StripLateralLaw": [
+    "DiskDet.StripJointRadial"
+  ],
+  "DiskDet.StripLevel": [
+    "DiskDet.StripJacobian"
+  ],
+  "DiskDet.StripLimit": [
+    "DiskDet.RechartLimit",
+    "DiskDet.StripBiasLimit"
+  ],
+  "DiskDet.StripLine": [
+    "DiskDet.Loops",
+    "DiskDet.StripIntegral"
+  ],
+  "DiskDet.StripLineChart": [
+    "DiskDet.StripWindowLaw"
+  ],
+  "DiskDet.StripLinkedPaths": [
+    "DiskDet.StripJointTest"
+  ],
+  "DiskDet.StripLocalDual": [
+    "DiskDet.StripLocalFunction"
+  ],
+  "DiskDet.StripLocalFunction": [
+    "DiskDet.ChartDualTransport"
+  ],
+  "DiskDet.StripMeander": [
+    "DiskDet.StripPeakIndependent"
+  ],
+  "DiskDet.StripMeanderLaw": [
+    "DiskDet.StripMeander"
+  ],
+  "DiskDet.StripMeshControl": [
+    "DiskDet.StripMeshTail"
+  ],
+  "DiskDet.StripMeshCost": [
+    "DiskDet.StripDriver"
+  ],
+  "DiskDet.StripMeshLimit": [
+    "DiskDet.StripMeshSteps"
+  ],
+  "DiskDet.StripMeshSteps": [
+    "DiskDet.StripMeshControl"
+  ],
+  "DiskDet.StripMeshTail": [
+    "DiskDet.StripIndependence"
+  ],
+  "DiskDet.StripMirrorCut": [
+    "DiskDet.StripMirrorEndpoint"
+  ],
+  "DiskDet.StripMirrorEndpoint": [
+    "DiskDet.StripStayExpectation"
+  ],
+  "DiskDet.StripMirrorLaw": [
+    "DiskDet.StripMirrorTest"
+  ],
+  "DiskDet.StripMirrorLimit": [
+    "DiskDet.StripMirrorSum"
+  ],
+  "DiskDet.StripMirrorSum": [
+    "DiskDet.StripMirrorCut"
+  ],
+  "DiskDet.StripMirrorTest": [
+    "DiskDet.StripMirrorLimit"
+  ],
+  "DiskDet.StripModification": [
+    "DiskDet.StripMeshLimit"
+  ],
+  "DiskDet.StripMomentDetermine": [
+    "DiskDet.StripProbeAlgebra"
+  ],
+  "DiskDet.StripMomentDriver": [
+    "DiskDet.StripMomentShift"
+  ],
+  "DiskDet.StripMomentPeel": [
+    "DiskDet.StripScalarStep"
+  ],
+  "DiskDet.StripMomentRecursion": [
+    "DiskDet.StripMomentPeel"
+  ],
+  "DiskDet.StripMomentShift": [
+    "DiskDet.StripMomentRecursion"
+  ],
+  "DiskDet.StripMomentTests": [
+    "DiskDet.StripEntranceLaw"
+  ],
+  "DiskDet.StripMoveBand": [
+    "DiskDet.StripMoveBounds"
+  ],
+  "DiskDet.StripMoveBounds": [
+    "DiskDet.StripAdjustedLength",
+    "DiskDet.StripMoveDensity"
+  ],
+  "DiskDet.StripMoveCritical": [
+    "DiskDet.StripAssembled",
+    "DiskDet.StripMoveBand"
+  ],
+  "DiskDet.StripMoveDensity": [
+    "DiskDet.StripMoveWindow"
+  ],
+  "DiskDet.StripMoveField": [
+    "DiskDet.StripPinnedRead"
+  ],
+  "DiskDet.StripMoveWindow": [
+    "DiskDet.StripTiltTransport"
+  ],
+  "DiskDet.StripMovingAction": [
+    "DiskDet.StripMovingPair"
+  ],
+  "DiskDet.StripMovingAllMass": [
+    "DiskDet.StripMovingTwoPoles"
+  ],
+  "DiskDet.StripMovingBalance": [
+    "DiskDet.StripMovingDecoded"
+  ],
+  "DiskDet.StripMovingBand": [
+    "DiskDet.StripMovingMarkedLaw"
+  ],
+  "DiskDet.StripMovingBulk": [
+    "DiskDet.StripMovingProbe"
+  ],
+  "DiskDet.StripMovingCancel": [
+    "DiskDet.StripMovingExistence"
+  ],
+  "DiskDet.StripMovingCharge": [
+    "DiskDet.StripMovingDiffuse"
+  ],
+  "DiskDet.StripMovingChart": [
+    "DiskDet.StripMovingPath"
+  ],
+  "DiskDet.StripMovingCircle": [
+    "DiskDet.StripMovingMultiplier"
+  ],
+  "DiskDet.StripMovingDecode": [
+    "DiskDet.StripMovingAllMass"
+  ],
+  "DiskDet.StripMovingDecoded": [
+    "DiskDet.StripMovingPairReader"
+  ],
+  "DiskDet.StripMovingDensity": [
+    "DiskDet.StripMovingLengthBase"
+  ],
+  "DiskDet.StripMovingDiffuse": [
+    "DiskDet.StripMovingWindow"
+  ],
+  "DiskDet.StripMovingEndpoint": [
+    "DiskDet.StripMovingLimit"
+  ],
+  "DiskDet.StripMovingEnds": [
+    "DiskDet.StripMovingChart"
+  ],
+  "DiskDet.StripMovingExistence": [
+    "DiskDet.StripInputC",
+    "DiskDet.StripMovingValid"
+  ],
+  "DiskDet.StripMovingField": [
+    "DiskDet.StripMovingEnds"
+  ],
+  "DiskDet.StripMovingFixedTriple": [
+    "DiskDet.StripMovingDecode"
+  ],
+  "DiskDet.StripMovingForm": [
+    "DiskDet.StripMovingExistence"
+  ],
+  "DiskDet.StripMovingFresh": [
+    "DiskDet.StripMovingExistence"
+  ],
+  "DiskDet.StripMovingGeometry": [
+    "DiskDet.StripMovingScore"
+  ],
+  "DiskDet.StripMovingGlobal": [
+    "DiskDet.SpectralNormalization",
+    "DiskDet.StripMovingEndpoint"
+  ],
+  "DiskDet.StripMovingHarmonic": [
+    "DiskDet.StripMovingProbe"
+  ],
+  "DiskDet.StripMovingHeight": [
+    "DiskDet.StripMovingLaw"
+  ],
+  "DiskDet.StripMovingIdentification": [
+    "DiskDet.StripMovingTargetLaw"
+  ],
+  "DiskDet.StripMovingIntegral": [
+    "DiskDet.StripMovingHeight"
+  ],
+  "DiskDet.StripMovingLaw": [
+    "DiskDet.StripMovingAction"
+  ],
+  "DiskDet.StripMovingLengthBase": [
+    "DiskDet.StripMovingCircle"
+  ],
+  "DiskDet.StripMovingLimit": [
+    "DiskDet.StripMovingOrdinary"
+  ],
+  "DiskDet.StripMovingMarkedEmbedding": [
+    "DiskDet.StripMovingRecordScale"
+  ],
+  "DiskDet.StripMovingMarkedLaw": [
+    "DiskDet.StripMovingThirdMark"
+  ],
+  "DiskDet.StripMovingMean": [
+    "DiskDet.StripMovingBulk",
+    "DiskDet.StripMovingHarmonic"
+  ],
+  "DiskDet.StripMovingMeasure": [
+    "DiskDet.StripMovingDensity"
+  ],
+  "DiskDet.StripMovingMultiplier": [
+    "DiskDet.RadialIdentification",
+    "DiskDet.StripMovingField"
+  ],
+  "DiskDet.StripMovingNormalization": [
+    "DiskDet.StripMovingBalance"
+  ],
+  "DiskDet.StripMovingOrbit": [
+    "DiskDet.StripMovingIntegral"
+  ],
+  "DiskDet.StripMovingOrdinary": [
+    "DiskDet.StripMovingIdentification"
+  ],
+  "DiskDet.StripMovingPair": [
+    "DiskDet.StripMovingMeasure"
+  ],
+  "DiskDet.StripMovingPairReader": [
+    "DiskDet.StripMovingGeometry",
+    "DiskDet.StripMovingWindows"
+  ],
+  "DiskDet.StripMovingPath": [
+    "DiskDet.StripMovingMean"
+  ],
+  "DiskDet.StripMovingPlaced": [
+    "DiskDet.StripMovingScale"
+  ],
+  "DiskDet.StripMovingPlacedField": [
+    "DiskDet.StripMovingPlaced"
+  ],
+  "DiskDet.StripMovingProbe": [
+    "DiskDet.StripMovingTrace"
+  ],
+  "DiskDet.StripMovingRecordScale": [
+    "DiskDet.StripInputB"
+  ],
+  "DiskDet.StripMovingSample": [
+    "DiskDet.StripOriginalChart"
+  ],
+  "DiskDet.StripMovingScale": [
+    "DiskDet.StripMovingSize"
+  ],
+  "DiskDet.StripMovingScore": [
+    "DiskDet.StripMovingCharge"
+  ],
+  "DiskDet.StripMovingSize": [
+    "DiskDet.StripMovingStable",
+    "DiskDet.StripMovingSupportLaw"
+  ],
+  "DiskDet.StripMovingSplit": [
+    "DiskDet.StripMovingEndpoint"
+  ],
+  "DiskDet.StripMovingStable": [
+    "DiskDet.StripMovingUnit"
+  ],
+  "DiskDet.StripMovingSupercritical": [
+    "DiskDet.StripMovingGlobal"
+  ],
+  "DiskDet.StripMovingSupport": [
+    "DiskDet.StripMovingExistence"
+  ],
+  "DiskDet.StripMovingSupportLaw": [
+    "DiskDet.StripMovingForm",
+    "DiskDet.StripMovingSupport"
+  ],
+  "DiskDet.StripMovingTargetBand": [
+    "DiskDet.StripMovingBand"
+  ],
+  "DiskDet.StripMovingTargetLaw": [
+    "DiskDet.StripMovingPlacedField",
+    "DiskDet.StripMovingTargetTest"
+  ],
+  "DiskDet.StripMovingTargetTest": [
+    "DiskDet.StripMovingPlaced"
+  ],
+  "DiskDet.StripMovingThirdMark": [
+    "DiskDet.StripMovingFixedTriple"
+  ],
+  "DiskDet.StripMovingTrace": [
+    "DiskDet.StripMovingSample"
+  ],
+  "DiskDet.StripMovingTwoPoles": [
+    "DiskDet.StripMovingOrbit"
+  ],
+  "DiskDet.StripMovingUnit": [
+    "DiskDet.StripMovingCancel",
+    "DiskDet.StripMovingFresh"
+  ],
+  "DiskDet.StripMovingValid": [
+    "DiskDet.StripMovingNormalization"
+  ],
+  "DiskDet.StripMovingWindow": [
+    "DiskDet.StripMovingTargetBand"
+  ],
+  "DiskDet.StripMovingWindowTest": [
+    "DiskDet.StripMovingCharge"
+  ],
+  "DiskDet.StripMovingWindows": [
+    "DiskDet.StripMovingWindowTest"
+  ],
+  "DiskDet.StripNormHalves": [
+    "DiskDet.StripAssembledLaw",
+    "DiskDet.StripBrownianHalves",
+    "DiskDet.StripRearrange"
+  ],
+  "DiskDet.StripNormSymmetry": [
+    "DiskDet.StripNormHalves"
+  ],
+  "DiskDet.StripObservableStep": [
+    "DiskDet.StripJointRestart"
+  ],
+  "DiskDet.StripOrbit": [
+    "DiskDet.HalfPlane",
+    "DiskDet.StripDisintegration"
+  ],
+  "DiskDet.StripOriginal": [
+    "DiskDet.StripHalfBands"
+  ],
+  "DiskDet.StripOriginalAmbient": [
+    "DiskDet.StripDiskNormalization"
+  ],
+  "DiskDet.StripOriginalBands": [
+    "DiskDet.StripOriginalChart"
+  ],
+  "DiskDet.StripOriginalChart": [
+    "DiskDet.StripOriginalAmbient"
+  ],
+  "DiskDet.StripOriginalDisk": [
+    "DiskDet.StripOriginalLaw"
+  ],
+  "DiskDet.StripOriginalGlue": [
+    "DiskDet.StripOriginalBands"
+  ],
+  "DiskDet.StripOriginalLaw": [
+    "DiskDet.StripIndependentHalves"
+  ],
+  "DiskDet.StripOriginalRecipe": [
+    "DiskDet.StripOriginalVersions"
+  ],
+  "DiskDet.StripOriginalVersions": [
+    "DiskDet.StripOriginalGlue"
+  ],
+  "DiskDet.StripOscillation": [
+    "DiskDet.StripEnvelope"
+  ],
+  "DiskDet.StripOvershoot": [
+    "DiskDet.StripCrossingSum"
+  ],
+  "DiskDet.StripPassage": [
+    "DiskDet.StripProbability",
+    "DiskDet.StripWindows"
+  ],
+  "DiskDet.StripPathBound": [
+    "DiskDet.StripOscillation"
+  ],
+  "DiskDet.StripPeakAll": [
+    "DiskDet.StripSegmentCover"
+  ],
+  "DiskDet.StripPeakBias": [
+    "DiskDet.StripPeakMirror",
+    "DiskDet.StripPeakStamp"
+  ],
+  "DiskDet.StripPeakIndependent": [
+    "DiskDet.StripGridFactor"
+  ],
+  "DiskDet.StripPeakMass": [
+    "DiskDet.StripPathBound",
+    "DiskDet.StripRadialPalm"
+  ],
+  "DiskDet.StripPeakMirror": [
+    "DiskDet.StripPeakMass",
+    "DiskDet.StripRecut"
+  ],
+  "DiskDet.StripPeakReflect": [
+    "DiskDet.StripPeakBias"
+  ],
+  "DiskDet.StripPeakStamp": [
+    "DiskDet.StripPeakMass"
+  ],
+  "DiskDet.StripPeakSymmetry": [
+    "DiskDet.StripCenteredLaw",
+    "DiskDet.StripPeakReflect"
+  ],
+  "DiskDet.StripPeakTime": [
+    "DiskDet.StripUniqueMaximum"
+  ],
+  "DiskDet.StripPeakWindow": [
+    "DiskDet.StripRadialStationary"
+  ],
+  "DiskDet.StripPinCost": [
+    "DiskDet.StripPathBound"
+  ],
+  "DiskDet.StripPinError": [
+    "DiskDet.StripPinReadback"
+  ],
+  "DiskDet.StripPinObservation": [
+    "DiskDet.StripFreeLength"
+  ],
+  "DiskDet.StripPinReadback": [
+    "DiskDet.StripPinObservation"
+  ],
+  "DiskDet.StripPinnedLength": [
+    "DiskDet.RadialIdentification",
+    "DiskDet.StripFixed",
+    "DiskDet.StripPinnedMoment"
+  ],
+  "DiskDet.StripPinnedMoment": [
+    "DiskDet.SemicircleFull",
+    "DiskDet.StripReserve",
+    "DiskDet.StripTwoPoles"
+  ],
+  "DiskDet.StripPinnedRead": [
+    "DiskDet.StripDiskProfile"
+  ],
+  "DiskDet.StripPinning": [
+    "DiskDet.StripField"
+  ],
+  "DiskDet.StripPoleDisintegration": [
+    "DiskDet.StripRebuildField"
+  ],
+  "DiskDet.StripPoleLength": [
+    "DiskDet.StripAdjustedLength",
+    "DiskDet.StripField"
+  ],
+  "DiskDet.StripPrefixTilt": [
+    "DiskDet.StripMirrorLaw"
+  ],
+  "DiskDet.StripProbability": [
+    "DiskDet.StripFinite"
+  ],
+  "DiskDet.StripProbeAlgebra": [
+    "DiskDet.StripRadialSupport"
+  ],
+  "DiskDet.StripProbeImage": [
+    "DiskDet.StripRadialQuotient"
+  ],
+  "DiskDet.StripProbeIntegral": [
+    "DiskDet.StripProbeImage"
+  ],
+  "DiskDet.StripProbeStep": [
+    "DiskDet.StripProbeIntegral"
+  ],
+  "DiskDet.StripProfile": [
+    "DiskDet.StripCoordinates"
+  ],
+  "DiskDet.StripProjectedLimit": [
+    "DiskDet.StripAssembled"
+  ],
+  "DiskDet.StripProjection": [
+    "DiskDet.StripKernels"
+  ],
+  "DiskDet.StripRadial": [
+    "DiskDet.StripDiskLaw"
+  ],
+  "DiskDet.StripRadialCriterion": [
+    "DiskDet.StripNormSymmetry",
+    "DiskDet.StripPeakSymmetry"
+  ],
+  "DiskDet.StripRadialLaw": [
+    "DiskDet.StripMomentDetermine"
+  ],
+  "DiskDet.StripRadialPalm": [
+    "DiskDet.StripHorizontal"
+  ],
+  "DiskDet.StripRadialQuotient": [
+    "DiskDet.StripGaussianBlock"
+  ],
+  "DiskDet.StripRadialStationary": [
+    "DiskDet.StripAnchor"
+  ],
+  "DiskDet.StripRadialSupport": [
+    "DiskDet.StripMomentDriver"
+  ],
+  "DiskDet.StripRamp": [
+    "DiskDet.StripFamilyShift"
+  ],
+  "DiskDet.StripRationalCut": [
+    "DiskDet.StripCutPair"
+  ],
+  "DiskDet.StripRearrange": [
+    "DiskDet.StripTiltTransport"
+  ],
+  "DiskDet.StripReattach": [
+    "DiskDet.SemicircleBoundary",
+    "DiskDet.StripSupport",
+    "DiskDet.StripTransfer"
+  ],
+  "DiskDet.StripRebuildField": [
+    "DiskDet.StripRebuildLength"
+  ],
+  "DiskDet.StripRebuildLength": [
+    "DiskDet.StripLateralLaw"
+  ],
+  "DiskDet.StripRebuildNorm": [
+    "DiskDet.StripAssembled",
+    "DiskDet.StripPoleDisintegration"
+  ],
+  "DiskDet.StripRecenter": [
+    "DiskDet.StripPeakTime"
+  ],
+  "DiskDet.StripRecut": [
+    "DiskDet.StripRecenter"
+  ],
+  "DiskDet.StripReflection": [
+    "DiskDet.StripReattach"
+  ],
+  "DiskDet.StripRegion": [
+    "DiskDet.StripLineChart"
+  ],
+  "DiskDet.StripRegular": [
+    "DiskDet.StripDilation",
+    "DiskDet.StripHalfBands",
+    "DiskDet.StripLine"
+  ],
+  "DiskDet.StripRemoval": [
+    "DiskDet.StripEdges"
+  ],
+  "DiskDet.StripRescale": [
+    "DiskDet.StripLimit",
+    "DiskDet.ThreePointWeight"
+  ],
+  "DiskDet.StripReserve": [
+    "DiskDet.StripCircleMoment"
+  ],
+  "DiskDet.StripResidual": [
+    "DiskDet.StripFamilyShift",
+    "DiskDet.StripPinError"
+  ],
+  "DiskDet.StripRestore": [
+    "DiskDet.StripJacobian"
+  ],
+  "DiskDet.StripRestriction": [
+    "DiskDet.StripFixed"
+  ],
+  "DiskDet.StripSampling": [
+    "DiskDet.Loops",
+    "DiskDet.StripProbability"
+  ],
+  "DiskDet.StripScalarKernel": [
+    "DiskDet.StripMomentTests"
+  ],
+  "DiskDet.StripScalarStep": [
+    "DiskDet.StripScalarKernel"
+  ],
+  "DiskDet.StripScale": [
+    "DiskDet.StripCovariance",
+    "DiskDet.StripIndependence"
+  ],
+  "DiskDet.StripScaleTime": [
+    "DiskDet.StripPeakMass",
+    "DiskDet.StripRecut"
+  ],
+  "DiskDet.StripSegmentCost": [
+    "DiskDet.StripScaleTime"
+  ],
+  "DiskDet.StripSegmentCover": [
+    "DiskDet.StripSegmentCost"
+  ],
+  "DiskDet.StripSeries": [
+    "DiskDet.StripRadial"
+  ],
+  "DiskDet.StripStayCut": [
+    "DiskDet.StripConditionalFuture"
+  ],
+  "DiskDet.StripStayExpectation": [
+    "DiskDet.StripStayCut"
+  ],
+  "DiskDet.StripSublinear": [
+    "DiskDet.StripInversion"
+  ],
+  "DiskDet.StripSupport": [
+    "DiskDet.StripProjection"
+  ],
+  "DiskDet.StripSurvivalKernel": [
+    "DiskDet.StripCrossingUniform"
+  ],
+  "DiskDet.StripSurvivalRate": [
+    "DiskDet.StripSurvivalSides"
+  ],
+  "DiskDet.StripSurvivalSides": [
+    "DiskDet.StripMeanderLaw"
+  ],
+  "DiskDet.StripTie": [
+    "DiskDet.StripRamp"
+  ],
+  "DiskDet.StripTiltDirection": [
+    "DiskDet.StripCompareLines",
+    "DiskDet.StripResidual"
+  ],
+  "DiskDet.StripTiltEvent": [
+    "DiskDet.StripTiltLimit"
+  ],
+  "DiskDet.StripTiltFactor": [
+    "DiskDet.StripTiltEvent"
+  ],
+  "DiskDet.StripTiltLimit": [
+    "DiskDet.StripTiltWindow"
+  ],
+  "DiskDet.StripTiltMove": [
+    "DiskDet.StripTiltPath"
+  ],
+  "DiskDet.StripTiltPath": [
+    "DiskDet.StripRecut",
+    "DiskDet.StripTiltSum"
+  ],
+  "DiskDet.StripTiltSum": [
+    "DiskDet.StripTiltFactor"
+  ],
+  "DiskDet.StripTiltTransport": [
+    "DiskDet.StripTiltMove"
+  ],
+  "DiskDet.StripTiltWindow": [
+    "DiskDet.StripTiltDirection"
+  ],
+  "DiskDet.StripTimes": [
+    "DiskDet.StripLateral",
+    "DiskDet.StripProfile"
+  ],
+  "DiskDet.StripTrace": [
+    "DiskDet.DiameterLaw",
+    "DiskDet.SemicircleZoom",
+    "DiskDet.SobolevPotential"
+  ],
+  "DiskDet.StripTransfer": [
+    "DiskDet.StripRestore"
+  ],
+  "DiskDet.StripTruncation": [
+    "DiskDet.Loops",
+    "DiskDet.StripSampling"
+  ],
+  "DiskDet.StripTwoPoles": [
+    "DiskDet.StripCayley"
+  ],
+  "DiskDet.StripUniqueMaximum": [
+    "DiskDet.StripTie"
+  ],
+  "DiskDet.StripWeakUniform": [
+    "DiskDet.StripWeightedStay"
+  ],
+  "DiskDet.StripWeightedStay": [
+    "DiskDet.StripContinuousStay"
+  ],
+  "DiskDet.StripWindowCoupling": [
+    "DiskDet.StripDrift"
+  ],
+  "DiskDet.StripWindowLaw": [
+    "DiskDet.StripRegular"
+  ],
+  "DiskDet.StripWindowLimit": [
+    "DiskDet.StripDiscrepancy"
+  ],
+  "DiskDet.StripWindows": [
+    "DiskDet.StripDiagonal",
+    "DiskDet.StripFinite"
+  ],
+  "DiskDet.SubcriticalBias": [
+    "DiskDet.InversePerimeter",
+    "DiskDet.NonnegativeBias"
+  ],
+  "DiskDet.SubcriticalCircle": [
+    "DiskDet.RealRadiusCauchy"
+  ],
+  "DiskDet.SubcriticalRecovery": [
+    "DiskDet.DiskInsertionField",
+    "DiskDet.HarmonicLocal",
+    "DiskDet.ModeCutoffLength",
+    "DiskDet.SeriesReadback"
+  ],
+  "DiskDet.SubcriticalTranslation": [
+    "DiskDet.CameronMartin",
+    "DiskDet.TranslationTail"
+  ],
+  "DiskDet.SupercriticalChart": [
+    "DiskDet.FamilyIdentification"
+  ],
+  "DiskDet.SupercriticalMarks": [
+    "DiskDet.SupercriticalChart"
+  ],
+  "DiskDet.TailTransfer": [
+    "DiskDet.VaryingProjection"
+  ],
+  "DiskDet.TailTransform": [
+    "DiskDet.HeatTailFubini"
+  ],
+  "DiskDet.TestDiagonal": [
+    "DiskDet.WeakRiesz"
+  ],
+  "DiskDet.TestedMultiplier": [
+    "DiskDet.WaveBessel"
+  ],
+  "DiskDet.ThickCarrier": [
+    "DiskDet.ThickMass",
+    "DiskDet.ThickSums"
+  ],
+  "DiskDet.ThickDimension": [
+    "DiskDet.ThickCarrier"
+  ],
+  "DiskDet.ThickGaussian": [
+    "DiskDet.CircleAtomless"
+  ],
+  "DiskDet.ThickGrid": [
+    "DiskDet.FrostmanDiameter"
+  ],
+  "DiskDet.ThickMass": [
+    "DiskDet.ThickGaussian",
+    "DiskDet.ThickGrid"
+  ],
+  "DiskDet.ThickSums": [
+    "DiskDet.ThickGaussian",
+    "DiskDet.ThickGrid"
+  ],
+  "DiskDet.ThreeDistances": [
+    "DiskDet.ModeChange",
+    "DiskDet.NormalizedCircle"
+  ],
+  "DiskDet.ThreePointCoupling": [
+    "DiskDet.ThreePointEnsemble"
+  ],
+  "DiskDet.ThreePointEnsemble": [
+    "DiskDet.ThreePointSample"
+  ],
+  "DiskDet.ThreePointIdentification": [
+    "DiskDet.InsertionIdentity",
+    "DiskDet.MarkedRadialLaw",
+    "DiskDet.MarkedRadialTranslation"
+  ],
+  "DiskDet.ThreePointObservation": [
+    "DiskDet.ThreePointCoupling"
+  ],
+  "DiskDet.ThreePointReadout": [
+    "DiskDet.ThreePointWeight"
+  ],
+  "DiskDet.ThreePointSample": [
+    "DiskDet.DiskPerimeter",
+    "DiskDet.RadialWeighting"
+  ],
+  "DiskDet.ThreePointWeight": [
+    "DiskDet.ThreePointObservation"
+  ],
+  "DiskDet.TightCompactness": [
+    "DiskDet.CompactProbability",
+    "DiskDet.TightEmbedding"
+  ],
+  "DiskDet.TightEmbedding": [
+    "DiskDet.CountableCube"
+  ],
+  "DiskDet.TorusCharacter": [
+    "DiskDet.FourierIBP"
+  ],
+  "DiskDet.TorusTrace": [
+    "DiskDet.FourierTrace"
+  ],
+  "DiskDet.TraceCriterion": [
+    "DiskDet.HeatFinitePart"
+  ],
+  "DiskDet.TraceDerivative": [
+    "DiskDet.CutoffVariation"
+  ],
+  "DiskDet.TraceMeasurability": [
+    "DiskDet.AveragedHeat",
+    "DiskDet.TracePolynomial"
+  ],
+  "DiskDet.TracePolynomial": [
+    "DiskDet.HeatPolynomial"
+  ],
+  "DiskDet.TraceRatio": [
+    "DiskDet.TraceCriterion"
+  ],
+  "DiskDet.TranslationCritical": [
+    "DiskDet.TranslationDensity"
+  ],
+  "DiskDet.TranslationDensity": [
+    "DiskDet.CorrectionLimit",
+    "DiskDet.TranslationTail"
+  ],
+  "DiskDet.TranslationPassage": [
+    "DiskDet.BoundaryBorel",
+    "DiskDet.ModeChangeCritical",
+    "DiskDet.TranslationCritical"
+  ],
+  "DiskDet.TranslationTail": [
+    "DiskDet.ConditionalTail",
+    "DiskDet.HarmonicEnergy"
+  ],
+  "DiskDet.TransportZeta": [
+    "DiskDet.DeterminantScale",
+    "DiskDet.InsertedContinuation",
+    "DiskDet.SpectralAnalytic",
+    "DiskDet.ZetaIdentity"
+  ],
+  "DiskDet.TrimPotential": [
+    "DiskDet.LogLayers"
+  ],
+  "DiskDet.TrimProbability": [
+    "DiskDet.HeadEnergy"
+  ],
+  "DiskDet.TwoCharge": [
+    "DiskDet.SequenceLaw"
+  ],
+  "DiskDet.UniformEmbedding": [],
+  "DiskDet.UniformEmbeddingLift": [],
+  "DiskDet.UniformEmbeddingTheorem": [
+    "DiskDet.ModeChangeParameters",
+    "DiskDet.UniformEmbedding",
+    "DiskDet.UniformEmbeddingLift"
+  ],
+  "DiskDet.UniformExpansion": [
+    "DiskDet.HeatCoefficient",
+    "DiskDet.SpectralAnomaly"
+  ],
+  "DiskDet.UniformHarmonic": [
+    "DiskDet.ClusterWeighting",
+    "DiskDet.UniformProjection"
+  ],
+  "DiskDet.UniformHeat": [
+    "DiskDet.HeatComparison",
+    "DiskDet.UniformSpectrum"
+  ],
+  "DiskDet.UniformProjection": [
+    "DiskDet.RetainedLaw",
+    "DiskDet.VaryingProjection"
+  ],
+  "DiskDet.UniformSpectrum": [
+    "DiskDet.InsertedHeat"
+  ],
+  "DiskDet.UnmodifiedBoundary": [
+    "DiskDet.UniformEmbedding"
+  ],
+  "DiskDet.Unrestricted": [
+    "DiskDet.FullField",
+    "DiskDet.FullFieldGaussian"
+  ],
+  "DiskDet.UpperApprox": [
+    "DiskDet.UpperPinning"
+  ],
+  "DiskDet.UpperBasis": [
+    "DiskDet.UpperModes"
+  ],
+  "DiskDet.UpperCayley": [
+    "DiskDet.SemicircleChart",
+    "DiskDet.SobolevDisk"
+  ],
+  "DiskDet.UpperCurl": [
+    "DiskDet.UpperEnergy"
+  ],
+  "DiskDet.UpperEnergy": [
+    "DiskDet.CurlFree",
+    "DiskDet.UpperTests"
+  ],
+  "DiskDet.UpperGaussian": [
+    "DiskDet.NeumannLaw",
+    "DiskDet.UpperLiouville"
+  ],
+  "DiskDet.UpperLiouville": [
+    "DiskDet.UpperPullback"
+  ],
+  "DiskDet.UpperModes": [
+    "DiskDet.UpperApprox",
+    "DiskDet.UpperCurl"
+  ],
+  "DiskDet.UpperPinning": [
+    "DiskDet.UpperLiouville"
+  ],
+  "DiskDet.UpperPullback": [
+    "DiskDet.DiameterLaw",
+    "DiskDet.UpperTests"
+  ],
+  "DiskDet.UpperSeries": [
+    "DiskDet.UpperBasis",
+    "DiskDet.UpperGaussian"
+  ],
+  "DiskDet.UpperTests": [
+    "DiskDet.UpperCayley"
+  ],
+  "DiskDet.VariationMatrix": [
+    "DiskDet.ResolventDisk"
+  ],
+  "DiskDet.VaryingProjection": [
+    "DiskDet.ProjectionLimit"
+  ],
+  "DiskDet.WallChangeLipschitz": [
+    "DiskDet.DiskGreenError"
+  ],
+  "DiskDet.WaveBessel": [
+    "DiskDet.DiskAnomaly",
+    "DiskDet.PoleNormalize"
+  ],
+  "DiskDet.WeakCurl": [
+    "DiskDet.SobolevDisk"
+  ],
+  "DiskDet.WeakGradient": [
+    "DiskDet.DiskSupport",
+    "DiskDet.NeumannArea"
+  ],
+  "DiskDet.WeakQuotient": [
+    "DiskDet.BoundaryAverage"
+  ],
+  "DiskDet.WeakRiesz": [
+    "DiskDet.RadialMeanCauchy"
+  ],
+  "DiskDet.WeakTight": [
+    "DiskDet.TightCompactness"
+  ],
+  "DiskDet.WeylAction": [
+    "DiskDet.ChartGroup",
+    "DiskDet.ChartWeyl"
+  ],
+  "DiskDet.WeylDivisor": [
+    "DiskDet.SpectralAnomaly"
+  ],
+  "DiskDet.WeylGluing": [
+    "DiskDet.WeylDivisor"
+  ],
+  "DiskDet.WeylJoint": [
+    "DiskDet.CircleProcessLaw"
+  ],
+  "DiskDet.WeylMeasurable": [
+    "DiskDet.ChartBulk",
+    "DiskDet.ChartTopology",
+    "DiskDet.RadialCriterion",
+    "DiskDet.SobolevInjection"
+  ],
+  "DiskDet.WirtingerTest": [
+    "DiskDet.MomentStep",
+    "DiskDet.WeakCurl"
+  ],
+  "DiskDet.ZeroTrace": [
+    "DiskDet.SobolevDisk"
+  ],
+  "DiskDet.ZetaContinuation": [
+    "DiskDet.ZetaNumerator"
+  ],
+  "DiskDet.ZetaDerivative": [
+    "DiskDet.ZetaContinuation"
+  ],
+  "DiskDet.ZetaIdentity": [
+    "DiskDet.ZetaNumerator"
+  ],
+  "DiskDet.ZetaNumerator": [
+    "DiskDet.HeatRemainder"
+  ]
+}

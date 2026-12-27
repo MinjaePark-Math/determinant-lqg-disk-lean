@@ -1,0 +1,28 @@
+% Companion-only typography. The manuscript in source/ is unchanged.
+\definecolor{leanblue}{HTML}{143953}
+\definecolor{leanteal}{HTML}{006C65}
+\definecolor{leanpale}{HTML}{E6F3F1}
+\definecolor{leanslate}{HTML}{42566B}
+\setlength{\marginparwidth}{47pt}
+\setlength{\marginparsep}{8pt}
+\newcommand{\leanlink}[1]{%
+  \leavevmode\marginpar{\raggedright\setlength{\fboxsep}{3pt}%
+  \hyperlink{guide-#1}{\colorbox{leanpale}{\color{leanteal}\sffamily\bfseries\fontsize{8}{9}\selectfont Lean\,#1}}}\ignorespaces}
+\newcommand{\leanpage}[3]{%
+  \clearpage\thispagestyle{plain}%
+  \ifnum#1=1\relax\phantomsection\addcontentsline{toc}{section}{Lean proof guide}\fi
+  \pdfbookmark[2]{#2}{companion-#1}%
+  \noindent{\color{leanteal}\sffamily\bfseries\small LEAN 4\quad / \quad PROOF GUIDE\hfill #1\enspace / \enspace 6}\par
+  \vspace{3pt}\noindent{\color{leanteal}\rule{\linewidth}{0.7pt}}\par
+  \vspace{6pt}{\noindent\color{leanblue}\sffamily\bfseries\LARGE #2\par}
+  \vspace{7pt}{\noindent\color{leanslate}#3\par}\vspace{4pt}}
+\newcommand{\leancard}[7]{%
+  \par\addvspace{12pt}\noindent
+  \begin{minipage}{\linewidth}\raggedright
+    \hypertarget{guide-#1}{}%
+    {\sffamily\bfseries\color{leanteal}#1\quad\hyperref[#2]{#3}%
+       \hfill\small\hyperref[#2]{Paper, p.\,\pageref*{#2}}}\par
+    \vspace{2pt}{\sffamily\bfseries\color{leanblue}#4\par}
+    \vspace{2.5pt}{\fontsize{10}{12}\selectfont #5\par}
+    \vspace{3pt}{\color{leanslate}\ttfamily\fontsize{8.6}{10}\selectfont #6\enspace\textbullet\enspace #7\par}
+  \end{minipage}\par}

@@ -1,0 +1,772 @@
+[
+  {
+    "id": "thm:unrestricted",
+    "label": "Theorem 1.3",
+    "topic": "Two charges and the full field",
+    "manuscript": "source/main.tex",
+    "line": 300,
+    "end_line": 322,
+    "statement_sha256": "a9fbc186b24532255ec2f703bc3612a774809c69a77a043666e9c33ca2447aca",
+    "statement_tex": "\\begin{theorem}[Determinant weighting of Liouville fields]\\label{thm:unrestricted}\n  For \\( N, M\\ge0 \\) put\n  \\begin{equation}\\label{eq:tilt}\n    \\dd\\mathcal L^{(N, M)}_{0\\to1}(W)\n    =\\left(\\frac{Q_1}{Q_0}\\right)^N\n     \\left(\\frac{Q_1^\\partial}{Q_0^\\partial}\\right)^{2M}\n     \\reldet(\\dirpart_N)^p\\,\\reldet(\\harm_M + \\weylconst)^{p_\\partial}\\,\\dd\\mathcal L_0(W).\n  \\end{equation}\n  \\begin{enumerate}[label=\\textup{(\\roman*)},leftmargin=*]\n    \\item The triple \\( (\\dirpart_N,\\harm_M,\\weylconst) \\) has the same law under \\( \\mathcal L^{(N,M)}_{0\\to1} \\) and \\( \\mathcal L_1 \\).\n    Under \\( \\mathcal L^{(N,M)}_{0\\to1} \\), the joint law of \\( (\\centered{W},\\weylconst) \\) is\n    \\begin{equation*}\n      \\centered{\\mathcal L}^{(N,M)}_{0\\to1}\n      \\otimes \\left[e^{-(Q_1^\\partial)^2\\weylconst}\\,\\dd\\weylconst\\right].\n    \\end{equation*}\n    \\item As \\( N,M\\to\\infty \\) at arbitrary relative rates, the probability measures \\( \\centered{\\mathcal L}^{(N,M)}_{0\\to1} \\) in part~\\textup{(i)} converge weakly to \\( \\centered{\\mathcal L}_1 \\) on \\( \\Hminusone(\\disk) \\).\n    \\item In the same limit, for the full field we have\n    \\begin{equation*}\n      \\int F\\,\\dd\\mathcal L^{(N,M)}_{0\\to1} \\longrightarrow \\int F\\,\\dd\\mathcal L_1\n    \\end{equation*}\n    for every bounded continuous \\( F:\\Hminusone(\\disk)\\to\\R \\) with bounded support.\n  \\end{enumerate}\n\\end{theorem}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Sobolev.DirichletHeat.spectral_disk_weighting",
+        "module": "DiskDet.DiskAnomalyWeighting",
+        "path": "DiskDet/DiskAnomalyWeighting.lean",
+        "line": 795
+      },
+      {
+        "name": "DiskDet.Sobolev.has_smooth_basis",
+        "module": "DiskDet.DiskFields",
+        "path": "DiskDet/DiskFields.lean",
+        "line": 22
+      },
+      {
+        "name": "DiskDet.Sobolev.DirichletHeat.spectral_cutoff_log",
+        "module": "DiskDet.DiskAnomalyWeighting",
+        "path": "DiskDet/DiskAnomalyWeighting.lean",
+        "line": 759
+      }
+    ],
+    "argument": "At a finite cutoff, separate the determinant into the bulk energy, the harmonic energy and the constant term. Changing the Gaussian variances gives the exact projected law. The two tails tend to zero independently of the relative cutoff rates."
+  },
+  {
+    "id": "thm:uniform",
+    "label": "Theorem 1.5",
+    "topic": "When a uniform embedding exists",
+    "manuscript": "source/main.tex",
+    "line": 365,
+    "end_line": 376,
+    "statement_sha256": "be5a851cfe12f8103d3c6d07b5af44b35be4a6fbc9bd5de8b53e61de455395c3",
+    "statement_tex": "\\begin{theorem}[From Liouville fields to quantum disks]\\label{thm:uniform}\n  For \\( Q, Q^\\partial > 0 \\) the following are equivalent.\n  \\begin{enumerate}[label=\\textup{(\\roman*)},leftmargin=*]\n    \\item \\( Q^\\partial \\ge 2 \\), or equivalently \\( \\cM^\\partial \\le 1 \\). That is, the boundary charge is subcritical or critical.\n    \\item \\( \\mathcal L_{Q, Q^\\partial} \\) is the uniform embedding of a \\( \\sigma \\)-finite measure on quantum disks.\n    \\item There is a measure on pairs \\( (W,\\xi) \\), \\( \\xi \\in \\partial\\disk \\), with first marginal \\( \\mathcal L_{Q, Q^\\partial} \\), invariant under\n    \\begin{equation*}\n       (W,\\xi) \\longmapsto (W^\\psi,\\psi^{-1}(\\xi)), \\qquad \\psi \\in \\mathcal G .\n    \\end{equation*}\n  \\end{enumerate}\n  When \\( Q^\\partial \\ge 2 \\), one obtains the measure in \\textup{(ii)}, up to a constant, by integrating the law of the \\( (Q,\\beta) \\)-quantum disk of perimeter \\( L \\) against \\( L^{-2-4/\\beta^2}\\,\\dd L \\).\n\\end{theorem}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Paper.criterion",
+        "module": "DiskDet.PaperEmbedding",
+        "path": "DiskDet/PaperEmbedding.lean",
+        "line": 31
+      },
+      {
+        "name": "DiskDet.TripleAction.Paper.haar",
+        "module": "DiskDet.PaperEmbedding",
+        "path": "DiskDet/PaperEmbedding.lean",
+        "line": 22
+      },
+      {
+        "name": "DiskDet.TripleAction.Paper.integral_haar",
+        "module": "DiskDet.PaperHaar",
+        "path": "DiskDet/PaperHaar.lean",
+        "line": 26
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.adjusted_local",
+        "module": "DiskDet.StripMovingGlobal",
+        "path": "DiskDet/StripMovingGlobal.lean",
+        "line": 71
+      }
+    ],
+    "argument": "The invariant mark gives the obstruction below the boundary threshold. Above it and at equality, the marked integral produces the perimeter mixture. Haar uniqueness fixes the remaining multiplicative constant."
+  },
+  {
+    "id": "thm:fixed-perimeter",
+    "label": "Theorem 1.6",
+    "topic": "Weighting a disk of fixed perimeter",
+    "manuscript": "source/main.tex",
+    "line": 401,
+    "end_line": 409,
+    "statement_sha256": "73c5af71b1371a641a3261e5a94559ee8e6550a51c8d7e6fe4d5040a4ea8dd61",
+    "statement_tex": "\\begin{theorem}[Determinant weighting of \\( (Q,\\beta) \\)-quantum disks]\\label{thm:fixed-perimeter}\n  Weight the law of \\( (W_0,\\nu^{(0)}) \\) as follows and normalize to total mass one.\n  \\begin{enumerate}[label=\\textup{(\\roman*)},leftmargin=*]\n    \\item If \\( Q_0^\\partial=Q_1^\\partial \\), use the weight \\( \\reldet(\\dirpart_N)^p \\).\n    The law of \\( \\nu^{(0)} \\) is unchanged for every \\( N \\), and \\( (W_0,\\nu^{(0)}) \\) converges in law to \\( (W_1,\\nu^{(1)}) \\) as \\( N\\to\\infty \\).\n    \\item If \\( Q_0^\\partial\\ne Q_1^\\partial \\), use the weight in~\\eqref{eq:mode-weight}. This is \\( \\reldet(\\dirpart_N)^p\\,\\reldet(\\harm_M)^{p_\\partial} \\) times a correction for the marks and another for the perimeter, both functions of \\( \\harm_M \\) alone.\n    Then \\( \\centered{W}_0 \\) converges in law to \\( \\centered{W}_1 \\) as \\( N,M\\to\\infty \\) at arbitrary relative rates.\n  \\end{enumerate}\n\\end{theorem}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Semicircle.adjusted_fixed",
+        "module": "DiskDet.SpectralNormalization",
+        "path": "DiskDet/SpectralNormalization.lean",
+        "line": 66
+      },
+      {
+        "name": "DiskDet.Semicircle.adjusted_change",
+        "module": "DiskDet.SpectralNormalization",
+        "path": "DiskDet/SpectralNormalization.lean",
+        "line": 94
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.ordinary_at_length",
+        "module": "DiskDet.StripMovingGlobal",
+        "path": "DiskDet/StripMovingGlobal.lean",
+        "line": 87
+      }
+    ],
+    "argument": "For fixed boundary charge, changing the independent Gaussian bulk preserves the length record. When the boundary charge changes, the marked density and the perimeter correction match the retained coordinates. Tail estimates yield convergence of the centered field."
+  },
+  {
+    "id": "prop:free-boundary-split",
+    "label": "Proposition 2.2",
+    "topic": "Splitting the free-boundary field",
+    "manuscript": "source/main.tex",
+    "line": 443,
+    "end_line": 449,
+    "statement_sha256": "cd6c641e2e5c131b4dd1dff9366e397a4cb4c17fcce7cacc1bc689a4f6bd0d6a",
+    "statement_tex": "\\begin{proposition}\\label{prop:free-boundary-split}\n  Let \\( \\centered{\\varphi} \\) be a free-boundary GFF on \\( \\disk \\) with zero boundary average.\n  Then \\( \\centered{\\varphi} = G + \\centered{H} \\), where \\( G \\) is a zero-boundary GFF and \\( \\centered{H} \\) is an independent centered Gaussian harmonic function with \\( \\centered{H}(0) = 0 \\) and covariance\n  \\begin{equation}\\label{eq:kernel}\n    \\mathcal K(z, w) := \\Cov(\\centered{H}(z), \\centered{H}(w)) = -2\\log|1 - z\\overline w|, \\qquad z, w \\in \\disk.\n  \\end{equation}\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Sobolev.Neumann.weak_boundary_split",
+        "module": "DiskDet.NeumannSplit",
+        "path": "DiskDet/NeumannSplit.lean",
+        "line": 91
+      },
+      {
+        "name": "DiskDet.Sobolev.Neumann.weakLaw_independent",
+        "module": "DiskDet.NeumannSplit",
+        "path": "DiskDet/NeumannSplit.lean",
+        "line": 86
+      },
+      {
+        "name": "DiskDet.Sobolev.Neumann.weakBasis_nonempty",
+        "module": "DiskDet.NeumannSplit",
+        "path": "DiskDet/NeumannSplit.lean",
+        "line": 33
+      }
+    ],
+    "argument": "Split the weak Dirichlet space into the zero-boundary part and its harmonic complement. The harmonic series vanishes at the origin and gives the logarithmic covariance. The law is independent of the weak basis."
+  },
+  {
+    "id": "prop:invariance",
+    "label": "Proposition 2.3",
+    "topic": "Conformal invariance",
+    "manuscript": "source/main.tex",
+    "line": 466,
+    "end_line": 468,
+    "statement_sha256": "74144acf0b69efeb3a0f91bb3c778fb8bc246af516dad9cf650a0476ed73836b",
+    "statement_tex": "\\begin{proposition}[Conformal invariance]\\label{prop:invariance}\n  For \\( Q, Q^\\partial > 0 \\) the measure \\( \\mathcal L_{Q, Q^\\partial} \\) is invariant under the coordinate change \\( W \\mapsto W^\\psi \\) in~\\eqref{eq:weyl-charts} for every \\( \\psi \\in \\mathcal G \\).\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Sobolev.conformal_invariance",
+        "module": "DiskDet.ConformalInvariance",
+        "path": "DiskDet/ConformalInvariance.lean",
+        "line": 59
+      }
+    ],
+    "argument": "Pull back the zero-boundary Gaussian by the disk automorphism. Recenter the harmonic field at the image of zero and track the density of the additive constant under that change of chart."
+  },
+  {
+    "id": "lem:projection-recovery",
+    "label": "Lemma 2.5",
+    "topic": "Reading the bulk and harmonic parts",
+    "manuscript": "source/main.tex",
+    "line": 519,
+    "end_line": 523,
+    "statement_sha256": "44acc256839a614ee7a0ee343542f8d3307d4953bf9f9913408dd8b1079d3307",
+    "statement_tex": "\\begin{lemma}\\label{lem:projection-recovery}\n  Suppose \\( W = \\dirpart + \\harm \\), where \\( \\dirpart = G/Q \\) for a zero-boundary GFF \\( G \\) and \\( \\harm \\) is harmonic.\n  Then \\( \\Pi_N W \\to \\dirpart \\) in \\( \\Hminusone(\\disk) \\) almost surely and in mean square.\n  In particular \\( W \\) determines \\( \\harm \\) measurably.\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Sobolev.projection_recovery",
+        "module": "DiskDet.SobolevRecovery",
+        "path": "DiskDet/SobolevRecovery.lean",
+        "line": 133
+      },
+      {
+        "name": "DiskDet.Sobolev.projection_recovery_points",
+        "module": "DiskDet.SobolevRecovery",
+        "path": "DiskDet/SobolevRecovery.lean",
+        "line": 302
+      }
+    ],
+    "argument": "The test functions annihilate the harmonic part. Summability gives almost sure and mean-square convergence of the bulk series. After subtraction, local averages recover the harmonic representative at every interior point on one common event."
+  },
+  {
+    "id": "input:anomaly",
+    "label": "Input A",
+    "topic": "Polyakov–Alvarez formula",
+    "manuscript": "source/main.tex",
+    "line": 562,
+    "end_line": 570,
+    "statement_sha256": "3d329b4a9426bb440cc63a4d80d45b8908d89c01a38e6a8c06a3936ab4b8718f",
+    "statement_tex": "\\begin{inputtheorem}[{\\cite[Proposition~6.8]{APPS}}]\\label{input:anomaly}\n\nIf \\( \\int_{\\partial\\disk}\\partial_n\\sigma\\,|dz| = 0 \\), where \\( \\partial_n \\) denotes the outward normal derivative, then\n  \\begin{equation*}\n    \\log\\reldet(\\sigma)\n    = -\\frac{1}{12\\pi}\\int_\\disk|\\nabla\\sigma|^2\\, \\dd x\n      -\\frac{1}{6\\pi}\\int_{\\partial\\disk}\\sigma\\,|dz|.\n  \\end{equation*}\n\\end{inputtheorem}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Sobolev.DirichletHeat.spectral_anomaly",
+        "module": "DiskDet.DiskAnomalyWeighting",
+        "path": "DiskDet/DiskAnomalyWeighting.lean",
+        "line": 732
+      },
+      {
+        "name": "DiskDet.Sobolev.DirichletHeat.spectral_ratio_spec",
+        "module": "DiskDet.DiskAnomalyWeighting",
+        "path": "DiskDet/DiskAnomalyWeighting.lean",
+        "line": 713
+      },
+      {
+        "name": "DiskDet.Sobolev.DirichletHeat.spectral_ratio_log",
+        "module": "DiskDet.DiskAnomalyWeighting",
+        "path": "DiskDet/DiskAnomalyWeighting.lean",
+        "line": 717
+      }
+    ],
+    "argument": "The manuscript cites the conformal anomaly formula. The formalization constructs the relative determinant from the Dirichlet spectra and proves the heat expansion. Zero total flux removes the normal-derivative term."
+  },
+  {
+    "id": "prop:disk-split",
+    "label": "Proposition 3.2",
+    "topic": "Independence in the three-point chart",
+    "manuscript": "source/main.tex",
+    "line": 677,
+    "end_line": 691,
+    "statement_sha256": "cdd1becf3a1955eb01e24085cfe2b668435c0ee46b892306896f81a26465bbe1",
+    "statement_tex": "\\begin{proposition}\\label{prop:disk-split}\n  For \\( 0<\\gamma\\le2 \\) we have almost surely\n  \\begin{equation*}\n    \\Upsilon_\\gamma=G_\\gamma+H_\\gamma,\\qquad G_\\gamma=\\lim_{N\\to\\infty}\\Pi_N\\Upsilon_\\gamma \\quad\\text{in }\\Hminusone(\\disk).\n  \\end{equation*}\n  Here \\( H_\\gamma \\) is harmonic and \\( G_\\gamma \\) is a zero-boundary GFF independent of \\( (H_\\gamma,\\nu_\\gamma) \\).\n\n  For \\( \\gamma < 2 \\), put \\( K_\\gamma = 1/[2(2 - \\gamma)] \\) and \\( H_\\gamma^{\\mathrm{nc}} = H_\\gamma - (2/\\gamma)\\log K_\\gamma \\).\n  As \\( \\gamma \\uparrow 2 \\),\n  \\begin{equation*}\n    (G_\\gamma, H_\\gamma^{\\mathrm{nc}}, \\nu_\\gamma)\n    \\xlongrightarrow{\\mathrm d} (G_2, H_2, \\nu_2)\n  \\end{equation*}\n  in \\( \\Hminusone(\\disk) \\times \\Hminusone_{\\mathrm{loc}}(\\disk) \\times \\mathcal M(\\partial\\disk) \\).\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.disk_split",
+        "module": "DiskDet.StripMovingEndpoint",
+        "path": "DiskDet/StripMovingEndpoint.lean",
+        "line": 74
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.recover_parts",
+        "module": "DiskDet.StripMovingSplit",
+        "path": "DiskDet/StripMovingSplit.lean",
+        "line": 54
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.projections_ae",
+        "module": "DiskDet.PaperSplit",
+        "path": "DiskDet/PaperSplit.lean",
+        "line": 55
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.harmonic_part",
+        "module": "DiskDet.StripMovingSplit",
+        "path": "DiskDet/StripMovingSplit.lean",
+        "line": 51
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.joint_limit",
+        "module": "DiskDet.StripMovingSplit",
+        "path": "DiskDet/StripMovingSplit.lean",
+        "line": 78
+      }
+    ],
+    "argument": "The three-point law splits as a product of a Gaussian bulk and a harmonic field paired with its boundary length. The projected bulk converges almost surely. Shifting only the harmonic coordinate gives the joint critical limit."
+  },
+  {
+    "id": "prop:standard-family",
+    "label": "Proposition 3.5",
+    "topic": "The standard supercritical family",
+    "manuscript": "source/main.tex",
+    "line": 732,
+    "end_line": 740,
+    "statement_sha256": "3cb75390707e91d6e0bddf4f4f29a3a730d3105210f3f9c1062d57214c77a63f",
+    "statement_tex": "\\begin{proposition}\\label{prop:standard-family}\n  Fix \\( 0<Q<2 \\) and \\( L>0 \\). Let \\( \\Psi \\) be a zero-boundary GFF independent of the critical disk \\( (\\Upsilon_2,\\nu_2) \\) of perimeter one.\n  In the three-point chart, the \\( (Q,2) \\)-quantum disk of perimeter \\( L \\) satisfies\n  \\begin{equation}\\label{eq:supercritical-disk}\n    (\\Phi_{Q,2,L},\\nu_{2,L})\\stackrel{\\mathrm d}=\n    \\left(\\frac Q2(\\Upsilon_2+\\log L)+\\frac{\\sqrt{4-Q^2}}2\\Psi,\\,L\\nu_2\\right).\n  \\end{equation}\n  Consequently, we obtain the same law by forgetting the two marks on the supercritical disk of Ang and Gwynne~\\cite[Definition~2.7]{AGSupercritical} and then choosing the three-point chart.\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.supercritical_rotation",
+        "module": "DiskDet.StripMovingSupercritical",
+        "path": "DiskDet/StripMovingSupercritical.lean",
+        "line": 63
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.supercritical_law",
+        "module": "DiskDet.StripMovingSupercritical",
+        "path": "DiskDet/StripMovingSupercritical.lean",
+        "line": 51
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.supercritical_two_marks",
+        "module": "DiskDet.PaperSplit",
+        "path": "DiskDet/PaperSplit.lean",
+        "line": 62
+      }
+    ],
+    "argument": "Rotate the critical Gaussian bulk and an independent Dirichlet field. Conformal invariance allows the independent field to be sampled before choosing the new chart. An explicit construction realizes the required two-mark marginal."
+  },
+  {
+    "id": "prop:uniform-embedding",
+    "label": "Proposition 3.6",
+    "topic": "The uniform perimeter formula",
+    "manuscript": "source/main.tex",
+    "line": 762,
+    "end_line": 773,
+    "statement_sha256": "996eaefc2fd10212a9ed298f7a9ae685b0302317f53fb149ba58de1f12ba1b5a",
+    "statement_tex": "\\begin{proposition}[Uniform embedding formula]\\label{prop:uniform-embedding}\n  Let \\( Q>0 \\), \\( 0<\\beta\\le2 \\) and \\( Q^\\partial=\\baseQ_\\beta \\).\n  Let \\( (W_{Q,\\beta,L},\\nu_{\\beta,L}) \\) be as in Definition~\\ref{def:base-disk}.\n  For a fixed Haar measure \\( \\mathfrak m \\) on \\( \\mathcal G=\\operatorname{Aut}(\\disk) \\), there is a constant \\( C_\\beta\\in(0,\\infty) \\), independent of \\( Q \\), such that for every nonnegative Borel function \\( F \\) on \\( \\Hminusone_{\\mathrm{loc}}(\\disk)\\times\\mathcal M(\\partial\\disk) \\),\n  \\begin{equation}\\label{eq:uniform-embedding}\n    \\int F(W,\\nu(W))\\,\\mathcal L_{Q,Q^\\partial}(\\dd W)\n     = C_\\beta \\int_0^\\infty L^{-1-2Q^\\partial/\\beta}\n        \\int_{\\mathcal G}\n        \\E\\!\\left[F\\bigl(W_{Q,\\beta,L}^\\psi,(\\psi^{-1})_*\\nu_{\\beta,L}\\bigr)\\right]\n        \\,\\dd\\mathfrak m(\\psi)\\,\\dd L .\n  \\end{equation}\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Paper.integral_haar",
+        "module": "DiskDet.PaperHaar",
+        "path": "DiskDet/PaperHaar.lean",
+        "line": 26
+      },
+      {
+        "name": "DiskDet.TripleAction.Paper.perimeter_common",
+        "module": "DiskDet.PaperLength",
+        "path": "DiskDet/PaperLength.lean",
+        "line": 27
+      }
+    ],
+    "argument": "Disintegrate the marked law over perimeter and the embedding. Integrating out the marks gives the joint formula for field and length. Both formulas have the same positive constant for a fixed Haar measure, independently of the bulk charge."
+  },
+  {
+    "id": "prop:disk-weyl-change",
+    "label": "Proposition 4.1",
+    "topic": "Changing only the bulk charge",
+    "manuscript": "source/main.tex",
+    "line": 860,
+    "end_line": 871,
+    "statement_sha256": "e661b08fd9ca9b51784bf24123f915a5a2d921954e5244ef9bddb24d8df6627b",
+    "statement_tex": "\\begin{proposition}\\label{prop:disk-weyl-change}\n  For \\( p = 3(Q_1^2 - Q_0^2) \\) the measure\n  \\begin{equation}\\label{eq:disk-definition}\n     \\dd\\P_{0 \\to 1}^{(N)}(W, \\nu)\n       = \\left(\\frac{Q_1}{Q_0}\\right)^N\\reldet(\\Pi_N W)^p\\, \\dd\\P_0(W, \\nu)\n  \\end{equation}\n  is the probability law of \\( (W^{(N)}, \\nu) \\), where\n  \\begin{equation}\\label{eq:cutoff-coupling}\n      W^{(N)} = \\harm + \\frac{\\Pi_N G_\\beta}{Q_1} + \\frac{G_\\beta - \\Pi_N G_\\beta}{Q_0}.\n  \\end{equation}\n  In particular \\( \\P_{0 \\to 1}^{(N)} \\) converges weakly to \\( \\P_1 \\) in \\( \\Hminusone(\\disk) \\times \\mathcal M(\\partial\\disk) \\).\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Semicircle.adjusted_fixed",
+        "module": "DiskDet.SpectralNormalization",
+        "path": "DiskDet/SpectralNormalization.lean",
+        "line": 66
+      }
+    ],
+    "argument": "The weight changes only the variance of the retained Gaussian coordinates. Integrating out the bulk shows that every cutoff preserves the boundary measure in law. The discarded bulk tail tends to zero in the field norm."
+  },
+  {
+    "id": "prop:boundary-dimension",
+    "label": "Proposition 4.3",
+    "topic": "Dimension and singularity of length laws",
+    "manuscript": "source/main.tex",
+    "line": 891,
+    "end_line": 898,
+    "statement_sha256": "2732e4729fee15711bd422a226254bea15d0737c33c983233d42b6c88255dd9e",
+    "statement_tex": "\\begin{proposition}\\label{prop:boundary-dimension}\n  The length measure \\( \\nu_\\beta \\) of a \\( (Q, \\beta) \\)-quantum disk of perimeter one has full support on \\( \\partial\\disk \\) and almost surely satisfies\n  \\begin{equation}\\label{eq:boundary-dimension}\n    d(\\nu_\\beta) = 1 - \\frac{\\beta^2}{4}.\n  \\end{equation}\n  The map \\( d \\) is Borel and invariant under disk automorphisms.\n  In particular the laws of \\( \\nu_\\beta \\) for different \\( \\beta \\) are mutually singular.\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Paper.geometry",
+        "module": "DiskDet.PaperGeometry",
+        "path": "DiskDet/PaperGeometry.lean",
+        "line": 30
+      },
+      {
+        "name": "DiskDet.TripleAction.Paper.dimension",
+        "module": "DiskDet.PaperGeometry",
+        "path": "DiskDet/PaperGeometry.lean",
+        "line": 47
+      },
+      {
+        "name": "DiskDet.TripleAction.Paper.separation",
+        "module": "DiskDet.PaperGeometry",
+        "path": "DiskDet/PaperGeometry.lean",
+        "line": 52
+      },
+      {
+        "name": "DiskDet.PerimeterDimension.measurable_fullMassDimension",
+        "module": "DiskDet.CarrierMeasurability",
+        "path": "DiskDet/CarrierMeasurability.lean",
+        "line": 142
+      },
+      {
+        "name": "DiskDet.Sobolev.Change.RadialDimension.automorphism_dimension",
+        "module": "DiskDet.AutomorphismDimension",
+        "path": "DiskDet/AutomorphismDimension.lean",
+        "line": 68
+      }
+    ],
+    "argument": "Transport the full-mass dimension and support from the circle chaos to the selected disk. The dimension is a Borel observable and is unchanged by disk automorphisms. Distinct values separate the boundary laws."
+  },
+  {
+    "id": "lem:mark-factor",
+    "label": "Lemma 4.5",
+    "topic": "Three marked insertions",
+    "manuscript": "source/main.tex",
+    "line": 936,
+    "end_line": 939,
+    "statement_sha256": "fc6b861db6c74fdbff31c97f3e5936bd9d980359f84c11777d40109d8d1318e0",
+    "statement_tex": "\\begin{lemma}\\label{lem:mark-factor}\n  Relative to~\\eqref{eq:unrestricted}, the three insertions multiply the density of \\( (\\dirpart_N,\\harm_M,\\weylconst) \\) by a constant times\n  \\( \\exp\\{s_\\beta\\sum_{j=1}^3\\sigma(z_j)\\} \\).\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.DiskInsertions.field_marked_projections",
+        "module": "DiskDet.DiskInsertionField",
+        "path": "DiskDet/DiskInsertionField.lean",
+        "line": 174
+      }
+    ],
+    "argument": "The three insertions translate the retained harmonic vector. Its Gaussian density gives the three evaluations of the harmonic projection, and the additive coordinate accounts for the constant in the exponent."
+  },
+  {
+    "id": "lem:disk-tail",
+    "label": "Lemma 4.7",
+    "topic": "Harmonic tail after conditioning",
+    "manuscript": "source/main.tex",
+    "line": 1029,
+    "end_line": 1035,
+    "statement_sha256": "6104a1b2cb1ffcf0ffeae5b9c9078336d90d2db9f50d803464c5e6193751c83e",
+    "statement_tex": "\\begin{lemma}\\label{lem:disk-tail}\n  In a \\( (Q,\\beta) \\)-quantum disk of any perimeter, for \\( M\\ge0 \\),\n  \\begin{equation*}\n    \\E\\!\\left[\\|\\centered{\\harm}-\\harm_M\\|_{L^2(\\disk)}^2\\mid\\harm_M\\right]\\le\\frac{C(\\beta)}{M+1}\n  \\end{equation*}\n  for a constant \\( C(\\beta) \\) depending only on \\( \\beta \\).\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Paper.tail_bound",
+        "module": "DiskDet.PaperModes",
+        "path": "DiskDet/PaperModes.lean",
+        "line": 59
+      }
+    ],
+    "argument": "Condition on the retained modes. A uniform estimate for the exponential moment of each higher mode bounds its second moment. Orthogonality then reduces the tail estimate to a summable scalar series."
+  },
+  {
+    "id": "prop:mode-change",
+    "label": "Proposition 4.8",
+    "topic": "Correction for a new boundary charge",
+    "manuscript": "source/main.tex",
+    "line": 1048,
+    "end_line": 1063,
+    "statement_sha256": "ca1920541105a372ce7afebcfd4b23fbebdbce568a0fad75cf196f5630912c60",
+    "statement_tex": "\\begin{proposition}\\label{prop:mode-change}\n  For \\( N \\ge 1 \\) and \\( M \\ge 0 \\) let \\( \\dirpart_N = \\Pi_N W_0 \\) and \\( \\harm_M = \\harmproj_M\\harm^{(0)} \\).\n  Set\n  \\begin{equation}\\label{eq:mode-weight}\n    F_{N, M} =\n    \\reldet(\\dirpart_N)^p\\, \\reldet(\\harm_M)^{p_\\partial}\n    \\exp\\!\\left\\{(s_{\\beta_1}-s_{\\beta_0})\\sum_{j = 1}^3 \\harm_M(z_j)\\right\\}\n    \\frac{Z_{\\beta_1, M}(\\harm_M)}{Z_{\\beta_0, M}(\\harm_M)}.\n  \\end{equation}\n  Define the probability measure\n  \\begin{equation*}\n    \\dd\\P_{0\\to1}^{(N,M)}=\\frac{F_{N,M}}{\\E_0[F_{N,M}]}\\,\\dd\\P_0.\n  \\end{equation*}\n  Under \\( \\P_{0\\to1}^{(N,M)} \\), the pair \\( (\\dirpart_N,\\harm_M) \\) has the same law as \\( (\\Pi_N W_1,\\harmproj_M\\harm^{(1)}) \\) under \\( \\P_1 \\).\n  Moreover, \\( \\centered{W}_0 \\) converges in law to \\( \\centered{W}_1 \\) in \\( \\Hminusone(\\disk) \\) as \\( N,M\\to\\infty \\) at arbitrary relative rates.\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Semicircle.adjusted_change",
+        "module": "DiskDet.SpectralNormalization",
+        "path": "DiskDet/SpectralNormalization.lean",
+        "line": 94
+      },
+      {
+        "name": "DiskDet.Semicircle.adjusted_normalization",
+        "module": "DiskDet.PaperNormalization",
+        "path": "DiskDet/PaperNormalization.lean",
+        "line": 20
+      }
+    ],
+    "argument": "Multiply the determinant ratios by the mark and perimeter factors. The normalizing mass is computed explicitly. After normalization the retained coordinates have their target law, and the two tails vanish at arbitrary relative rates."
+  },
+  {
+    "id": "prop:harmonic-recovery",
+    "label": "Proposition 4.9",
+    "topic": "Length from the centered harmonic field",
+    "manuscript": "source/main.tex",
+    "line": 1091,
+    "end_line": 1096,
+    "statement_sha256": "42f5068e558759e1d1b79a5f0892635ce5e45e81fcdaa4da34775b302fe4b28e",
+    "statement_tex": "\\begin{proposition}\\label{prop:harmonic-recovery}\n  For \\( 0<\\beta\\le2 \\) there is a Borel function \\( \\mathcal R_\\beta \\) such that in the three-point chart of a \\( (Q,\\beta) \\)-quantum disk of any perimeter \\( L>0 \\),\n  \\begin{equation}\\label{eq:recover-length}\n    \\mathcal R_\\beta(\\centered{\\harm}) = e^{-s_\\beta \\weylconst}\\nu_{\\beta,L} \\qquad\\text{almost surely}.\n  \\end{equation}\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Paper.harmonic_readout",
+        "module": "DiskDet.PaperReadout",
+        "path": "DiskDet/PaperReadout.lean",
+        "line": 25
+      }
+    ],
+    "argument": "Choose one embedding on the full-measure set given by the uniform formula. Apply the harmonic length decoder there and transport back. The shift law makes the same measurable readout work for every positive perimeter."
+  },
+  {
+    "id": "cor:cross-disk",
+    "label": "Corollary 4.10",
+    "topic": "Joint recovery from low modes",
+    "manuscript": "source/main.tex",
+    "line": 1131,
+    "end_line": 1138,
+    "statement_sha256": "cf26520077af423da65ae5a09b3fa89e9903ffaf2457a98aa52880c07313631e",
+    "statement_tex": "\\begin{corollary}\\label{cor:cross-disk}\n  Under \\( \\P_{0\\to1}^{(N,M)} \\) obtained by normalizing \\( F_{N,M}\\,\\dd\\P_0 \\), as \\( N,M\\to\\infty \\),\n  \\begin{equation}\\label{eq:recovered-modes}\n    \\big(\\centered{W}_0+\\weylconst_M^*(\\harm_M),\\nu_M^*(\\harm_M)\\big)\n    \\xlongrightarrow{\\mathrm d} (W_1,\\nu^{(1)})\n    \\quad\\text{in }\\Hminusone(\\disk)\\times\\mathcal M(\\partial\\disk).\n  \\end{equation}\n\\end{corollary}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Semicircle.joint_recovery",
+        "module": "DiskDet.EndpointLimits",
+        "path": "DiskDet/EndpointLimits.lean",
+        "line": 27
+      }
+    ],
+    "argument": "Recover the target length and constant from the harmonic coefficients. Forecast the scalar after the deterministic shift and the bounded transform. Finite-coordinate matching transfers these approximations to the tilted source."
+  },
+  {
+    "id": "prop:unmodified-boundary",
+    "label": "Proposition 4.11",
+    "topic": "Keeping the original length record",
+    "manuscript": "source/main.tex",
+    "line": 1153,
+    "end_line": 1157,
+    "statement_sha256": "fc091aecb8fe04e6fd1f6af118e2d4092e07539b5907119e909f43b2e888659d",
+    "statement_tex": "\\begin{proposition}\\label{prop:unmodified-boundary}\n  Suppose \\( \\beta_0\\ne\\beta_1 \\).\n  Under \\( \\P_{0\\to1}^{(N,M)} \\), the laws of \\( (\\centered{W}_0,\\nu^{(0)}) \\) are tight as \\( N,M\\to\\infty \\).\n  Every subsequential limit has first marginal \\( \\Law(\\centered{W}_1) \\) and is mutually singular with \\( \\Law(\\centered{W}_1,\\nu^{(1)}) \\).\n\\end{proposition}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Semicircle.original_length_limits",
+        "module": "DiskDet.EndpointLimits",
+        "path": "DiskDet/EndpointLimits.lean",
+        "line": 48
+      }
+    ],
+    "argument": "Compactness of probability measures on the boundary gives tightness together with the field limit. Comparing the original length record with the recovered target length proves singularity for every subsequential limit."
+  },
+  {
+    "id": "lem:critical-length",
+    "label": "Lemma A.1",
+    "topic": "Critical boundary length",
+    "manuscript": "source/main.tex",
+    "line": 1313,
+    "end_line": 1316,
+    "statement_sha256": "8bc0d23a976caeb96b5a00709acf7dd361b9950c8448484efd1d9e845321e62d",
+    "statement_tex": "\\begin{lemma}\\label{lem:critical-length}\n  As \\( \\beta\\uparrow2 \\), \\( K_\\beta\\nu_\\beta^{\\mathrm{GFF}} \\to \\nu_2^{\\mathrm{GFF}} \\) weakly in probability, with \\( K_\\beta \\) as in Proposition~\\ref{prop:disk-split}.\n  Almost surely \\( \\nu_2^{\\mathrm{GFF}} \\) is finite, nonzero, and non-atomic.\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Semicircle.critical_passage",
+        "module": "DiskDet.CriticalSemicircle",
+        "path": "DiskDet/CriticalSemicircle.lean",
+        "line": 28
+      },
+      {
+        "name": "DiskDet.Semicircle.critical_geometry",
+        "module": "DiskDet.CriticalSemicircle",
+        "path": "DiskDet/CriticalSemicircle.lean",
+        "line": 37
+      }
+    ],
+    "argument": "Use the same Gaussian sample at successive boundary exponents. Multiplying the subcritical length by the specified inverse distance to criticality gives convergence in probability to the critical boundary measure."
+  },
+  {
+    "id": "lem:boundary-chaos",
+    "label": "Lemma A.2",
+    "topic": "Circle chaos and boundary length",
+    "manuscript": "source/main.tex",
+    "line": 1333,
+    "end_line": 1340,
+    "statement_sha256": "10a0b4ce53798404cc0239dbdc766efbaa6934ff01e330ffdd2d7b75bbfa4d3f",
+    "statement_tex": "\\begin{lemma}[Boundary length and circle chaos]\\label{lem:boundary-chaos}\n  For \\( 0<\\beta\\le2 \\), almost surely\n  \\begin{equation*}\n    \\frac{\\nu_\\beta^{\\mathrm{GFF}}}{\\ell_\\beta^{\\mathrm{GFF}}}=\\mathcal C_\\beta^{\\mathrm{norm}},\\qquad\n    d(\\mathcal C_\\beta^{\\mathrm{norm}})=1-\\frac{\\beta^2}4,\\qquad\n    \\operatorname{supp}\\mathcal C_\\beta=\\partial\\disk.\n  \\end{equation*}\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Semicircle.subcritical_boundary_chaos",
+        "module": "DiskDet.SemicircleSubcriticalIdentity",
+        "path": "DiskDet/SemicircleSubcriticalIdentity.lean",
+        "line": 99
+      },
+      {
+        "name": "DiskDet.Semicircle.critical_geometry",
+        "module": "DiskDet.CriticalSemicircle",
+        "path": "DiskDet/CriticalSemicircle.lean",
+        "line": 37
+      }
+    ],
+    "argument": "Compare the semicircle and circle constructions on the same sample. Normalization cancels the deterministic conversion factor. Both the subcritical and critical arguments retain full support and exclude atoms."
+  },
+  {
+    "id": "lem:free-length-measurable",
+    "label": "Lemma A.3",
+    "topic": "Length depends on harmonic data",
+    "manuscript": "source/main.tex",
+    "line": 1354,
+    "end_line": 1356,
+    "statement_sha256": "d9f8ed4386b80a0cc2a2900f513d37d0c1ab7a520a8160afc71a7a111518dfd4",
+    "statement_tex": "\\begin{lemma}\\label{lem:free-length-measurable}\n  For \\( 0<\\beta\\le2 \\), the boundary length measure \\( \\nu_\\beta^{\\mathrm{GFF}} \\) is a measurable function of \\( \\centered H \\).\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Semicircle.length_from_harmonic",
+        "module": "DiskDet.SemicircleBoundary",
+        "path": "DiskDet/SemicircleBoundary.lean",
+        "line": 37
+      },
+      {
+        "name": "DiskDet.Semicircle.critical_harmonic",
+        "module": "DiskDet.CriticalSemicircle",
+        "path": "DiskDet/CriticalSemicircle.lean",
+        "line": 63
+      }
+    ],
+    "argument": "Read the Gaussian harmonic coefficients from the distribution. The subcritical length and the critical rescaled limit can each be reconstructed measurably from these coefficients."
+  },
+  {
+    "id": "input:subcritical-law",
+    "label": "Input B",
+    "topic": "Subcritical disk law",
+    "manuscript": "source/main.tex",
+    "line": 1392,
+    "end_line": 1399,
+    "statement_sha256": "fc7d624ab208e78ef00bc822e8729def38c61974a7212995cbc976e0f42ef924",
+    "statement_tex": "\\begin{inputtheorem}[{\\cite[Theorem~1.1 and Corollary~1.2]{CercleDisk}}]\\label{input:subcritical-law}\n  Almost surely \\( 0 < \\ell_\\gamma < \\infty \\), and \\( \\E[\\ell_\\gamma^{r_\\gamma}] < \\infty \\).\n  Under \\( \\rho_\\gamma\\,\\dd\\P \\) the unit-perimeter disk in the three-point chart is given by\n  \\begin{equation*}\n    \\Upsilon_\\gamma = \\Phi^{\\mathrm{ins}}_\\gamma - \\frac{2}{\\gamma}\\log\\ell_\\gamma, \\qquad\n    \\nu_\\gamma = \\frac{\\nu_\\gamma^{\\mathrm{raw}}}{\\ell_\\gamma}.\n  \\end{equation*}\n\\end{inputtheorem}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.input_B",
+        "module": "DiskDet.StripInputB",
+        "path": "DiskDet/StripInputB.lean",
+        "line": 89
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.exists_unique_subcritical",
+        "module": "DiskDet.StripMovingExistence",
+        "path": "DiskDet/StripMovingExistence.lean",
+        "line": 75
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.ordinary_chart",
+        "module": "DiskDet.StripMovingOrdinary",
+        "path": "DiskDet/StripMovingOrdinary.lean",
+        "line": 68
+      }
+    ],
+    "argument": "The formal proof starts with the two-pole strip law, samples an extra point from length and compares invariant tests. Restoring the independent bulk gives the normalized insertion formula jointly for the field and the whole boundary measure."
+  },
+  {
+    "id": "input:near-critical",
+    "label": "Input C",
+    "topic": "Near-critical disk convergence",
+    "manuscript": "source/main.tex",
+    "line": 1409,
+    "end_line": 1415,
+    "statement_sha256": "ed3bde90b1c01aad9bbe0a263f304fe5c71b91c87e66aa389bd86d411f647062",
+    "statement_tex": "\\begin{inputtheorem}[{\\cite[Lemma~4.5 and Remark~4.9]{AHPSDisk}}]\\label{input:near-critical}\n  As \\( \\gamma \\uparrow 2 \\) through \\( (\\sqrt 2, 2) \\),\n  \\begin{equation*}\n    (\\Phi_\\gamma, K_\\gamma \\nu_{\\Phi_\\gamma}) \\xlongrightarrow{\\mathrm d} (\\Phi_2, \\nu_{\\Phi_2})\n    \\qquad\\text{in } \\Hminusone_{\\mathrm{loc}}(\\disk)\\times\\mathcal M(\\partial\\disk).\n  \\end{equation*}\n\\end{inputtheorem}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.input_C",
+        "module": "DiskDet.StripInputC",
+        "path": "DiskDet/StripInputC.lean",
+        "line": 62
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.convergence",
+        "module": "DiskDet.StripInputC",
+        "path": "DiskDet/StripInputC.lean",
+        "line": 75
+      },
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.exists_unique_high",
+        "module": "DiskDet.StripInputC",
+        "path": "DiskDet/StripInputC.lean",
+        "line": 37
+      },
+      {
+        "name": "DiskDet.Sobolev.Cutoff.tendsto_iff",
+        "module": "DiskDet.LocalCutoffTopology",
+        "path": "DiskDet/LocalCutoffTopology.lean",
+        "line": 52
+      }
+    ],
+    "argument": "In the original chart, the two conditioned Brownian halves and the lateral boundary measures give a joint limit after rescaling. Integrability permits the perimeter bias and logarithmic normalization. Three fresh marks are sampled only afterward."
+  },
+  {
+    "id": "lem:half-plane-normalization",
+    "label": "Lemma B.1",
+    "topic": "Half-plane normalization",
+    "manuscript": "source/main.tex",
+    "line": 1492,
+    "end_line": 1494,
+    "statement_sha256": "0e6bdb437ca1ffe1b6fe386af3b7973ddcfe22fc15030f9edb6448f6f5113bea",
+    "statement_tex": "\\begin{lemma}\\label{lem:half-plane-normalization}\n  Let \\( f(z)=i(1+z)/(1-z) \\). Under \\( \\mathrm{LF}_{\\mathbb H}(1+6Q^2) \\) with \\( Q>0 \\), the law of \\( (\\Phi\\circ f)/Q+\\log|f'| \\) is \\( Q\\mathcal L_{Q,Q} \\).\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.Upper.half_plane_normalization",
+        "module": "DiskDet.UpperSeries",
+        "path": "DiskDet/UpperSeries.lean",
+        "line": 76
+      }
+    ],
+    "argument": "Compare the pulled-back half-plane field with the pinned disk field on compactly supported smooth test densities. The change of variable in the additive coordinate supplies the factor of the background charge."
+  },
+  {
+    "id": "lem:marked-embedding",
+    "label": "Lemma B.2",
+    "topic": "Marked embedding formula",
+    "manuscript": "source/main.tex",
+    "line": 1524,
+    "end_line": 1527,
+    "statement_sha256": "fd620d4033ed50b08b884eb01db0a74165de8923a0d572e45b6eb3728b0e7d5b",
+    "statement_tex": "\\begin{lemma}\\label{lem:marked-embedding}\n  For \\( 0<\\beta<2 \\), the identity~\\eqref{eq:uniform-embedding} holds also for nonnegative Borel functions of the field, the length measure and three marks \\( \\mathbf w=(w_1,w_2,w_3) \\).\n  On the left they are sampled as in Definition~\\ref{def:three-point-chart} and on the right they are \\( \\psi^{-1}(z_j) \\), \\( 1\\le j\\le 3 \\).\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.marked_embedding",
+        "module": "DiskDet.StripMovingMarkedEmbedding",
+        "path": "DiskDet/StripMovingMarkedEmbedding.lean",
+        "line": 71
+      },
+      {
+        "name": "DiskDet.TripleAction.Paper.integral_haar",
+        "module": "DiskDet.PaperHaar",
+        "path": "DiskDet/PaperHaar.lean",
+        "line": 26
+      }
+    ],
+    "argument": "Retain all three ordered marks in the embedding integral. Tracking the deterministic conversion of length units gives the marked law in the semicircle convention. The unmarked formula follows by forgetting the marks."
+  },
+  {
+    "id": "lem:translation",
+    "label": "Lemma C.1",
+    "topic": "Translation of the harmonic part",
+    "manuscript": "source/main.tex",
+    "line": 1600,
+    "end_line": 1608,
+    "statement_sha256": "1064cd4095bcbd54adf2503c3c5c14876c6a70913b831beefa2c1cf3db55cbef",
+    "statement_tex": "\\begin{lemma}\\label{lem:translation}\n  For \\( 0<\\beta\\le2 \\) and \\( u\\in\\mathfrak H_M \\),\n  \\begin{equation}\\label{eq:shift-comparison}\n    \\frac{\\dd(T_\\beta^u)_*\\P^\\partial_\\beta}{\\dd\\P^\\partial_\\beta}(\\centered{\\harm}, \\nu)\n    =\n    \\exp\\!\\left\\{(Q^\\partial)^2\\left((\\harm_M,u)_\\nabla-\\tfrac12\\direnergy(u)\\right)-s_\\beta\\sum_j u(z_j)\\right\\}\n        \\nu(e^{-s_\\beta u})^{r_\\beta}.\n  \\end{equation}\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Paper.translation",
+        "module": "DiskDet.PaperModes",
+        "path": "DiskDet/PaperModes.lean",
+        "line": 28
+      },
+      {
+        "name": "DiskDet.TripleAction.Paper.paperModes_eq",
+        "module": "DiskDet.PaperModes",
+        "path": "DiskDet/PaperModes.lean",
+        "line": 24
+      }
+    ],
+    "argument": "Translate the retained harmonic vector and reweight its boundary measure. The Gaussian change of density, the insertion term and the changed total length combine into the joint translation formula."
+  },
+  {
+    "id": "lem:mode-density",
+    "label": "Lemma C.2",
+    "topic": "Density of the harmonic projection",
+    "manuscript": "source/main.tex",
+    "line": 1626,
+    "end_line": 1634,
+    "statement_sha256": "d478725bf20f2ccc00d61f9615f1a97939827e426daff5912cd2bde289e2cc53",
+    "statement_tex": "\\begin{lemma}\\label{lem:mode-density}\n  For \\( 0<\\beta\\le2 \\),~\\eqref{eq:z-translate} gives a version of the density of \\( \\harm_M \\) relative to the law of \\( X_{\\beta,M} \\).\n  It is finite, strictly positive and satisfies\n  \\begin{equation}\\label{eq:log-bias}\n    \\big|\\log Z_{\\beta, M}(w + u) - \\log Z_{\\beta, M}(w)\\big|\n    \\le |r_\\beta|s_\\beta\\|u\\|_\\infty\n  \\end{equation}\n  for \\( w, u\\in \\mathfrak H_M \\). As \\( \\beta\\uparrow2 \\), \\( Z_{\\beta, M}\\to Z_{2, M} \\) locally uniformly.\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Paper.projected_density",
+        "module": "DiskDet.PaperModes",
+        "path": "DiskDet/PaperModes.lean",
+        "line": 35
+      },
+      {
+        "name": "DiskDet.TripleAction.Paper.density_limit",
+        "module": "DiskDet.PaperModes",
+        "path": "DiskDet/PaperModes.lean",
+        "line": 75
+      }
+    ],
+    "argument": "Integrating the translation identity gives the projected density. The logarithmic bound controls its variation on compact sets and yields locally uniform convergence as the boundary exponent approaches two."
+  },
+  {
+    "id": "lem:harmonic-tail",
+    "label": "Lemma C.3",
+    "topic": "Conditional moment of a high mode",
+    "manuscript": "source/main.tex",
+    "line": 1663,
+    "end_line": 1668,
+    "statement_sha256": "30a2b87d198f9d9b15b09cfd3c73a4c4341a1be5479afdd2fc1ca1b7c55e9f0e",
+    "statement_tex": "\\begin{lemma}\\label{lem:harmonic-tail}\n  Let \\( e(z)=\\sqrt{2/n}\\,\\Re z^n \\) or \\( \\sqrt{2/n}\\,\\Im z^n \\), and \\( \\xi=(\\harm_n,e)_\\nabla \\). Then for all \\( 0\\le M<n \\) and \\( C=\\sqrt2\\,s_\\beta(3+|r_\\beta|) \\),\n  \\begin{equation}\\label{eq:mode-moment}\n    \\E[\\cosh\\xi\\mid\\harm_M]\\le e^{(1/2+C)/(Q^\\partial)^2}.\n  \\end{equation}\n\\end{lemma}",
+    "status": "Checked",
+    "declarations": [
+      {
+        "name": "DiskDet.TripleAction.Paper.high_mode",
+        "module": "DiskDet.PaperModes",
+        "path": "DiskDet/PaperModes.lean",
+        "line": 49
+      }
+    ],
+    "argument": "Translate one higher mode in both directions while keeping the lower projection fixed. Averaging the two exponential inequalities gives the conditional hyperbolic cosine bound for either real mode."
+  }
+]

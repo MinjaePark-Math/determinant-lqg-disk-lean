@@ -1,0 +1,56 @@
+\pdfminorversion=6
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{mathtools,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage[titles]{tocloft}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftdotsep}{2}
+\setlength{\cftbeforesecskip}{6pt}
+\usepackage{xcolor}
+
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=green!40!black,
+  urlcolor=blue!70!black,
+  linktoc=all,
+  bookmarksdepth=2,
+  pdfauthor={Minjae Park},
+  pdftitle={Determinant weighting of a Liouville quantum disk},
+  pdfsubject={Bulk and boundary background charges in Liouville quantum gravity}
+}
+\usepackage[
+  backend=biber,
+  style=alphabetic,
+  maxalphanames=4,
+  maxnames=8,
+  maxbibnames=20,
+  giveninits=true
+]{biblatex}
+\renewcommand*{\multicitedelim}{\addcomma\space}
+\addbibresource{references.bib}
+\setlength{\bibitemsep}{0pt}
+\AtBeginBibliography{\small\sloppy\setlength{\baselineskip}{10.8pt}}
+
+\setlength{\parskip}{1.2pt plus 0.3pt}
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\newtheorem{inputtheorem}{Input}
+\renewcommand{\theinputtheorem}{\Alph{inputtheorem}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{openquestion}[theorem]{Open question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem*{remark*}{Remark}
+\setcounter{tocdepth}{2}

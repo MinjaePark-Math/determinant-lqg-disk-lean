@@ -1,0 +1,26 @@
+name: Verify the Lean proofs and the paper links
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the release inventory and manuscript links
+        run: python3 scripts/check_release.py
+      - uses: leanprover/lean-action@v1
+        with:
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "true"
+      - name: Rebuild the library and compare the kernel declarations
+        run: python3 verify.py --jobs 2

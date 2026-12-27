@@ -1,0 +1,762 @@
+'DiskDet.Sobolev.DirichletHeat.spectral_ratio_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.DirichletHeat.spectral_anomaly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.DirichletHeat.spectral_disk_weighting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.family_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.family_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.family_resampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.joint_chart_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.spectral_fixed_bulk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.spectral_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.spectral_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.spectral_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.identify_family_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.candidate_critical_passage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.Semicircle.critical_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.critical_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.critical_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.spectral_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.spectral_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.spectral_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.spectral_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.spectral_unmodified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.adjusted_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.adjusted_tilt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.adjusted_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.ExtraField.representative_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.ExtraField.supercritical_two_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.ExtraField.forget_then_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.family_harmonic_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.family_mode_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.Semicircle.restore_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.joint_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.original_length_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.AtomTest.diffuse_of_unmarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.identify_from_harmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.harmonic_chart_passage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Block.supercritical_from_harmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.joint_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.representative_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.critical_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.unmarked_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.identify_from_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.disintegrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.identify_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.tilted_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.original_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.disk_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.scaled_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.critical_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.critical_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.supercritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.remove_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.free_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.identify_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.free_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.gaussian_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.subcritical_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.pin_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.centered_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.comparison_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Palm.MarkLimit.Reserve.circle_fractional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.FunctionField.toLocal_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.radial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.cost_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Bands.tail_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Bands.full_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Bands.Coupling.original_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Bands.Coupling.selected_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.body_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.radial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.two_pole_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.twoPoles_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.base_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.center_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.restrict_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.free_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Projection.bands_converge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Projection.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Projection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Projection.uniform_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Projection.Y_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Projection.Symmetries.original_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Projection.Symmetries.marked_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.arc_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.full_mixed_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.finite_gaussian_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.radial_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.increment_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.independent_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.modification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.path_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.path_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.path_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.driver_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.driver_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.interval_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.central_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Stationary.local_control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Stationary.disk_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Stationary.selected_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.general_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.difference_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.joint_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Sampling.integral_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Sampling.nonnegative_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Sampling.line_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.window_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.approx_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.window_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.each_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.projected_joint_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.projected_disk_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.projected_selected_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.disk_from_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.pin_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.adjust_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.pin_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.adjust_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Projection.freeLength_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.change_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.changePin_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.joint_pole_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.read_freeLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.inversion_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.maximum_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.family_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.moved_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.unique_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.peakTime_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.centered_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.centered_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.recut_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.anchored_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.radial_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.radial_palm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.peakMass_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.peakMass_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.radial_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.residual_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.unchanged_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.restricted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.independent_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.independent_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.move_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.move_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.independent_bands' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.move_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.independent_lengths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.disk_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.move_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.pinned_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.move_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.independent_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.independent_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.joint_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.lateral_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.field_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.length_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.pole_disintegration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.assembled_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.norm_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.norm_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.zoomPath_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.peakMass_finite_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.centered_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Direction.radial_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.total_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.total_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.result_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.centered_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.half_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.survival_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.conditioned_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.meander_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.survival_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.survival_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.instant_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.hit_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.chance_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.above_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.uniform_chance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.remaining_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.split_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.conditioned_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.resample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.remain_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.reward_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.pay_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.rational_resample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.future_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.alive_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.conditioned_future' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.survive_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Mirror.reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Mirror.absorbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Mirror.prefix_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Mirror.transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.gaussian_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.block_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.probe_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.probe_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.normalized_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.entrance_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Joint.joint_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Joint.restart_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.observable_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.history_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.entrance_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.Moments.moment_recursion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.Moments.product_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.Moments.radial_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.Moments.Shape.half_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.Moments.Shape.radial_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiameterGreen.Grid.Contest.Crossing.Transfer.Moments.Shape.meander_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.centered_eq_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.assembled_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.pole_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.radial_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.direct_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.length_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.conditioned_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.bessel_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.raw_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.poles_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.raw_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.unbiased' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.near_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.unit_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.original_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.conditioned_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.inside_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.disk_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.Sobolev.Cutoff.tendsto_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.changed_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.local_subcritical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.local_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.chaos_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.chaos_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.low_version' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.high_version' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.realizes_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.realizes_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.unique_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.unique_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.exists_unique_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.exists_unique_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.from_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.input_C' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.move_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.dilate_vector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.moved_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.bulk_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.point_transform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.full_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.all_times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.dual_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.translate_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.lateral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.uncharged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.harmonic_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.measure_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.image_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.shifted_joint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.raise_output' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.fixed_peak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.whole_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.conditioned_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.double_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.pole_measure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.pole_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.raw_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.original_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.readMarks_carried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.fixed_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.third_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.marked_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.band_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.target_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.slide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.no_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.height_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.windows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.evaluate_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.original_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.geometry_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.mean_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.raw_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.realizes_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.unique_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.exists_unique_subcritical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.identify_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.third_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.pair_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.support_carried' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.resample_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.normalized_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.stable_fresh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.compare_fresh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.size_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.size_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.placed_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.target_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.target_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.same_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.target_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.marked_identification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.ordinary_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.ordinary_rescaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.shift_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.disk_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.scaled_harmonic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.adjusted_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.ordinary_at_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.harmonic_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.recover_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.harmonic_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.joint_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.tilted_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.input_B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.supercritical_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.supercritical_rotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.record_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.chart_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.moved_records' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.paperConstant_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.harmonic_records' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.marked_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.uniform_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.projections_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.supercritical_two_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.TripleAction.Paper.haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.length_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.harmonic_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.perimeter_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.paperModes_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.projected_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.high_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.density_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.boundary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.adjusted_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.integral_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.has_smooth_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.DirichletHeat.spectral_ratio_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.DirichletHeat.spectral_cutoff_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.Neumann.weakBasis_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.Neumann.weak_boundary_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.Neumann.weakLaw_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.conformal_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.projection_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.projection_recovery_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.PerimeterDimension.measurable_fullMassDimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.Change.RadialDimension.automorphism_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiskDet.DiskInsertions.field_marked_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.subcritical_boundary_chaos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Semicircle.length_from_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Upper.half_plane_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
