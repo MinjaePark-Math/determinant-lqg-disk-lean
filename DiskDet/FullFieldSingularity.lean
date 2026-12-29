@@ -1,7 +1,7 @@
 import DiskDet.LiouvilleField
 
 /-!
-# Mutual singularity of the observed laws (Remark after Theorem 1.3)
+# Mutual singularity of the observed laws (Remark 2.6)
 
 Singularity can be lost under pushforward. Here the same Borel decoder
 recovers both infinite sequences at all positive charges, so a separating

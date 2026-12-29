@@ -3,7 +3,7 @@ import DiskDet.ModeChange
 
 /-! # The determinant weight on the retained pair
 
-The determinant and three evaluations in Proposition 4.8 are computed on
+The determinant and three evaluations in Proposition 4.10 are computed on
 the smooth disk functions. The zero-extended functions are also identified
 with their images in the Sobolev realization of the projections. -/
 

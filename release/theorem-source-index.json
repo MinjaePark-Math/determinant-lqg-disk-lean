@@ -77107,6 +77107,17 @@
     "module": "DiskDet.PaperReadout",
     "type_sha256": "310857f47d78e998eab21559097d4d30e665869669253a7e94366dcb7e9c1a9d"
   },
+  "DiskDet.TripleAction.Paper.normalized_boundary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DiskDet/PaperGeometry.lean",
+    "line": 61,
+    "module": "DiskDet.PaperGeometry",
+    "type_sha256": "575be6f0dbeb66a7d5d9ef782c6e5ea2185b8218edf71fdbf507758dae02944b"
+  },
   "DiskDet.TripleAction.Paper.paperModes_eq": {
     "axioms": [
       "Classical.choice",
@@ -77161,6 +77172,17 @@
     "line": 52,
     "module": "DiskDet.PaperGeometry",
     "type_sha256": "402a6b02e6bd5c9842fd9aec3f93c93ca29c484e0de8ef956d23dd5e17c20fb1"
+  },
+  "DiskDet.TripleAction.Paper.standard_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DiskDet/PaperGeometry.lean",
+    "line": 91,
+    "module": "DiskDet.PaperGeometry",
+    "type_sha256": "74f820598a75052e7999dc25cf92bc1b95189cb05a20262ffa2504de1da52fd3"
   },
   "DiskDet.TripleAction.Paper.tail_bound": {
     "axioms": [

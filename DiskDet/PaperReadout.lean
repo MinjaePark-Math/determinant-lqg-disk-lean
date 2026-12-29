@@ -1,7 +1,7 @@
 import DiskDet.StripMovingMarkedEmbedding
 import DiskDet.EndpointHarmonicReadout
 
-/-! Proposition 4.9 in the length convention of the manuscript. -/
+/-! Proposition 4.11 in the length convention of the manuscript. -/
 open MeasureTheory ProbabilityTheory Set Filter Topology
 open scoped ENNReal NNReal BoundedContinuousFunction
 noncomputable section

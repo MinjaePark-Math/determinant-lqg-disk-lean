@@ -1,7 +1,7 @@
 import DiskDet.BarrierObstruction
 import DiskDet.DiskCriterion
 
-/-! # Theorem 1.5, necessity for the actual disk law
+/-! # Theorem 1.7, necessity for the actual disk law
 
 Restriction to a positive scalar leaves the Fourier coordinates standard.
 The mark may depend on the entire field. Invariance gives a vanishing

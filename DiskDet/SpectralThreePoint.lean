@@ -88,7 +88,7 @@ theorem spectral_change :
     exact hl
 
 /-- With the low-mode forecast and the target length convention, the
-whole field and the perimeter converge jointly (Corollary 4.10). -/
+whole field and the perimeter converge jointly (Corollary 4.12). -/
 theorem spectral_recovery :
     ∃ laws : ℕ × ℕ → Ensemble,
       (∀ i, (laws i).toMeasure = (spectralPair A L ha hb ζ i).map

@@ -56,7 +56,7 @@ theorem adjusted_record (hs : b < 2) (i : ℕ × ℕ) :
   rw [subcritical_modes A hb hs]
   rfl
 
-/-- Corollary 4.10 with any source exponent in (0,2] and any target in
+/-- Corollary 4.12 with any source exponent in (0,2] and any target in
 (0,2). The output perimeter K may differ from the input perimeter L. -/
 theorem adjusted_recovery (hs : b < 2) :
     ∃ laws : ℕ × ℕ → Ensemble,
@@ -143,7 +143,7 @@ theorem adjusted_joint (hs : b < 2) (i : ℕ × ℕ) :
   rw [subcritical_modes A hb hs]
   exact h
 
-/-- Proposition 4.11 for every source and every different subcritical
+/-- Proposition 4.13 for every source and every different subcritical
 target. The original boundary record forces singularity of all limits. -/
 theorem adjusted_unmodified (hs : b < 2) (hL : 0 < L) (hne : a ≠ b) :
     let Q := qDisk A (adjustedFamily A hb) q b L

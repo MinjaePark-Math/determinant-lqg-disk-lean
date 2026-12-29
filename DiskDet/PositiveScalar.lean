@@ -1,7 +1,7 @@
 import DiskDet.RadialRecovery
 import DiskDet.FullFieldFinite
 
-/-! # Normalizing the positive scalar restriction in Theorem 1.5 -/
+/-! # Normalizing the positive scalar restriction in Theorem 1.7 -/
 open MeasureTheory Complex Set Metric Filter InnerProductSpace
 open scoped ComplexConjugate ContDiff RealInnerProductSpace Topology
 set_option synthInstance.maxHeartbeats 100000

@@ -5,7 +5,7 @@ import Mathlib.MeasureTheory.Measure.Portmanteau
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Topology.MetricSpace.Thickening
 
-/-! Measurability of the infimum over full-mass Borel carriers in Theorem 3.1. -/
+/-! Measurability of the infimum over full-mass Borel carriers in Proposition 4.3. -/
 
 open Set MeasureTheory Filter TopologicalSpace
 open scoped ENNReal NNReal Topology

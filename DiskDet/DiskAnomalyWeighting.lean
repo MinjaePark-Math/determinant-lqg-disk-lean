@@ -790,7 +790,7 @@ open FourierTrace
 set_option maxHeartbeats 650000
 set_option synthInstance.maxHeartbeats 100000
 
-/-- The three conclusions of Theorem 1.3 on the unit disk, for the
+/-- The three conclusions of Theorem 1.4 on the unit disk, for the
 ratio determined by the two Dirichlet spectral series. -/
 theorem spectral_disk_weighting (B : SmoothBasis)
     {p q b d : ℝ} (hp : 0 < p) (hq : 0 < q) (hb : 0 < b) (hd : 0 < d) :

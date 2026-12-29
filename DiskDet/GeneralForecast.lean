@@ -190,7 +190,7 @@ def shiftScalar (b : ℝ) (C : (ℕ → ℝ) → ℝ) (x : ℕ → ℝ) :=
 theorem shiftScalar_meas (b : ℝ) (hc : Measurable C) : Measurable (shiftScalar b C) :=
   hc.sub measurable_const
 
-/-- Corollary 4.10 with the conditional arctangent taken in the target
+/-- Corollary 4.12 with the conditional arctangent taken in the target
 semicircle convention, at any two boundary exponents. -/
 theorem family_forecast_exact (hc : Measurable C) (hr : Measurable R)
     (hid : ((sampleLaw q (familyModes A hb).toMeasure).map

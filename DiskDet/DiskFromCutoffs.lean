@@ -68,7 +68,7 @@ theorem ChartLaw.admissible (h : ChartLaw a.β P) (hr : a.r = boundaryCharge a.�
   · rw [rate,hr]
     exact h.translation hζ
 
-/-- Theorem 1.6(ii) and Proposition 4.8 with the analytic input conditions
+/-- Theorem 1.8(ii) and Proposition 4.10 with the analytic input conditions
 specified above for each chart. The projection law is an equality in
 H⁻¹ × H⁻¹ and the weak limit is in H⁻¹. -/
 theorem weighting_from_cutoffs (B : SmoothBasis) {det : (ℂ → ℝ) → ℝ}

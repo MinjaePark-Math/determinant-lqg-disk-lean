@@ -77,7 +77,7 @@ theorem disk_unique (B : SmoothBasis) {p q : ℝ} (hp : 0 < p) (hq : 0 < q)
   exact uniform_unique (haar_left M) measurable_change change_mul hu hu' forget
     measurable_forget forget_orbit (fun d => ⟨1,(change_one _).symm⟩)
 
-/-- Theorem 1.5 (ii) implies (iii) on the disk dual, for an arbitrary
+/-- Theorem 1.7 (ii) implies (iii) on the disk dual, for an arbitrary
 left Haar normalization and any two positive charges. -/
 theorem embedding_to_mark (B : SmoothBasis) {p q : ℝ} (hp : 0 < p) (hq : 0 < q)
     (hu : Embedded (diskLaw B p q) M change sectionField) :

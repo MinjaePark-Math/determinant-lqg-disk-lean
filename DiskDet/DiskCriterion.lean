@@ -1,6 +1,6 @@
 import DiskDet.DiskMixture
 
-/-! # Theorem 1.5 specialized to the actual unmarked distribution and disk quotient
+/-! # Theorem 1.7 specialized to the actual unmarked distribution and disk quotient
 
 The two remaining inputs are written with the concrete fields. The
 perimeter integral is the field marginal of Proposition 3.6, tested

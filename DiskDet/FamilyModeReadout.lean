@@ -3,7 +3,7 @@ import DiskDet.SpectralFamily
 
 /-! # Restoring the zero mode and the length from all harmonic coefficients
 
-The unnormalized length in Proposition 4.9 has total mass L exp(-s c).
+The unnormalized length in Proposition 4.11 has total mass L exp(-s c).
 Its normalization recovers the probability measure on the boundary, and
 its total mass determines the missing constant at any positive perimeter.
 -/

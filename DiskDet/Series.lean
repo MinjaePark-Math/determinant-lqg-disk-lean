@@ -69,7 +69,7 @@ theorem mode_summable (z : ℕ → Lp ℝ 2 μ) (hz : Orthonormal ℝ z)
     Summable (fun j => mode (z j) (v j)) :=
   ((mode_orthogonalFamily z hz).summable_iff_norm_sq_summable v).mpr hv
 
-/-- Exact mean-square error in Section 5.2. The tail is indexed starting at n. -/
+/-- Exact mean-square error. The tail is indexed starting at n. -/
 theorem cutoff_mean_square (z : ℕ → Lp ℝ 2 μ) (hz : Orthonormal ℝ z)
     (v : ℕ → E) (hv : Summable (fun j => ‖v j‖ ^ 2)) (a b : ℝ) (n : ℕ) :
     ‖(a - b) • (∑' j, mode (z (j+n)) (v (j+n)))‖ ^ 2 =

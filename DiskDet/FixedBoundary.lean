@@ -1,6 +1,6 @@
 import DiskDet.CenteredField
 
-/-! Proposition 4.1 and Theorem 1.6(i) on a split disk law. The weight is
+/-! Proposition 4.1 and Theorem 1.8(i) on a split disk law. The weight is
 a function of the observed field. The proof recovers the coordinates using
 continuous probes and requires only almost-sure annihilation of the background. -/
 

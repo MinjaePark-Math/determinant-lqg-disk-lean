@@ -5,7 +5,7 @@ import Mathlib.MeasureTheory.Function.EssSup
 import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLog
 
-/-! The two descriptions of the boundary dimension in Section 3.1.
+/-! The two descriptions of the boundary dimension in Section 4.1.
 We work with Borel measures on a metric space, so the boundary circle and
 arcs in a chart are admissible. We treat the infimum over full-mass carriers
 and the measurable statistic read from the masses of shrinking balls. -/

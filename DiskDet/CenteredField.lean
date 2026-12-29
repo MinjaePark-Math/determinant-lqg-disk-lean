@@ -2,7 +2,7 @@ import DiskDet.TwoCharge
 import DiskDet.Quenched
 import DiskDet.Boundary
 
-/-! The common field reconstruction in Theorem 1.3. The Hilbert space can be
+/-! The common field reconstruction in Theorem 1.4. The Hilbert space can be
 any separable real Hilbert space. Both series are read along the full sequence,
 with no dependence of the observation on the cutoffs or the charges. -/
 

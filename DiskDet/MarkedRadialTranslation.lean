@@ -91,7 +91,7 @@ end
 
 /-! ## BoundaryThreshold -/
 section
-/-! # Necessity in Theorem 1.5 by truncated one- and two-point estimates
+/-! # Necessity in Theorem 1.7 by truncated one- and two-point estimates
 
 This argument uses no convergence theorem for multiplicative chaos.
 A putative mark forces concentration at every exponent strictly above
@@ -456,7 +456,7 @@ end
 
 /-! ## HaarDiskCriterion -/
 section
-/-! # Arbitrary normalization of the Haar measure in Theorem 1.5
+/-! # Arbitrary normalization of the Haar measure in Theorem 1.7
 
 Necessity uses no assumptions on boundary chaos or on a candidate
 disk law. For sufficiency the joint embedding identity remains an

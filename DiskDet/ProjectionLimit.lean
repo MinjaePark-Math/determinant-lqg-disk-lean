@@ -2,7 +2,7 @@ import Mathlib.MeasureTheory.Measure.Portmanteau
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 import Mathlib.Tactic
 
-/-! The tail argument of Proposition 4.8. Matching projected laws suffices.
+/-! The tail argument of Proposition 4.10. Matching projected laws suffices.
 The comparison works across different sample spaces and does not have to
 choose versions of conditional probabilities or a common coupling. -/
 

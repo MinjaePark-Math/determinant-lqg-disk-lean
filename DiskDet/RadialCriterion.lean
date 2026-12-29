@@ -1,7 +1,7 @@
 import DiskDet.RadialAction
 import DiskDet.RadialLaw
 
-/-! # Necessity in Theorem 1.5, reduced to subcritical radial chaos
+/-! # Necessity in Theorem 1.7, reduced to subcritical radial chaos
 
 All observations and the probability restriction are functions of the
 unmarked distribution. In particular there is no independence assumption

@@ -1,68 +1,72 @@
 {
   "inputs": {
-    "formalization/coverage.json": "2aecee9ffc2ccea129b22b76720440e2b065de242ee01eb9359cebc926475fc6",
+    "formalization/coverage.json": "2acc62d1d0b8a908f570bd454b7172527ccfea4d9aa9034203f6bbe099c7a1a0",
     "paper/verification.tex": "9480f8be0d1c35ffd14041cd94c2e11dc2e3394fdd0b52c7b9dc6db9ccbe80f4",
-    "scripts/build_paper.py": "628319e02ca444cc98490398343a6d07b8c8c05a3c4478a8070318147d71ff80",
+    "scripts/build_paper.py": "522a5597f17e30974b4f76df59fada8420c1a40ab17eacf43cb6c07bded75389",
     "source/figures/polyakov-disk-1.png": "b1d5ed795bae4254d4d4ce3ff8bf601a21b4b61dd4a5aa7275e9859f79bd3dc6",
     "source/figures/polyakov-disk-3.png": "7f79aa88e5620dd68a26123f68f8abfd911a3be19f0b3ccbd876656c8f3b6036",
     "source/figures/polyakov-disk-minus2.png": "e4eee88a3fb5314d47275c4b5b05d4ba74b65b90add34dc5d9cb4d39b156c665",
-    "source/macros.tex": "9e833d52f5973686cd11af2df694a311d9ef3f4753a69d7eb7bc5e9d817ed3c8",
-    "source/main.tex": "4d101d75b9680488d6b6524731b04ec2c73c4b0b8e9d97dbb6354461e224ca2e",
-    "source/preamble.tex": "c407ae26f0c464ff6b102ede3fb009ff20079f93ad630fdb455ce5c7fa533bab",
-    "source/references.bib": "5e9052b77c71e545011960865e6c8fae6f7d263c91930c0fe41a9f39f1939d11"
+    "source/macros.tex": "dec30c6e642b60131588ebd9bf485382fc20348a742f39e441469891542c7268",
+    "source/main.tex": "5939f43d8ca6ed3925ca7ae903049d8a2f8341f809db3e141a22c0358cf65071",
+    "source/preamble.tex": "8fb3b2b3b6f8fda504277f4dc670e6568a21efe5ab81c9465efe11c8a9126e3f",
+    "source/references.bib": "fc6f2f968edcb2ec4130af5d7d5e7a9f0fa34a29f8c66202db15555f3c3a22cb"
   },
   "paper_locations": {
     "cor:cross-disk": {
-      "number": "4.10",
-      "page": 20
+      "number": "4.12",
+      "page": 21
+    },
+    "cor:standard-limit": {
+      "number": "4.4",
+      "page": 17
     },
     "input:anomaly": {
       "number": "A",
-      "page": 11
+      "page": 12
     },
     "input:near-critical": {
       "number": "C",
-      "page": 25
+      "page": 26
     },
     "input:subcritical-law": {
       "number": "B",
-      "page": 25
+      "page": 26
     },
     "lem:boundary-chaos": {
       "number": "A.2",
-      "page": 24
+      "page": 25
     },
     "lem:critical-length": {
       "number": "A.1",
-      "page": 24
+      "page": 25
     },
     "lem:disk-tail": {
-      "number": "4.7",
+      "number": "4.9",
       "page": 19
     },
     "lem:free-length-measurable": {
       "number": "A.3",
-      "page": 24
+      "page": 25
     },
     "lem:half-plane-normalization": {
       "number": "B.1",
-      "page": 27
+      "page": 28
     },
     "lem:harmonic-tail": {
       "number": "C.3",
-      "page": 30
+      "page": 31
     },
     "lem:mark-factor": {
       "number": "4.5",
-      "page": 17
+      "page": 18
     },
     "lem:marked-embedding": {
       "number": "B.2",
-      "page": 27
+      "page": 28
     },
     "lem:mode-density": {
       "number": "C.2",
-      "page": 29
+      "page": 30
     },
     "lem:projection-recovery": {
       "number": "2.5",
@@ -70,7 +74,7 @@
     },
     "lem:translation": {
       "number": "C.1",
-      "page": 29
+      "page": 30
     },
     "prop:boundary-dimension": {
       "number": "4.3",
@@ -82,14 +86,14 @@
     },
     "prop:disk-weyl-change": {
       "number": "4.1",
-      "page": 16
+      "page": 17
     },
     "prop:free-boundary-split": {
       "number": "2.2",
-      "page": 9
+      "page": 10
     },
     "prop:harmonic-recovery": {
-      "number": "4.9",
+      "number": "4.11",
       "page": 20
     },
     "prop:invariance": {
@@ -97,8 +101,8 @@
       "page": 10
     },
     "prop:mode-change": {
-      "number": "4.8",
-      "page": 19
+      "number": "4.10",
+      "page": 20
     },
     "prop:standard-family": {
       "number": "3.5",
@@ -106,24 +110,24 @@
     },
     "prop:uniform-embedding": {
       "number": "3.6",
-      "page": 14
+      "page": 15
     },
     "prop:unmodified-boundary": {
-      "number": "4.11",
+      "number": "4.13",
       "page": 21
     },
     "thm:fixed-perimeter": {
-      "number": "1.6",
+      "number": "1.8",
       "page": 9
     },
     "thm:uniform": {
-      "number": "1.5",
+      "number": "1.7",
       "page": 8
     },
     "thm:unrestricted": {
-      "number": "1.3",
+      "number": "1.4",
       "page": 7
     }
   },
-  "pdf_sha256": "cb99c5c2860fef9960d15ce9921e335828b2ce359a6a7db3d849480f3848e5fa"
+  "pdf_sha256": "16c15ca1cc7a04937a295a1f0b29666b21511209bedd96bb6ee78b1792b12e27"
 }

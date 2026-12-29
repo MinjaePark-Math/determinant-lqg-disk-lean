@@ -153,7 +153,7 @@ theorem reconstructed_joint_law (μ : Measure X) [SFinite μ]
       ((μ.withDensity t).map reconstruct).prod target := by
   rw [split_weight μ ν hs ht hw hpos hfin, ← Measure.map_prod_map _ _ hr hc, hlaw]
 
-/-- The combined cutoff law of Theorem 3.2, for a supplied chart law for the
+/-- The combined cutoff law, for a supplied chart law for the
 boundary field, its two raw lengths, and the target reconstruction. This uses
 the actual product Gaussian, the anomaly power with matter exponent, and the
 normalized ratio of the two raw-length biases. It also applies with a separate

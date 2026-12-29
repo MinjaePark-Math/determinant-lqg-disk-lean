@@ -191,7 +191,7 @@ theorem pairLaw_limit (σ : Ensemble) (p q : ℝ) :
   filter_upwards [coupledPair_limit B σ p q] with z hz
   exact (f.continuous.tendsto _).comp hz
 
-/-- The joint law in Proposition 4.1 and Theorem 1.6(i) for a disk
+/-- The joint law in Proposition 4.1 and Theorem 1.8(i) for a disk
 specified by its independent split in the three-point chart. -/
 theorem fixed_perimeter {det : (ℂ → ℝ) → ℝ} (hdet : PolyakovAlvarez det)
     {ρ : Ensemble} (hρ : ∀ᵐ z ∂ρ.toMeasure, WeakHarmonic z.1)

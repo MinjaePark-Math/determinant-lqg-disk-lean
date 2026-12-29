@@ -1,7 +1,7 @@
 import DiskDet.ModeChangeDensity
 import DiskDet.DiskRemainder
 
-/-! Section 4, Proposition 4.8 and Theorem 1.6(ii). Finite and limiting
+/-! Section 4, Proposition 4.10 and Theorem 1.8(ii). Finite and limiting
 claims are proved from the same two sets of projection and translation data.
 The remainder hypotheses use the original, unweighted laws only. -/
 open Filter MeasureTheory ProbabilityTheory Topology

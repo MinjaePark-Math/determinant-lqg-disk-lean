@@ -133,7 +133,7 @@ theorem diskWeight_eq (B : SmoothBasis) {det : (ℂ → ℝ) → ℝ} (h : Polya
   funext W
   simp only [diskWeight,h.bulk,h.harmonic,TwoCharge.tilt,Function.comp_apply]
 
-/-- Theorem 1.3 for the unit disk, assuming precisely the smooth anomaly
+/-- Theorem 1.4 for the unit disk, assuming precisely the smooth anomaly
 formula on the determinant side. Both cutoffs diverge in the product order. -/
 theorem disk_weighting (B : SmoothBasis) {det : (ℂ → ℝ) → ℝ} (h : PolyakovAlvarez det)
     {p q b d : ℝ} (hp : 0 < p) (hq : 0 < q) (hb : 0 < b) (hd : 0 < d) :

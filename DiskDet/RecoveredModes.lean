@@ -5,7 +5,7 @@ import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import Mathlib.Tactic
 
 /-!
-# Recovery from the target harmonic filtration (Corollary 4.10)
+# Recovery from the target harmonic filtration (Corollary 4.12)
 
 The conditional perimeter is specified by its integrals against continuous
 functions on a compact metric boundary. A countable dense family suffices to

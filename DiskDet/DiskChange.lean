@@ -103,7 +103,7 @@ def sumPair {n k : ℕ} (v : Block n k) : H0 × H0 :=
 
 def cutoffPair (i : ℕ × ℕ) : H0 → H0 × H0 := sumPair B ∘ extract B i.1 i.2
 
-/-- Proposition 4.8 and Theorem 1.6(ii) for the centered disk laws.
+/-- Proposition 4.10 and Theorem 1.8(ii) for the centered disk laws.
 The two laws may have different translation exponents. -/
 theorem change_disk :
     (∀ i, IsProbabilityMeasure (reweighted B det ζ a b P Q r t i) ∧

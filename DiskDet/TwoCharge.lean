@@ -1,6 +1,6 @@
 import DiskDet.SequenceLaw
 
-/-! Theorem 1.3(i), in energy coordinates. The two Gaussian blocks are infinite.
+/-! Theorem 1.4(i), in energy coordinates. The two Gaussian blocks are infinite.
 The third coordinate has an infinite exponential measure. The anomaly formula
 is used in the definition of the two determinant factors. -/
 

@@ -1,6 +1,6 @@
 import DiskDet.FullFieldRecovery
 
-/-! Theorem 1.3 in the Hilbert series model, now with the likelihood applied
+/-! Theorem 1.4 in the Hilbert series model, now with the likelihood applied
 to the field itself. In particular, the law on the left of the integral
 limit is defined by weighting the original law on E. -/
 

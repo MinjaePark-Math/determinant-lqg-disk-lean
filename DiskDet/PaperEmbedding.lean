@@ -1,6 +1,6 @@
 import DiskDet.StripMovingMarkedEmbedding
 
-/-! Theorem 1.5 for any normalization of Haar measure and the identified harmonic family. -/
+/-! Theorem 1.7 for any normalization of Haar measure and the identified harmonic family. -/
 open MeasureTheory ProbabilityTheory Set Filter Topology
 open scoped ENNReal NNReal BoundedContinuousFunction
 noncomputable section

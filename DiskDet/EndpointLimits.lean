@@ -21,7 +21,7 @@ set_option synthInstance.maxHeartbeats 150000
 variable (A : SmoothBasis) {a b p q : ℝ} (ha : a ∈ Ioc (0:ℝ) 2)
   (hb : b ∈ Ioc (0:ℝ) 2) (hp : 0 < p) (hq : 0 < q) (L K : ℝ≥0)
 
-/-- Corollary 4.10 for the whole family, including either endpoint.
+/-- Corollary 4.12 for the whole family, including either endpoint.
 The readout is chosen once for the target and works for every source.
 The scalar translation precedes the conditional arctangent expectation. -/
 theorem joint_recovery (hK : 0 < K) :
@@ -42,7 +42,7 @@ theorem joint_recovery (hK : 0 < K) :
   intro a p ha hp L
   exact family_forecast_exact A ha hb hp hq L K hC hR hid
 
-/-- Proposition 4.11. Tightness and the target field marginal persist,
+/-- Proposition 4.13. Tightness and the target field marginal persist,
 but every subsequential limit is singular to the target joint law when
 the two boundary exponents differ. -/
 theorem original_length_limits (hL : 0 < L) (hne : a ≠ b) :

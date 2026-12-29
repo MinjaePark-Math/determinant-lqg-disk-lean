@@ -1,12 +1,12 @@
 DiskDet on Windows
 Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
-Project SHA256 106242a71b0670f5461de9a19cf552619dfe5f8c770d466ea2b14687f109ec1e
+Project SHA256 b6e7c39a88b6ad7d1e7503c1caafd0bd56e904417f6935e483aeecae86a2026b
 Replay script SHA256 203625f68b849377a1fa8f1593f676dcd45bdaac6df2e89df65c9c01db150b1a
 
 Compiler-generated partial implementation DiskDet.TripleAction.Palm.MarkLimit.alive._unsafe_rec is outside kernel replay.
 Compiler-generated partial implementation DiskDet.Sobolev.DirichletHeat.stage._unsafe_rec is outside kernel replay.
 Inventory includes 2 compiler-generated partial implementations.
-Replaying 30015 declarations in 957 modules including the root.
+Replaying 30017 declarations in 957 modules including the root.
 Rechecking shared theorem PiLp.normedAddCommGroup.congr_simp as _diskReplay.PiLp.normedAddCommGroup.congr_simp
 Checked 50 modules, 1238 declarations through DiskDet.FullFieldProjection
 Checked 100 modules, 2131 declarations through DiskDet.RadialNoise
@@ -26,5 +26,5 @@ Checked 750 modules, 26566 declarations through DiskDet.StripPeakMass
 Checked 800 modules, 27238 declarations through DiskDet.StripSurvivalKernel
 Checked 850 modules, 27817 declarations through DiskDet.StripIdentified
 Checked 900 modules, 28893 declarations through DiskDet.StripOriginalGlue
-Checked 950 modules, 29932 declarations through DiskDet.UpperApprox
-Kernel replay passed for 30015 declarations in 957 modules including the root.
+Checked 950 modules, 29934 declarations through DiskDet.UpperApprox
+Kernel replay passed for 30017 declarations in 957 modules including the root.

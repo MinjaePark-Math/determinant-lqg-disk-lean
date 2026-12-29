@@ -16,10 +16,10 @@ PAGES = [
      r"The paper first changes a measure on fields, then identifies the disk mixture, and finally changes a probability law at fixed perimeter. Click a result number to return to the statement. Each file below is in \texttt{DiskDet/}."),
     (4, "Fields and determinants",
      r"The Gaussian decomposition gives two independent coordinate blocks. Their finite energies enter the conformal anomaly formula. The spectral construction also supplies a proof of Input A."),
-    (5, "Choosing a disk representative",
-     r"The three marks are drawn from the normalized boundary length. The selected chart keeps track of the field and the measure together. This matters when passing to the critical limit."),
+    (6, "The disk law and the standard limit",
+     r"The three marks select a chart. At fixed perimeter the normalized boundary measure identifies the boundary parameter even after changing the bulk charge."),
     (6, "Changing the boundary charge",
-     r"The two notions of joint convergence differ in what they do with the length record. Compare Corollary 4.10 with Proposition 4.11."),
+     r"The two notions of joint convergence differ in what they do with the length record. Compare Corollary~\ref{cor:cross-disk} with Proposition~\ref{prop:unmodified-boundary}."),
     (5, "Boundary length and the strip law",
      r"The semicircle convention fixes the unit of length. In the critical limit the strip construction uses the rescaling $1/[2(2-\gamma)]$ before taking the logarithm of the perimeter."),
     (5, "Embeddings and harmonic modes",
@@ -68,14 +68,14 @@ def render(rows):
         if page == 1:
             guide.extend([r"""\vspace{20pt}\par{\sffamily\bfseries\color{leanblue}Reading the formal statements}\par
 \smallskip
-The guide lists entry points for 25 results and three inputs. Each proof can use
+The guide lists entry points for 26 results and three inputs. Each proof can use
 several declarations. For the full signatures, see \texttt{formalization/STATEMENTS.md}.
 The coverage table links each statement to its proofs. The comparison between the
 formal definitions and the mathematical prose requires mathematical judgment."""])
         if page == 6:
             guide.append(r"""\vspace{15pt}\par{\small\color{leanslate}The repository contains the original manuscript separately in
 \texttt{source/}. The Lean formalization and these guide notes were prepared with AI assistance.}\par""")
-    if idx != len(rows) or idx != 28:
+    if idx != len(rows) or idx != 29:
         raise ValueError("Review guide grouping")
     guide.append(r"\endgroup")
     return tex.replace(r"\end{document}", "\n".join(guide) + "\n" + r"\end{document}")

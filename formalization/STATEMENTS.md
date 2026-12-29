@@ -1,10 +1,10 @@
 # The manuscript statements in Lean
 
-Lean printed 58 distinct signatures for the 28 rows of the [coverage table](PAPER_COVERAGE.md). Each heading links to the corresponding statement in the accompanying paper. Several results use more than one theorem or a named predicate. The linked source files in the table give the definitions.
+Lean printed 62 distinct signatures for the 29 rows of the [coverage table](PAPER_COVERAGE.md). Each heading links to the corresponding statement in the accompanying paper. Several results use more than one theorem or a named predicate. The linked source files in the table give the definitions.
 
-Project source digest `106242a71b0670f5461de9a19cf552619dfe5f8c770d466ea2b14687f109ec1e`. Generated with [paper_statements.py](../scripts/paper_statements.py).
+Project source digest `b6e7c39a88b6ad7d1e7503c1caafd0bd56e904417f6935e483aeecae86a2026b`. Generated with [paper_statements.py](../scripts/paper_statements.py).
 
-## [Theorem 1.3](../source/main.tex#L300) · Two charges and the full field
+## [Theorem 1.4](../source/main.tex#L300) · Two charges and the full field
 
 ```lean
 DiskDet.Sobolev.DirichletHeat.spectral_disk_weighting (B : DiskDet.Sobolev.SmoothBasis) {p q b d : ℝ} (hp : 0 < p)
@@ -30,7 +30,7 @@ DiskDet.Sobolev.DirichletHeat.spectral_cutoff_log (B : DiskDet.Sobolev.SmoothBas
       u / 3
 ```
 
-## [Theorem 1.5](../source/main.tex#L365) · When a uniform embedding exists
+## [Theorem 1.7](../source/main.tex#L378) · When a uniform embedding exists
 
 ```lean
 DiskDet.TripleAction.Paper.criterion (A : DiskDet.Sobolev.SmoothBasis)
@@ -139,7 +139,7 @@ DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.adjusted_local (A : D
     DiskDet.TripleAction.fullAt A p a L (DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.harmonicFamily A h)
 ```
 
-## [Theorem 1.6](../source/main.tex#L401) · Weighting a disk of fixed perimeter
+## [Theorem 1.8](../source/main.tex#L414) · Weighting a disk of fixed perimeter
 
 ```lean
 DiskDet.Semicircle.adjusted_fixed (A : DiskDet.Sobolev.SmoothBasis) {a p q : ℝ} (ha : a ∈ Set.Ioc 0 2) (L : NNReal)
@@ -182,7 +182,7 @@ DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.ordinary_at_length (A
           L.toNNReal)
 ```
 
-## [Proposition 2.2](../source/main.tex#L443) · Splitting the free-boundary field
+## [Proposition 2.2](../source/main.tex#L456) · Splitting the free-boundary field
 
 ```lean
 DiskDet.Sobolev.Neumann.weak_boundary_split (B : DiskDet.Sobolev.SmoothBasis) (b : DiskDet.Sobolev.Neumann.WeakBasis) :
@@ -216,7 +216,7 @@ DiskDet.Sobolev.Neumann.weakLaw_independent (b c : DiskDet.Sobolev.Neumann.WeakB
 DiskDet.Sobolev.Neumann.weakBasis_nonempty : Nonempty DiskDet.Sobolev.Neumann.WeakBasis
 ```
 
-## [Proposition 2.3](../source/main.tex#L466) · Conformal invariance
+## [Proposition 2.3](../source/main.tex#L479) · Conformal invariance
 
 ```lean
 DiskDet.Sobolev.conformal_invariance {ψ χ : ℂ → ℂ} (hψ : DifferentiableOn ℂ ψ DiskDet.Sobolev.D)
@@ -230,7 +230,7 @@ DiskDet.Sobolev.conformal_invariance {ψ χ : ℂ → ℂ} (hψ : Differentiable
           0 < q → MeasureTheory.MeasurePreserving T (DiskDet.Sobolev.diskLaw B p q) (DiskDet.Sobolev.diskLaw B p q)
 ```
 
-## [Lemma 2.5](../source/main.tex#L519) · Reading the bulk and harmonic parts
+## [Lemma 2.5](../source/main.tex#L532) · Reading the field and proving sigma-finiteness
 
 ```lean
 DiskDet.Sobolev.projection_recovery.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
@@ -258,7 +258,12 @@ DiskDet.Sobolev.projection_recovery_points.{u_1} {Ω : Type u_1} [MeasurableSpac
     ∀ᵐ (z : Ω) ∂μ, ∀ (x : ↑DiskDet.Sobolev.D), DiskDet.Sobolev.extractValues e (a • G z + H z) x = f z ↑x
 ```
 
-## [Input A](../source/main.tex#L562) · Polyakov–Alvarez formula
+```lean
+DiskDet.Sobolev.Chart.disk_sigma (B : DiskDet.Sobolev.SmoothBasis) {p q : ℝ} (hp : 0 < p) (hq : 0 < q) :
+  MeasureTheory.SigmaFinite (DiskDet.Sobolev.diskLaw B p q)
+```
+
+## [Input A](../source/main.tex#L575) · Polyakov–Alvarez formula
 
 ```lean
 DiskDet.Sobolev.DirichletHeat.spectral_anomaly :
@@ -276,7 +281,7 @@ DiskDet.Sobolev.DirichletHeat.spectral_ratio_log {q : ℂ → ℝ} (hq : ContDif
     -DiskDet.Sobolev.dirichlet q / 6 - DiskDet.Sobolev.boundaryMean q / 3 - DiskDet.Sobolev.fluxMean q / 2
 ```
 
-## [Proposition 3.2](../source/main.tex#L677) · Independence in the three-point chart
+## [Proposition 3.2](../source/main.tex#L690) · Independence in the three-point chart
 
 ```lean
 DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.disk_split (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ}
@@ -338,7 +343,7 @@ DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.joint_limit (A : Disk
         (DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.harmonicFamily A ⋯)))
 ```
 
-## [Proposition 3.5](../source/main.tex#L732) · The standard supercritical family
+## [Proposition 3.5](../source/main.tex#L745) · The standard supercritical family
 
 ```lean
 DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.supercritical_rotation (A : DiskDet.Sobolev.SmoothBasis)
@@ -378,7 +383,7 @@ DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.supercritical_two_mar
       ↑(DiskDet.Sobolev.qDisk A (DiskDet.Semicircle.adjustedFamily A h₂) q 2 L.toNNReal)
 ```
 
-## [Proposition 3.6](../source/main.tex#L762) · The uniform perimeter formula
+## [Proposition 3.6](../source/main.tex#L777) · The uniform perimeter formula
 
 ```lean
 DiskDet.TripleAction.Paper.integral_haar (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioc 0 2)
@@ -437,7 +442,7 @@ DiskDet.TripleAction.Paper.perimeter_common (A : DiskDet.Sobolev.SmoothBasis) {a
           ↑(DiskDet.TripleAction.Paper.freeLength ha ω)
 ```
 
-## [Proposition 4.1](../source/main.tex#L860) · Changing only the bulk charge
+## [Proposition 4.1](../source/main.tex#L883) · Changing only the bulk charge
 
 ```lean
 DiskDet.Semicircle.adjusted_fixed (A : DiskDet.Sobolev.SmoothBasis) {a p q : ℝ} (ha : a ∈ Set.Ioc 0 2) (L : NNReal)
@@ -454,7 +459,7 @@ DiskDet.Semicircle.adjusted_fixed (A : DiskDet.Sobolev.SmoothBasis) {a p q : ℝ
       Filter.Tendsto P Filter.atTop (nhds (DiskDet.Sobolev.qDisk A (DiskDet.Semicircle.adjustedFamily A ha) q a L))
 ```
 
-## [Proposition 4.3](../source/main.tex#L891) · Dimension and singularity of length laws
+## [Proposition 4.3](../source/main.tex#L914) · Dimension and singularity of length laws
 
 ```lean
 DiskDet.TripleAction.Paper.geometry (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioc 0 2) :
@@ -498,7 +503,44 @@ DiskDet.Sobolev.Change.RadialDimension.automorphism_dimension {ψ χ : ℂ → �
             DiskDet.PerimeterDimension.fullMassDimension μ
 ```
 
-## [Lemma 4.5](../source/main.tex#L936) · Three marked insertions
+## [Corollary 4.4](../source/main.tex#L926) · When the limit is a standard disk
+
+```lean
+DiskDet.TripleAction.Paper.standard_limit (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioc 0 2) {L : NNReal}
+  (hl : 0 < L) (q : ℝ) :
+  (∃ b,
+      ∃ (hb : b ∈ Set.Ioc 0 2),
+        DiskDet.ModeChange.boundaryCharge b = max q 2 ∧
+          DiskDet.Sobolev.qDisk A (DiskDet.Semicircle.adjustedFamily A ha) q a L =
+            DiskDet.Sobolev.qDisk A (DiskDet.Semicircle.adjustedFamily A hb) q b L) ↔
+    max q 2 = DiskDet.ModeChange.boundaryCharge a
+```
+
+```lean
+DiskDet.TripleAction.Paper.normalized_boundary (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioc 0 2)
+  {L : NNReal} (hl : 0 < L) (q : ℝ) :
+  MeasureTheory.Measure.map
+      (DiskDet.TripleAction.Palm.MarkLimit.Block.boundaryRecord ∘ DiskDet.Sobolev.background 2 L⁻¹)
+      ↑(DiskDet.Sobolev.qDisk A (DiskDet.Semicircle.adjustedFamily A ha) q a L) =
+    ↑(DiskDet.TripleAction.Paper.boundary A ha)
+```
+
+```lean
+DiskDet.Semicircle.adjusted_fixed (A : DiskDet.Sobolev.SmoothBasis) {a p q : ℝ} (ha : a ∈ Set.Ioc 0 2) (L : NNReal)
+  (hp : 0 < p) (hq : 0 < q) :
+  have P := fun n =>
+    DiskDet.Sobolev.pairLaw A (DiskDet.Sobolev.scaled (DiskDet.Semicircle.adjustedFamily A ha) a L) n p q;
+  (∀ (n : ℕ),
+      ↑(P n) =
+        (↑(DiskDet.Sobolev.qDisk A (DiskDet.Semicircle.adjustedFamily A ha) p a L)).withDensity
+          (DiskDet.Sobolev.perimeterWeight A DiskDet.Sobolev.DirichletHeat.spectralRatio n p q)) ∧
+    (∀ (n : ℕ),
+        MeasureTheory.Measure.map Prod.snd ↑(P n) =
+          MeasureTheory.Measure.map (DiskDet.Sobolev.dilate L ∘ Prod.snd) ↑(DiskDet.Semicircle.adjustedFamily A ha)) ∧
+      Filter.Tendsto P Filter.atTop (nhds (DiskDet.Sobolev.qDisk A (DiskDet.Semicircle.adjustedFamily A ha) q a L))
+```
+
+## [Lemma 4.5](../source/main.tex#L958) · Three marked insertions
 
 ```lean
 DiskDet.DiskInsertions.field_marked_projections (B : DiskDet.Sobolev.SmoothBasis) (N M : ℕ) {q : ℝ} (hq : 0 < q) (β : ℝ)
@@ -509,7 +551,7 @@ DiskDet.DiskInsertions.field_marked_projections (B : DiskDet.Sobolev.SmoothBasis
     MeasureTheory.Measure.map (DiskDet.Sobolev.projections B N M) (DiskDet.DiskInsertions.insertedField B q β)
 ```
 
-## [Lemma 4.7](../source/main.tex#L1029) · Harmonic tail after conditioning
+## [Lemma 4.9](../source/main.tex#L1054) · Harmonic tail after conditioning
 
 ```lean
 DiskDet.TripleAction.Paper.tail_bound (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioc 0 2) (M : ℕ) :
@@ -538,7 +580,7 @@ DiskDet.TripleAction.Paper.tail_bound (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ
             (↑M + 1)
 ```
 
-## [Proposition 4.8](../source/main.tex#L1048) · Correction for a new boundary charge
+## [Proposition 4.10](../source/main.tex#L1073) · Correction for a new boundary charge
 
 ```lean
 DiskDet.Semicircle.adjusted_change (A : DiskDet.Sobolev.SmoothBasis) {a b p q : ℝ} (ha : a ∈ Set.Ioc 0 2)
@@ -568,7 +610,7 @@ DiskDet.Semicircle.adjusted_normalization (A : DiskDet.Sobolev.SmoothBasis) {a b
           (DiskDet.TripleAction.Palm.parameters hq ⋯) i.1 (2 * i.2)))⁻¹
 ```
 
-## [Proposition 4.9](../source/main.tex#L1091) · Length from the centered harmonic field
+## [Proposition 4.11](../source/main.tex#L1117) · Length and constant from the harmonic field
 
 ```lean
 DiskDet.TripleAction.Paper.harmonic_readout (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioc 0 2) :
@@ -588,7 +630,21 @@ DiskDet.TripleAction.Paper.harmonic_readout (A : DiskDet.Sobolev.SmoothBasis) {a
                 x.2
 ```
 
-## [Corollary 4.10](../source/main.tex#L1131) · Joint recovery from low modes
+```lean
+DiskDet.TripleAction.Palm.MarkLimit.Block.family_mode_readout (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ}
+  (ha : a ∈ Set.Ioc 0 2) {L : ℝ} (hl : 0 < L) :
+  ∃ C R,
+    Measurable C ∧
+      Measurable R ∧
+        ∀ᵐ (z : DiskDet.Sobolev.NearCritical.Chart) ∂↑(DiskDet.TripleAction.Palm.MarkLimit.Block.unitFamily A ha),
+          R (DiskDet.TripleAction.Palm.MarkLimit.Block.recordAt a z).1 =
+              (DiskDet.TripleAction.Palm.MarkLimit.Block.recordAt a z).2 ∧
+            C (DiskDet.TripleAction.Palm.MarkLimit.Block.recordAt a z).1 =
+              (DiskDet.Sobolev.localRead DiskDet.Sobolev.average)
+                (DiskDet.TripleAction.putLength L (DiskDet.TripleAction.coefficients a L, z)).1
+```
+
+## [Corollary 4.12](../source/main.tex#L1155) · Joint recovery from low modes
 
 ```lean
 DiskDet.Semicircle.joint_recovery (A : DiskDet.Sobolev.SmoothBasis) {b q : ℝ} (hb : b ∈ Set.Ioc 0 2) (hq : 0 < q)
@@ -613,7 +669,7 @@ DiskDet.Semicircle.joint_recovery (A : DiskDet.Sobolev.SmoothBasis) {b q : ℝ} 
                 (nhds (DiskDet.Sobolev.qDisk A (DiskDet.Semicircle.adjustedFamily A hb) q b K))
 ```
 
-## [Proposition 4.11](../source/main.tex#L1153) · Keeping the original length record
+## [Proposition 4.13](../source/main.tex#L1173) · Keeping the original length record
 
 ```lean
 DiskDet.Semicircle.original_length_limits (A : DiskDet.Sobolev.SmoothBasis) {a b p q : ℝ} (ha : a ∈ Set.Ioc 0 2)
@@ -635,7 +691,7 @@ DiskDet.Semicircle.original_length_limits (A : DiskDet.Sobolev.SmoothBasis) {a b
                     (↑μ).MutuallySingular (MeasureTheory.Measure.map (DiskDet.Sobolev.Change.Retained.observePair A) ↑Q)
 ```
 
-## [Lemma A.1](../source/main.tex#L1313) · Critical boundary length
+## [Lemma A.1](../source/main.tex#L1307) · Critical boundary length
 
 ```lean
 DiskDet.Semicircle.critical_passage {β : ℕ → ℝ} (hβ : ∀ (i : ℕ), β i ∈ Set.Ioo 0 2)
@@ -656,7 +712,7 @@ DiskDet.Semicircle.critical_geometry :
               DiskDet.PerimeterDimension.fullMassDimension ↑(DiskDet.Semicircle.criticalLength ω).normalize = 0
 ```
 
-## [Lemma A.2](../source/main.tex#L1333) · Circle chaos and boundary length
+## [Lemma A.2](../source/main.tex#L1327) · Circle chaos and boundary length
 
 ```lean
 DiskDet.Semicircle.subcritical_boundary_chaos (B : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioo 0 2) :
@@ -687,7 +743,7 @@ DiskDet.Semicircle.critical_geometry :
               DiskDet.PerimeterDimension.fullMassDimension ↑(DiskDet.Semicircle.criticalLength ω).normalize = 0
 ```
 
-## [Lemma A.3](../source/main.tex#L1354) · Length depends on harmonic data
+## [Lemma A.3](../source/main.tex#L1348) · Length depends on harmonic data
 
 ```lean
 DiskDet.Semicircle.length_from_harmonic (B : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioo 0 2) :
@@ -703,7 +759,7 @@ DiskDet.Semicircle.critical_harmonic (B : DiskDet.Sobolev.SmoothBasis) :
         DiskDet.Semicircle.criticalLength ω = F (DiskDet.Sobolev.freeHarmonic ω)
 ```
 
-## [Input B](../source/main.tex#L1392) · Subcritical disk law
+## [Input B](../source/main.tex#L1385) · Subcritical disk law
 
 ```lean
 DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.input_B (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ}
@@ -735,7 +791,7 @@ DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.ordinary_chart (A : D
       (DiskDet.TripleAction.centered a (DiskDet.Semicircle.stretch a 0) (DiskDet.TripleAction.Palm.radialChart ⋯ ⋯))
 ```
 
-## [Input C](../source/main.tex#L1409) · Near-critical disk convergence
+## [Input C](../source/main.tex#L1402) · Near-critical disk convergence
 
 ```lean
 DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Original.input_C (A : DiskDet.Sobolev.SmoothBasis)
@@ -771,7 +827,7 @@ DiskDet.Sobolev.Cutoff.tendsto_iff.{u_1} {ι : Type u_1} {l : Filter ι} {F : ι
       Filter.Tendsto (fun i => (DiskDet.Sobolev.Cutoff.cut χ) (F i)) l (nhds ((DiskDet.Sobolev.Cutoff.cut χ) v))
 ```
 
-## [Lemma B.1](../source/main.tex#L1492) · Half-plane normalization
+## [Lemma B.1](../source/main.tex#L1485) · Half-plane normalization
 
 ```lean
 DiskDet.Upper.half_plane_normalization (B : DiskDet.Sobolev.SmoothBasis) {q : ℝ} (hq : 0 < q) :
@@ -779,7 +835,7 @@ DiskDet.Upper.half_plane_normalization (B : DiskDet.Sobolev.SmoothBasis) {q : �
     ENNReal.ofReal q • MeasureTheory.Measure.map DiskDet.Upper.diskReads (DiskDet.Sobolev.diskLaw B q q)
 ```
 
-## [Lemma B.2](../source/main.tex#L1524) · Marked embedding formula
+## [Lemma B.2](../source/main.tex#L1517) · Marked embedding formula
 
 ```lean
 DiskDet.TripleAction.Strip.Radius.Fixed.Reconstruct.Moving.marked_embedding (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ}
@@ -836,7 +892,7 @@ DiskDet.TripleAction.Paper.integral_haar (A : DiskDet.Sobolev.SmoothBasis) {a : 
                           (1 + 2 * DiskDet.ModeChange.boundaryCharge a / a)
 ```
 
-## [Lemma C.1](../source/main.tex#L1600) · Translation of the harmonic part
+## [Lemma C.1](../source/main.tex#L1593) · Translation of the harmonic part
 
 ```lean
 DiskDet.TripleAction.Paper.translation (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioc 0 2) :
@@ -850,7 +906,7 @@ DiskDet.TripleAction.Paper.paperModes_eq (A : DiskDet.Sobolev.SmoothBasis) {a : 
   DiskDet.TripleAction.Paper.paperModes A ha = DiskDet.TripleAction.Palm.MarkLimit.Block.familyModes A ha
 ```
 
-## [Lemma C.2](../source/main.tex#L1626) · Density of the harmonic projection
+## [Lemma C.2](../source/main.tex#L1619) · Density of the harmonic projection
 
 ```lean
 DiskDet.TripleAction.Paper.projected_density (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioc 0 2) (M : ℕ) :
@@ -883,7 +939,7 @@ DiskDet.TripleAction.Paper.density_limit (A : DiskDet.Sobolev.SmoothBasis) {β :
     Filter.atTop
 ```
 
-## [Lemma C.3](../source/main.tex#L1663) · Conditional moment of a high mode
+## [Lemma C.3](../source/main.tex#L1654) · Conditional moment of a high mode
 
 ```lean
 DiskDet.TripleAction.Paper.high_mode (A : DiskDet.Sobolev.SmoothBasis) {a : ℝ} (ha : a ∈ Set.Ioc 0 2) {j M n : ℕ}

@@ -406,3 +406,6 @@ import DiskDet
 #print axioms DiskDet.Semicircle.subcritical_boundary_chaos
 #print axioms DiskDet.Semicircle.length_from_harmonic
 #print axioms DiskDet.Upper.half_plane_normalization
+#print axioms DiskDet.Sobolev.Chart.disk_sigma
+#print axioms DiskDet.TripleAction.Paper.normalized_boundary
+#print axioms DiskDet.TripleAction.Paper.standard_limit

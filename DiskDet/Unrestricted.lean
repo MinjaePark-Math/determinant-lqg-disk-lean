@@ -1,7 +1,7 @@
 import DiskDet.FullField
 import DiskDet.FullFieldGaussian
 
-/-! Theorem 1.3(iii). The weighted and target integrals are on the same
+/-! Theorem 1.4(iii). The weighted and target integrals are on the same
 observation space. The test probe and the Gaussian tail bound are derived. -/
 
 open Filter MeasureTheory ProbabilityTheory Topology

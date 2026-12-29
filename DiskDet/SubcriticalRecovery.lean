@@ -172,7 +172,7 @@ theorem recovery_mass (h : H0) :
     d.recover B h Set.univ = ENNReal.ofReal (d.mass (read B h)) := by
   simp [recover, raw, Measure.smul_apply]
 
-/-- Proposition 4.9 in the subcritical three-point chart under the raw
+/-- Proposition 4.11 in the subcritical three-point chart under the raw
 length representation. The integrable mass moment gives a probability
 law. The Borel map has positive finite mass for every input field. -/
 theorem subcritical_recovery {q β r : ℝ} (hq : 0 < q) (hβ : 0 < β)

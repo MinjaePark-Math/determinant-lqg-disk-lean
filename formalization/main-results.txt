@@ -760,3 +760,6 @@
 'DiskDet.Semicircle.subcritical_boundary_chaos' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DiskDet.Semicircle.length_from_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DiskDet.Upper.half_plane_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.Sobolev.Chart.disk_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.normalized_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskDet.TripleAction.Paper.standard_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -168,7 +168,7 @@ theorem lengthFamily_shift (A : SmoothBasis) {a : ℝ} (ha : a ∈ Ioc (0:ℝ) 2
   rw [lengthFamily,dif_pos h]
   exact radialJ_shift ha.1 h
 
-/-- Proposition 4.9 for the radial disk family. The same measurable map
+/-- Proposition 4.11 for the radial disk family. The same measurable map
 works for all perimeters on one set of probability one. -/
 theorem family_harmonic_readout (A : SmoothBasis) {a : ℝ} (ha : a ∈ Ioc (0:ℝ) 2) :
     ∃ R : LocalDual → Perimeter, Measurable R ∧

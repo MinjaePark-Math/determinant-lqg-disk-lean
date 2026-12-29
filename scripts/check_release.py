@@ -140,7 +140,7 @@ def check_printed(report, public):
     entry = re.compile(r"^'(\S+)' depends on axioms: \[([^\]]*)\]", re.M)
     printed = entry.findall(transcript)
     require(not entry.sub("", transcript).strip(), "Unexpected output in named axiom checks")
-    require(expected == [n for n, _ in printed] and len(expected) == len(set(expected)) == 376,
+    require(expected == [n for n, _ in printed] and len(expected) == len(set(expected)) == 379,
             "Incomplete named axiom checks")
     for name, axioms in printed:
         require(sorted(s.strip() for s in axioms.split(",")) == public[name]["axioms"],
@@ -172,8 +172,8 @@ def check_paper(report, public, named):
         ident = re.search(r"\\label\{([^}]+)\}", match[0])[1]
         start = 1 + tex.count("\n", 0, match.start())
         statements.append((ident, start, start + match[0].count("\n"), match[0]))
-    require(len(rows) == len({r["id"] for r in rows}) == len(statements) == 28,
-            "Expected 25 statements and three inputs")
+    require(len(rows) == len({r["id"] for r in rows}) == len(statements) == 29,
+            "Expected 26 statements and three inputs")
     require([r["label"] for r in rows if r["label"].startswith("Input")] ==
             ["Input A", "Input B", "Input C"], "Incorrect input labels")
     receipt = load(ROOT / "paper/build-receipt.json")
@@ -190,12 +190,15 @@ def check_paper(report, public, named):
                 (ident, start, end, body) and row["statement_sha256"] == verify.sha(body.encode())
                 and row["manuscript"] == "source/main.tex" and row["status"] == "Checked",
                 f"Incorrect manuscript text or location for {title}")
+        kind = re.match(r"\\begin\{(\w+)\}", body)[1].replace("inputtheorem", "input")
+        require(title.split()[0] == kind.capitalize(), f"Incorrect statement kind for {ident}")
         loc = receipt["paper_locations"][ident]
         require(loc["page"] > 0 and loc["number"] == title.split()[-1],
                 f"Incorrect PDF location for {title}")
         anchor = f"[{title}](../source/main.tex#L{start})"
         links = [line for line in table.splitlines() if anchor in line]
-        require(len(links) == 1 and anchor in signatures and row["declarations"],
+        require(len(links) == 1 and f'## {anchor} · {row["topic"]}' in signatures
+                and f'**{title}.** {row["argument"]}' in table and row["declarations"],
                 f"Incomplete statement links for {title}")
         for d in row["declarations"]:
             name = d["name"]
@@ -206,7 +209,7 @@ def check_paper(report, public, named):
             expected.append(name)
     # Lean sometimes prints the universe parameters after the qualified name.
     names = [s.partition(".{")[0] for s in re.findall(r"\x60{3}lean\n(\S+)", signatures)]
-    require(len(set(expected)) == 58 and names == expected,
+    require(len(set(expected)) == 62 and names == expected,
             "Signature list disagrees with statement ledger")
     return len(rows), len(set(expected))
 

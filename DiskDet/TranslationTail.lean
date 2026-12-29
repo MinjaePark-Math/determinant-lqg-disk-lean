@@ -209,7 +209,7 @@ theorem Law.conditional_cosh (d : Law P a ν ζ q s r) (hζ : ‖ζ‖ = 1) (hq 
   exact (d.positive hζ hq hs ha hj).condExp_cosh (d.negative hζ hq hs ha hj)
     (measurable_projection ha M) (ha j)
 
-/-- Lemma 4.7 for the planar series under the translation law. -/
+/-- Lemma 4.9 for the planar series under the translation law. -/
 theorem Law.conditional_tail (d : Law P a ν ζ q s r) (hζ : ‖ζ‖ = 1) (hq : 0 < q)
     (hs : 0 ≤ s) (ha : ∀ k, Measurable (a k)) (M : ℕ) :
     let H := fun ω => ∑' j, a j ω • planeMode j

@@ -6,9 +6,9 @@ Use [the paper table](../formalization/PAPER_COVERAGE.md) to look up a specific 
 |---|---|
 | [verification.json](verification.json) | Lean and dependency revisions, audit inputs, source digests and declaration counts |
 | [import-graph.json](import-graph.json) | Direct project imports of each module, starting at `DiskDet` |
-| [theorem-source-index.json](theorem-source-index.json) | 8,593 named source theorems with source locations, type digests and axiom sets |
-| [kernel-types.json.gz](kernel-types.json.gz) | Complete type inventory of all 30,017 declarations, including auxiliary declarations |
-| [Named checks](../formalization/main-results.txt) | Lean's axiom reports for the 376 declarations in [MainResults.lean](../scripts/MainResults.lean) |
+| [theorem-source-index.json](theorem-source-index.json) | 8,595 named source theorems with source locations, type digests and axiom sets |
+| [kernel-types.json.gz](kernel-types.json.gz) | Complete type inventory of all 30,019 declarations, including auxiliary declarations |
+| [Named checks](../formalization/main-results.txt) | Lean's axiom reports for the 379 declarations in [MainResults.lean](../scripts/MainResults.lean) |
 | [Kernel replay](../formalization/kernel-replay.txt) | Project and script digests, progress and counts for the additional replay |
 | [SHA256SUMS](SHA256SUMS) | SHA-256 hashes of the distributed proofs, evidence, manuscript, scripts, workflow and related documentation |
 

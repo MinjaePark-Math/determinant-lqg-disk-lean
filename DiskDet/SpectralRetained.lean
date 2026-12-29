@@ -55,7 +55,7 @@ theorem observed_tilt (i : ℕ × ℕ) :
   exact H.trans (map_normalized (qDisk A (ensemble ha) a.q a.β L).toMeasure
     (observePair_meas A) (hm.comp measurable_fst)).symm
 
-/-- Proposition 4.11, with both boundary exponents strictly below two. The
+/-- Proposition 4.13, with both boundary exponents strictly below two. The
 singularity here applies to every weak subsequential limit. -/
 theorem spectral_unmodified (hL : 0 < L) (hab : a.β ≠ b.β) :
     ∃ laws : ℕ × ℕ → Ensemble,

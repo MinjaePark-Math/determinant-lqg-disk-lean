@@ -1,7 +1,7 @@
 import DiskDet.RetainedRadial
 import DiskDet.RetainedLength
 
-/-! # Proposition 4.11 for the subcritical radial construction -/
+/-! # Proposition 4.13 for the subcritical radial construction -/
 open MeasureTheory ProbabilityTheory Filter Topology Set
 open scoped NNReal ENNReal
 set_option synthInstance.maxHeartbeats 150000

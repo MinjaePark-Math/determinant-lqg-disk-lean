@@ -650,7 +650,7 @@ open Sobolev
 namespace MarkLimit
 open RadialWeak
 
-/-- Theorem 1.5 (i) iff (iii), including the critical endpoint.
+/-- Theorem 1.7 (i) iff (iii), including the critical endpoint.
 In particular the forward implication uses no assumption of critical chaos. -/
 theorem mark_criterion (A : SmoothBasis) {p b : ℝ} (hp : 0 < p) (hb : 0 < b) :
     2 ≤ b ↔ Marked (localLaw A p b) (change target) (inverseEdge target) := by
@@ -731,7 +731,7 @@ theorem critical_haar {M : Measure Triple} (hm : DiskHaar target M)
   · rw [smul_smul,ENNReal.mul_inv_cancel hc hf,one_smul]
     exact hu
 
-/-- Theorem 1.5, equivalence of clauses (i), (ii) and (iii). The subsequent
+/-- Theorem 1.7, equivalence of clauses (i), (ii) and (iii). The subsequent
 identification of the disk law by perimeter is a separate assertion. -/
 theorem embedding_criterion {M : Measure Triple} (hm : DiskHaar target M)
     (A : SmoothBasis) {p b : ℝ} (hp : 0 < p) (hb : 0 < b) :
